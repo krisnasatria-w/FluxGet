@@ -1,0 +1,2144 @@
+lang=0x07 German
+tips=tips_de.txt
+help=idm_de.chm
+tutor=tut_de.chm
+grabberhelp=grabber_de.chm
+schedulerhelp=scheduler_de.chm
+
+//This template should be used to translate Internet Download Manager 
+//to foreign languages.
+
+//You can save translation file in UTF-8 format if your language does not support ASCII code page. 
+//IDM can use UTF-8 format translations only starting from 6.32 version. 
+//Please don't save to UTF-8 if ASCII is supported because older IDM versions will not be able to load your translation
+
+//All template files should be named using idm_*.lng name pattern convention. 
+//Please place the abbreviated language name (de, en, es, fr, :) 
+//instead of the asterisk. For example: idm_de.lng or idm_fr.lng
+
+//The first string inside the template should be lang=ID Name
+//where Name - the full name of the language (on English),
+//ID - hex number that defines Windows API value of the language.
+//Here are sample primary language IDs:
+//0x06 DANISH
+//0x0b FINNISH
+//0x0c FRENCH
+//0x07 GERMAN
+//0x10 ITALIAN
+//0x11 JAPANESE
+//0x0a SPANISH
+//0x1d SWEDISH
+
+//The strings from second to fourth may contain file names of translated tips, 
+//help and tutorial files. If these strings are absent, 
+//or files cannot be found in <IDM root>/Languages folder, 
+//then IDM uses default English files.
+//Sample:
+//tips=tips_de.txt
+//help=idm_de.chm
+//tutor=tut_de.chm
+
+//Then you need to translate all IDM strings. 
+//It's IMPORTANT when a string has any special characters 
+//(%s %d %x %ld %I64d %% \r\n), they should all remain in the translated 
+//string and cannot trade places. Remember that IDM inserts dynamic 
+//values instead of these special characters in a predefined order. 
+//Instead of %s IDM inserts a string, %% - %, in all other cases IDM 
+//inserts a number.
+
+//The strings beginning with // are comments 
+//and you don't need to translate them
+
+
+// Dialogs
+
+//main dialog
+1281=Categories
+20369=Q
+20370=File Name
+20371=Status
+20372=Size
+20373=Time left
+20374=Transfer rate
+20375=Description
+
+//toolbar
+//Please try to make all inscriptions for the buttons on the toolbar shorter. 
+//A long inscription can make all buttons wider and they may cross the border 
+//of the dialog.
+20376=Add URL
+20377=Resume
+20378=Stop
+20379=Stop All
+20380=Delete
+20446=Delete Co...
+20381=Options
+20382=Scheduler
+20383=Tell a Friend
+//tooltips for buttons
+t32790=Start/Resume downloading selected file(s)
+t32791=Stop downloading selected file(s)
+t32792=Stop all downloads
+t32793=Remove selected file(s) from the list
+t32794=Remove all completed files from the list
+t32795=Browsers/System integration, File types, Proxy, Passwords and others
+t32798=Scheduler and download queues
+t32788=Write a letter to your friend about IDM
+
+//Registration dialog
+138=Internet Download Manager Registration
+1326=Please enter your registration details in the corresponding fields and push OK button
+1330=Serial number
+1327=First Name
+1328=Last name
+1329=Email
+1191=&OK
+1201=&How to License
+1080=&Cancel
+
+//Download progress dialog
+103=Download progress
+1154=(unknown)
+1178=<< Hide details
+20426=<< Hide details
+1158=Pause
+20392=Pause
+20424=Start
+20425=Show details >>
+1300=File size
+1301=Downloaded
+1302=Transfer rate
+1303=Time left
+1149=(unknown)
+1299=Status:
+1030=Connecting...
+1305=Start positions and download progress by connections
+1304=Resume capability
+1175=(unknown)
+2=Cancel
+20416=N.
+20417=Downloaded
+20418=Info
+20419=Yes
+20420=No
+20421=%d hours %d min
+20422=%d min %d sec
+20423=%d sec
+
+130=Download File Info
+1006=&Start Download
+1010=Browse...
+1004=Download &Later
+1298=Description
+1173=Preview
+1297=Category
+1296=Save As
+t1006=Start file downloading
+
+148=Enter new address to download
+1182=Use &authorization
+1184=Login
+1186=Password
+1022=O&K
+
+//Options Dialog
+134=Internet Download Manager Configuration
+1092=OK
+20286=General
+20287=Connection
+20288=Downloads
+20289=Proxy
+20290=Sites Logins
+20291=Dial Up
+20292=Sounds
+20293=General
+20294=Connection
+20295=Downloads
+20296=Proxy
+20297=Logins
+20298=DialUp
+20299=Sounds
+20300=Browser/System Integration
+20301=Connection type
+20302=Default download settings
+20304=User names and passwords for servers/sites
+20305=Dial up settings
+20306=Sound settings
+//General tab
+1056=Launch Internet Download Manager on startup
+1061=Automatically start downloading of URLs placed to clipboard
+1065=Integrate into Internet Explorer, MSN Explorer, and IE based browsers
+1077=&Default
+1169=File types...
+1270=Automatically start downloading the following file types:
+t1056=Launch Internet Download Manager on system startup
+//Proxy tab
+1102=Use HTTP Proxy
+1122=Proxy
+1123=Port
+1124=UserName
+1125=Password
+1107=Get from IE
+1108=Use FTP Proxy
+1126=Proxy
+1127=Port
+1128=UserName
+1129=Password
+1113=Get from IE
+1116=Use FTP in PASV mode
+1118=Use HTTPS Proxy
+1133=Proxy
+1135=Port
+1137=UserName
+1139=Password
+1141=Get from IE
+t1107=Make an attempt to find HTTP proxy in Internet Explorer configuration
+t1116=Use FTP protocol in passive mode (needed behind firewalls)
+//Connection tal
+1153=Connection Type/Speed
+1306=Max. connections number
+1254=Download limits
+//Downloads tab
+1049=Browse
+1190=Change folder for "General" category on last selected
+1136=Default download directory for "General" category
+1132=Save To...
+1236=Show download complete dialog
+1317=Virus checking
+1318=Virus scanner program
+1165=Browse
+1319=Command line parameters
+1316=Download progress dialog
+1315=Dialogs
+1059=Show start download dialog
+1138=Temporary directory
+1054=Browse
+//Dial Up tab
+1313=Connection:
+1307=Connection options
+1166=Apply
+1308=Redial options
+1309=Redial attempts (zero if endlessly):
+1310=Time between redial attempts:
+1312=seconds
+1311=times
+
+//Sounds tab
+1320=Select sounds for Internet Download Manager events
+1172=Browse...
+1091=Play
+//Passwords tab
+20436=Site/path
+20437=User
+20438=Password
+1087=New
+1196=Edit
+1050=Remove
+
+//File properties dialog
+135=File Properties
+1325=Type:
+1324=Size:
+1323=Save To:
+1082=&Browse...
+1322=Login
+1289=Password
+1321=Confirm password
+1164=Open
+1240=Last try
+1241=Result: 
+
+100=About Internet Download Manager
+1284=Home Site:
+1285=Support Team:
+1286=This product is licensed to:
+1181=Unregistered Version
+1161=Check for &Update
+1185=&Registration
+1085=&Purchase
+1262=Version:
+t1187=Click to visit IDM home site
+t1189=Contact IDM support team
+t1161=Check for available updates on www.internetdownloadmanager.com
+t1185=Register IDM with your registration key
+t1201=Click to know how to get license for IDM
+t1085=Purchase registered copy of IDM
+
+150=Shut down
+1263=Internet Download Manager has finished queue processing. According to scheduler settings your computer is shutting down.
+1170=Shut down now
+
+1163=Yes
+1088=Yes to all
+1202=No
+1051=No to all
+
+177=Scheduler
+1331=Download Queue
+1333=Download
+1332=Scheduler
+1218=Start download at
+1219=Once at
+1221=Daily
+1062=Sunday
+1057=Monday
+1066=Tuesday
+1069=Wednesday
+1222=Thursday
+1223=Friday
+1224=Saturday
+1225=Stop download at
+1228=Turn off computer when done
+1235=Force processes to terminate
+1089=Apply
+1232=Start now
+1233=Stop
+1079=Close
+1227=Hang up modem when done
+1264=MBytes
+1265=hours
+1266=Download no more than
+1171=Help
+1267=every
+1268=Show warning before stopping downloads
+1271=Exit Internet Download Manager when done
+1335=files at the same time
+t1229=Move item down
+t1230=Move item up
+t1231=Remove item from download queue
+t1232=Start queue
+t1233=Stop queue
+t1235=Use this option in an emergency. This can cause the applications to lose data.
+
+184=Dial up
+1247=Connecting ...
+1167=Redial
+
+186=Dial Up Options
+1336=Dial
+1237=Save password
+1288=User name
+
+190=Download IDM components
+1=OK
+1258=Download components
+
+191=Export download list
+1259=Export download queue
+1260=Export selected files
+1261=Export all files
+
+192=Import links to IDM
+1168=Edit...
+1090=Delete
+
+193=Automatically start downloading the following extensions:
+
+105=Tip of the Day
+1001=&Show Tips on StartUp
+1003=&Next Tip
+107=Ti&p of the Day...
+108=Did you know...
+109=Tips file does not exist in the prescribed directory
+110=Trouble reading the tips file
+
+146=Site login
+1337=Server/path
+1290=Confirm password
+1287=Note: Type the path only if you have different login names for different server directories.
+
+182=Quick Update
+1295=Checking for new version
+								
+194=Download limits exceeded!                                                                   																					
+
+144=New version of Internet Download Manager is available
+1162=Update now
+1086=Cancel
+
+//Zip preview dialog
+196=Zip preview
+20254=File Name
+20255=Packed
+20256=Size
+20257=Modified
+
+//New category dialog
+204=IDM categories
+1174=Browse...
+1291=Category name
+1292=Automatically put in this category the following file types:
+1293=Note: type file extensions separated by space (e.g. avi mpg mpeg)
+1239=Remember last save path
+1294=Save future downloads of this category to the following folder:
+
+
+// Menu
+m32771=Tasks
+32771=Add new download
+32809=Show drop target
+m32821=Export
+32821=To IDM export file
+32823=To text file
+m32816=Import
+32816=From IDM export file
+32818=From text file
+32772=&Exit
+
+m32774=File
+32774=Stop Download
+32775=Remove
+32776=Download Now
+
+m32778=Downloads
+32778=Pause All
+32779=Stop All
+32794=Delete All Completed
+32801=Scheduler
+32781=Options
+
+m32825=View
+32825=Hide categories
+m32828=Arrange files
+32828=By Order Of Addition
+32830=By File Name
+32832=By Size
+32834=By Status
+32836=By Time Left
+32838=By Transfer Rate
+32840=By Description
+m32841=Language
+
+m57670=Help
+32811=Tutorials
+106=Tip of the Day...
+32813=IDM Home Page
+32784=Contact IDM Support
+32787=Check for updates...
+32786=About IDM
+32788=Tell a friend
+
+m32785=Registration
+32785=Order online
+32783=Registration
+//end menu
+
+
+//Strings & messages
+101=&About IDM...
+32799=Opening Port
+32800=Port Opened
+32802=Connecting Device
+32804=Device Connected
+32806=All Devices Connected
+32807=Starting Authentication
+32808=Authentication Notify
+32810=Authentication Retry
+32812=Callback Requested
+32814=Change Password Requested
+32815=Projection Phase Started
+32817=Link Speed Calculation
+32819=Authentication Acknowledged
+32820=Reauthenticatation Started
+32822=Authenticated
+32826=Waiting For Modem Reset
+32827=Waiting For Callback
+32829=Interactive
+32831=Retry Authentication
+32833=Callback Set By Caller
+32835=Password Expired
+32837=Connected
+32839=Disconnected
+
+20000=File %s download complete.\n\nDownloaded %s (%I64d Bytes)\nFile saved as %s
+20001=This feature is available in registered version only.
+20002=Cannot rename downloaded file from temp folder (%s) to %s. The file has been saved in temp folder.
+20003=Password verification failed! Please try again.
+20004=Password field has not been filled!
+20005=User name field has not been filled! Please try again.
+20006=Site/path field have not been filled! Please try again
+20007=Are you sure you want to delete login information for this site?
+20008=Your download list has the file that will be downloaded from the 
+20009=.\nApply these username and password to this download?
+20010=.\nChange username and password of this download to \"anonymous\" ?
+20011=The login information for this site/path already exists in your password list.\nThe new login information hasn\'t been added. You may want to edit the existing one.
+20012=You have changed the \"site/path field.\" The login information for this new site/path already exists in your password list.\nThe login information hasn\'t been changed. You may want to edit the existing one.
+20013=This site is temporarily unavailable!
+20014=Authorization is required for this site/path. You can set login information for this download by selecting properties item in a right click context menu. Or add login information to \"Options/Sites passwords\" to use these login/password every time you are downloading files from this site.
+20015=Proxy authorization is required for this proxy server. You can change proxy username and password in \"Options/Proxy\"
+20018=Cannot download this file.
+20019=Cannot download this file.
+20020=Not enough memory to resume download.
+20021=No connection could be made because the target machine actively refused it. \nProbably the service is inactive on the server or you have a firewall installed that blocks Internet Download Manager. If you have a firewall, please ensure that its settings allow IDM to download from the Internet.
+20022=Permission denied.
+20023=Cannot assign requested address. The requested address is not valid in its context.
+20024=An existing connection was forcibly closed by the remote host. This normally results if the peer application on the remote host is suddenly stopped, the host is rebooted, or the remote host used a \'hard close\'
+20025=A socket operation failed because the destination host was down. A socket operation encountered a dead host. Networking activity on the local host has not been initiated.
+20026=Error connecting. No such host is known. The name is not an official hostname or alias, or it cannot be found in the database(s) being queried.
+20027=A socket operation was attempted to an unreachable network. This usually means the local software knows no route to reach the remote host.
+20028=The host you were connected to crashed and rebooted.
+20029=A socket operation encountered a dead network. This could indicate a serious failure of the network system (i.e. the protocol stack that the WinSock DLL runs over), the network interface, or the local network itself.
+20030=Too many open network connections. Please wait for some downloads to finish.
+20031=An error occurred while connecting
+20032=The size of %s is %I64d bytes.\nThere is no disk space left on drive \'%s\' where you want to save this file.\nIf you don\'t free some disk space while downloading, the file will be saved in a temporary directory as %s
+20033=There is no disk space left on drive \'%s\' to store downloaded file parts.\nTo continue downloading free some disk space or change temporary directory location in \"Options->Save to\" and then resume downloading
+20034=Cannot find server %s
+20035=Cannot find proxy server %s
+20036=Cannot connect to %s:%ld
+20037=Cannot connect to proxy server %s:%ld
+20038=Cannot connect to %s:%ld\nConnection timed out
+20039=Cannot connect to proxy server %s:%ld\nConnection timed out
+20040=An unknown error occurred while appending files or joining downloaded parts into one file
+20041=An unknown error occurred while joining downloaded parts into one file
+20042=Cannot open local file for writing while joining downloaded parts into one file
+20043=Cannot get the size of next part while joining downloaded parts into one file
+20044=Virtual memory allocation error while joining downloaded parts into one file
+20045=Fatal write error occurred while joining downloaded parts into one file
+20046=Fatal read error occurred while joining downloaded parts into one file
+20047=An unknown file or registry error occurred while rebuilding old downloaded parts
+20048=Cannot connect to the server
+20049=Internet socket read error
+20050=Internet socket write error
+20051=Connection timed out
+20052=Connection timed out
+20053=Connection timed out, restarting...
+20054=Connection failed, restarting...
+20055=An error occurred while receiving data
+20056=Connection has been closed by server.
+20057=Cannot login to ftp server.
+20058=Cannot find this file on ftp server.
+20059=Ftp server doesn't allow connections.
+20060=Error occurred while receiving ftp server reply.
+20061=Error occurred while receiving ftp server reply: Invalid reply format
+20062=Cannot find IP address for data socket in reply on PASV command.
+20063=Cannot open internet socket.
+20064=Cannot open ftp data socket
+20065=Cannot bind the address to the internet socket
+20066=Error during call to listen() data socket
+20067=Error during call to accept() internet socket.
+20068=Cannot send PORT command.\nError during call to getsockname().
+20069=PORT command failed.
+20070=File write error occurred while receiving data from Internet socket.\nThe possible reason: The disk is full.
+20071=Cannot open data connection because ftp server does not support PASV command and checkbox \"Use FTP in PASV mode\" in \"Options->Proxy/Firewall\" is turned on.
+20072=The size of file %s has not been found in server reply
+20073=The server sent incorrect reply on restart command.
+20074=Server sent new location and the file name %s has changed to %s.\n\nContinue downloading ?
+20075=Disconnecting...
+20076=Download complete, appending all downloaded parts into one file...
+20077=Optional connections have been created.
+20078=Connecting...
+20079=Select failed
+20080=Connect OK.
+20081=Write file error while receiving data from the internet socket.
+20082=Recv() procedure failed
+20083=Connection has been closed by the server.
+20084=Disconnect.
+20085=Waiting response...
+20086=Reply OK
+20087=Receiving data...
+20088=Completed.
+20089=Data connection: connecting...
+20090=Data connection: OK
+20091=Ready to retrieve data
+20092=Checking command sequence capability: sending two commands together...
+20093=Checking command sequence capability: first reply OK, waiting second reply...
+20094=Receiving file info...
+20095=Cannot find the end of string in server reply.
+20096=Cannot find the end of string in ftp server reply.
+20097=Sending QUIT.
+20098=The server is not ready for new user.
+20099=Control socket connected.
+20100=Sending user name...
+20101=Sending password...
+20102=User name failed
+20103=User name OK
+20104=Password failed
+20105=Password OK
+20106=Send PASV command...
+20107=The server does not support PASV.
+20108=PASV OK, extracting address...
+20109=Bind socket OK, try call listen()
+20110=Accepting...
+20111=Accept OK
+20112=Sending PORT command...
+20113=PORT OK
+20114=Changing server work directory...
+20115=CWD failed.
+20116=CWD OK
+20117=Connection failed.
+20118=Sending TYPE ...
+20119=TYPE command failed.
+20120=TYPE OK.
+20121=Sending REST command...
+20122=REST failed
+20123=REST OK
+20124=Sending RETR command...
+20125=RETR failed.
+20126=Sending SIZE command...
+20127=Sending LIST command.
+20128=LIST failed.
+20129=LIST OK
+20130=SIZE failed.
+20131=Cannot find file size in reply.
+20132=SIZE OK
+20133=Control socket is not connected to server.
+20134=Restarting at the beginning because local file has been erased. Restarting from arbitrary position is not supported in this case.
+20135=Connection is restarted...
+20136=Probably the server does not support command pipelining.
+20137=Command sequence capability: OK
+20138=Send HEAD...
+20139=Send GET...
+20140=Rebuilding old downloaded file parts...
+20141=Connecting...
+20142=Download complete. Downloaded %I64d Bytes Total
+20143=Receiving data...
+20144=Optional connections, connecting...
+20145=Download failed. Downloaded: %I64d Bytes Total
+20146=The size of %s is %I64d bytes.\nThere is no disk space left on drive \'%s\' to store downloaded file parts.\nTo continue downloading free some disk space or remove this file from download list, change temporary directory location in \"Options->Save to\", and then try again.
+20147=There is no disk space left on drive \'%s\'.
+20148=Cannot rebuild downloaded file chunks.
+20149=This download is already complete, the local path has not been changed.
+20150=The file last modified date has been changed on the server.\nWould you like to download this file from the beginning.
+20151=You are using the latest version of Internet Download Manager. Please check back again for updates at a later time.
+20152=An error occurred while saving entered data, please try again.
+20153=An error occurred while allocating virtual memory. Try to close some applications and then press \'Retry\'.
+20154=Rebuilding
+20155=The requested server name is valid, but it does not have the correct associated data being resolved for (The host itself exists, but is not directly reachable).
+20156=File %s - downloaded %s (%I64d Bytes). The file may not have been downloaded completely, because the file size is unknown.\nFile saved as %s
+20157=No items selected!
+20158=Move up
+20159=Move down
+20160=Delete item
+20161=Cannot download this file. Invalid http server reply.
+20164=QuickUpdate for IDM from www.internetdownloadmanager.com. Receiving new files...
+20166=Internet Download Manager Manual
+20167=Download has been cancelled by user
+20168=Quick update failed, an error occurred while downloading new IDM files. Try to update later.
+20169=The requested file doesn\'t exists.
+20170=\nWould you like to open it?
+20171=This file already exists in your download list. Would you like to add the duplicate?
+20172=The server replies that you don't have permissions to download this file.
+20173=An error occurred while reading the phone book.
+20174=Cannot connect to the Internet.
+20175=Cannot download the file because of timeout
+20199=Could not change integration of Internet Download Manager into Internet Explorer because you might have no access rights to the system registry
+20204=The file has been moved.
+20205=The %s file has been moved.
+20206=Opening downloaded file
+20207=Download IDM component
+20211=The file %s will be saved as %s. Such file already exists on your computer. Do you want to replace existing file?\n\n Press \"YES\" to replace, \"NO\" to save the file with different name, \"CANCEL\" to cancel adding the file to your download list.
+20212=The file %s will be saved as %s. Such file already exists in your download list. Do you confirm saving the file with this name?\n\n Press \"YES\" to confirm, \"NO\" to save the file with a different name, \"CANCEL\" to cancel adding the file to your download list.
+20213=Import to IDM
+20214=Cannot read links from the file or the file is corrupted
+20215=The file is not a valid IDM export file or the file is corrupted
+20216=The file doesn't have any web links
+20217=An unknown error occurred while executing the operation!
+20218=Cannot download this file, maybe this ftp server doesn't support download resume. Would you like to add the same file and download it from the beginning?
+20219=The name to save the file was \"%s%s\", but the server sent the following name \"%s\". Would you like to save the file with the file name that was received from the server?
+20220=File %s download complete.\nThis m3u file contains a web link to one mp3 file. Would you like to download this mp3 file?
+20221=File %s download complete.\nThis m3u file contains one or more web links to mp3 files. Would you like to add these mp3 files to your download list?
+20222=M3U file downloaded.
+20225=Can not start virus checking program.\n%s
+20226=Internet Download Manager has finished queue processing. According to scheduler settings IDM is going to hang up your modem.
+20227=Hang up modem
+20228=Hang up now
+20229=Stop now
+20230=Download limits exceeded!
+20231=Invalid data
+20232=The value of hours in \"Download limits\" must be between 1 and 23. Please correct or uncheck the \"Download limits\" box.
+20233=Would you like to download tutorial (about 60 KB) from IDM home site?
+20234=Would you like to download and install IDM help file (about 200 KB) from IDM home site ?
+20235=Cannot find HHCtrl.ocx to display help file!
+20236=IDM help
+20237=The file size has been changed on the server.\nIt will be downloaded from the beginning.
+20238=Cannot create connection via proxy server.
+20239=An error occurred while creating security connection to %s.
+20240=An error occurred while encrypting request message.
+20241=An error occurred while loading security dll. Cannot create https connection.
+20245=Internet Download Manager options
+20246=Download complete
+20247=Download failed
+20248=Queue processing stopped/finished
+20249=Queue processing started
+20250=Event
+20251=Sound file
+20252=Cannot copy selected sound file to IDM sounds folder!
+20253=You have %d days left to use Internet Download Manager. Do you want to register your copy of IDM now?
+20258=All Downloads
+20259=Unfinished
+20260=Finished
+20261=Programs
+20262=Music
+20263=Video
+20264=Games
+20265=Documents
+20266=Add category
+20267=Delete
+20268=Properties
+20269=Do you really want to delete \"%s\" category from IDM categories list?
+20270=Deleting a category from IDM categories list
+20271=Adding a category to IDM categories list
+20272=Editing category properties
+20273=Please fill in the \"Category name\" field.
+20274=The folder \"%s\" doesn\'t exist.\r\nDo you want to create the folder?
+20275=Cannot create the folder!\r\n%s
+20276=Hide categories
+20277=Show categories
+20278=Choose a directory
+20279=General
+20280=Would you like to place all old downloads to these categories according to files types? The files won\'t be moved on the hard drive, but will be associated with their designated download categories.
+20281=Would you like to place all old downloads with \"%s\" file types to this category? The files won\'t be moved on the hard drive, but will be associated with this category.
+20282=IDM categories
+20283=IDM got \"Access denied\" error while assembling downloaded parts of the file. It might happen because some application like anti virus program or firewall opened the file, but did not close it correctly, or you tried to open the file while it was downloading. You should reboot your computer and then click on resume button to assemble the file.
+20284=Default download directory for \"%s\" category
+20285=Change folder for \"%s\" category on last selected
+20307=- Select your internet connection -
+20319=Other
+20320=About IDManager
+20321=Restore
+20322=Exit
+20323=Contact us
+20324=Help
+20325=Order online
+20326=Registration
+20327=Stop Download
+20328=Remove
+20329=Resume Download
+20330=Properties
+20331=Invalid URL entered. Please correct.
+20332=This download is not complete. Proceed with deleting?
+20333=Could not find proxy configuration in Internet Explorer Settings
+20334=The file with this URL has been already downloaded by Internet Download Manager. Do you want to download it again?
+20335=The file with this URL already exists in your list and waits for download to complete. Do you want to resume file?
+20336=Too many files with this name. Please delete them or change local names
+20337=Please enter login name.
+20338=Could not find associated Browser
+20339=Unable to find Quick Update application.
+20340=Please enter registration name.
+20341=Invalid registration number entered.
+20343=Please enter your first name
+20344=Please enter your last name
+20346=Please enter your email
+20347=Please enter your Serial Number
+20348=You have entered incorrect Serial Number
+20349=Internet Download Manager has been registered with a fake Serial Number. IDM is exiting...
+20351=Internet Download Manager has been registered with a fake Serial Number. IDM is exiting...
+20352=Internet Download Manager has not been registered for 30 days. Trial period is over and IDM is exiting...
+20353=Internet Download Manager has not been registered for 15 days. IDM is exiting...
+20354=Unknown error during
+20355=Unknown
+20356=Add to download queue
+20357=Delete from queue
+20358=Start queue
+20359=Stop queue
+20360=Open
+20361=Last try date:  
+20362=Result:\n
+20363=Select only one file to open!
+20364=Open
+20365= already exists on your computer. Do you want to replace existing file?\n Press \"YES\" to replace, \"NO\" to save the file with different name, \"CANCEL\" to cancel download.
+20366=Download from
+20367=Save to
+20368=Do you really want to delete all completed downloads?
+20384=Show drop target
+20385=Warning: This computer program is protected by copyright laws and international treaties. Unauthorized reproduction or distribution of this program, or any portion of it, may result in severe civil and criminal penalties, and will be prosecuted to the maximum extent possible under law.
+20386=Can not create folder %s, error code = %ld\n
+20387=Error
+20388=Files
+20389=All Files
+20390=Details:\n
+20391=Completed.
+20393=Download complete. Virus checking in progress...
+20394=AVI: Res. %dx%d, %d samp per sec, Length %s
+20395=, Length: 
+20396=, Title: 
+20397=, Artist: 
+20398=, Album: 
+20399=, Genre: 
+20400=WAV: %d samp per sec, %d bits per samp, Length: %s
+20401=MPEG: Res. %dx%d, %.1f samp per sec, %d bits per samp
+20402=%s,   total %ld files
+20403= Trial
+20404= Full
+20405=Redial  %ld
+20406=Undefined RAS Dial Error.
+20407=The language changes on the main dialog will apply only after restarting IDM. Do you wish to restart IDM now?
+20408=From %d:%02d to %d:%02d you downloaded %d MB. All IDM downloads will be stopped because you have exceeded your download limits set in in IDM Scheduler (or \'Options->Connections\')!
+20409=From %d:%02d to %d:%02d you downloaded %d MB. All IDM downloads have been stopped at %d:%02d because you had exceeded your download limits set in IDM Scheduler (or \'Options->Connections\')!\r\n\r\nAll stopped downloads will be resumed automatically at %02d:%02d. If you want to resume downloads immediately, change settings in Download Limits and press on Resume.
+20410=Complete
+20411=Rebuilding...
+20412=Disconnecting...
+20413=Text Files
+20414=IDM Export Files
+20415=Save as...
+20427=Please don't close download dialog when IDM is assembling file, otherwise data may be damaged.
+20428=Quick Update
+
+20429=Download transferred to IDM...
+20430=Click 'Back' to go back and keep browsing.
+20431=IDM failed to start download. Executable file not found.
+
+20433=Warning
+20434=Choose a directory
+20435=Virus scanner program
+20439=Sound Files
+20440=complete
+20441=File Properties
+20442=Internet%20Download%20Manager%20-%20very%20cool%20application!!!
+20443=download%20from%20
+
+//Please don't replace "English" to your local language, please just translate the "English" word
+20444=Please use English
+
+20445=Unknown
+
+20447=Show normally sized
+20448=Show minimized
+20449=Don't show
+
+//Please change XXX on the language you are translating IDM to.
+q1=Internet Download Manager has found that you are using xxx language as your default Windows language. Would you like to install xxx languge for IDM?
+
+20500=Please purchase and install the full-featured version of IDM at first!
+1338=Please select the language for IDM user interface (You may change it later using "View->Language" menu item)
+20501=Internet Download Manager has not been registered for 15 days. IDM is exiting...
+20502=Customize...
+20503=Date Added
+20504=Last Try Date
+20505=Save To
+20506=Referer
+33001=Customize ToolBar...
+33002=Customize URL List...
+33004=By Save Path
+33005=By Referer
+33006=By Last Try Date
+20507=Columns...
+
+209=Columns
+1339=Check the columns that you would like visible in this list. Use the Move Up and Move Down buttons to reorder the columns however you like.
+1160=Move Up
+1083=Move Down
+1340=Show
+1048=Hide
+1053=Reset
+1341=The selected column should be
+1342=pixels wide
+
+//new category
+20508=Compressed
+
+//new dialog
+226=Max. connections number for a server
+1348=Server
+
+1350=Default max. conn. number
+1343=Max. connections number
+1344=New
+1345=Delete
+1346=Edit
+1347=Exceptions:
+20509=Server
+20510=Number
+
+228=Download All Links with IDM
+20511=File Type
+20512=Link Text
+1234=Use link texts as download descriptions
+1055=Hide HTML files
+1060=Hide repeated files
+1353=Check All
+1354=Uncheck All
+1352=Edit...
+1355=Please check the links, which you want to add to the download list of IDM, and click on OK button.\r\nYou may wait until IDM checks and fills all file types.
+
+20513=The name to save the file was \"%s\", but the server sent the following file type \"%s\", and the file should be saved as  \"%s\". Would you like to save the file with the name matched the file type received from the server?
+
+//vers. 4.00
+20514=Redownload
+20515=Open folder
+
+q2=The \"%s\" (%s) wants to download \"%s\" file.\n\nWould you like IDM to take over downloads from this application?\nLater you may disable or enable IDM to take over downloads from \"%s\" in IDM->Options->General
+
+20516=\"%s\" data transmission protocol is not supported by IDM at this time. Or it might be a spelling error, therefore please check the spelling, and try again.
+20517=IDM has received \"Access Denied\" error while assembling file parts. It might happen because the file was opened by another application like antivirus software, or you tried to open it yourself. In order to assemble this file, you will need to reboot your computer, select the file in IDM, and press on resume button.
+20518=Please register IDM before updating.\r\n Pick \"Registration->Registration\" menu item and enter your registration information. Then pick \"Help->Quick Update\" menu item to start updating.
+20523=According to our license agreement that you have accepted, you are allowed to update Internet Download Manager freely during one year after the purchase. If you want to continue updating IDM after this term, you will need to subscribe to update service.\r\n Would you like to look at IDM subscription page?
+20519=The key(s) to prevent downloading should not be contained in the key(s) to force downloading. \r\n Please choose others keys.
+20525=Error connecting. No such host is known. The name is not an official hostname or alias, or it cannot be found in the database(s) being queried.\r\n\r\nFind below possible reasons for this error:\r\n\r\n1. You have a firewall application on your computer, and you have just installed, replaced or updated your current version of Internet Download Manager. Please check your firewall settings and ensure that IDM has permits to access the Internet.\r\n\r\n2. A service that finds servers in the Internet called Domain Name Service (DNS) has temporary problems, or the network connection between DNS and your computer gets broken. It's possible that you need to reboot your computer.\r\n\r\n3. There is a spelling mistake in the server name. Please check your spelling.\r\n
+20522=IDM cannot find %d file(s) that are necessary for browser and system integration. Would you like to download them?
+
+//Options->general
+1370=Detect new applications that try to download files from the Internet
+1368=Customize keys to prevent or force downloading with IDM
+1367=Keys...
+1375=Integrate IDM into browsers:
+
+229=Using special keys
+1361=Use the following key(s) to prevent downloading with IDM for any links:
+1067=Use the following key(s) key to force downloading with IDM for any links:
+1366=Check for left mouse button clicked on a link along with the special key(s) pressed to force downloading the link
+1374=Note: Sometimes after you click on a download link, a web page will load telling that the download starts in X seconds. In this case you will need to uncheck the following option to force downloading with IDM.
+
+//Download all links with IDM
+1356=Save To
+1357=Every file to the directory according to the category of the file
+1358=All files to one category
+1359=All files to one directory
+1360=Browse...
+
+//Options->Proxy
+1378=Do not use proxy server for addresses beginning with:
+1377=Separate names by spaces
+
+
+20526=Internet Download Manager Network Integration
+20527=Internet Download Manager detected that its network integration had been deleted by some 3rd party application. Would you like to restore the network integration of Internet Download Manager?
+20528=Internet Download Manager detected that some 3rd party application had changed IDM network integration. This may happen because of a newly installed network application, or because of an application that restores registry records erroneously. Would you like to restore the network integration of Internet Download Manager?
+20529=Internet Download Manager network integration has been changed. We recommend you to reboot your computer. Would you like to reboot now?
+20530=Internet Download Manager network integration has been changed. You need to reboot your computer, because your firewall is not able to detect these changes, and Internet Applications will not communicate in the Internet properly until reboot.\r\n\r\nPlease save your work and close all applications now, the computer will reboot after you press OK button.
+
+20531=If you want to integrate Internet Download Manager into an application that is running, you will need to restart the application, because IDM cannot integrate into applications that are already running.\r\n\r\nAfter integrating IDM into the application you may turn off \"Detect New Applications\" option for better performance.
+20532=Detect New Applications
+
+//v 4.01
+//Download All Links with IDM dialog
+1385=Hide images located on this web page
+//Options->General dialog
+1381=Use advanced browser integration
+20547=The switching between basic and advanced browser integrations may require system reboot. Are you sure you want to continue?
+//new dialog
+230=Checking Internet Connection
+1382=Check
+20536=IDM is downloading a small test page to check your Internet connection. Please wait a few seconds
+20537=IDM is testing your Internet Explorer. Please wait a few seconds while Internet Explorer loads a small test page
+//Problem report dialog
+232=Internet Download Manager Problem Report
+20546=We have created a configuration report that you can send us. Please send us the following information to help us to fix this problem in future versions of IDM. This data is of technical kind. We don't collect your personal information, and we will treat this report as confidential and anonymous.
+1386=Add any comments and  requests below if you wish
+1391=If you want the notification when the problem will be resolved, please add your e-mail below
+20545=Sending data...\r\nPlease wait a few seconds
+1390=Send
+
+//new messages
+20533=IDM has detected that you are using a proxy server in Internet Explorer. Would you like to use the same proxy settings in IDM?
+20534=First run of Internet Download Manager
+20535=IDM has detected that you are using Windows DialUp networking to connect your modem to the Internet. Would you like to use these settings in IDM?
+
+20538=Cannot download the test page. It's possible that Internet Download Manager network integration conflicts with another Internet application or a firewall. IDM will turn off advanced browser integration to restore your original settings. You may turn on advanced browser integration later in IDM->Options->General dialog
+20539=You need to reboot your computer in order to restore original settings. Please save your work and close all applications now, the computer will reboot after you press OK button.
+20540=Internet Download Manager network integration has been installed successfully. In a rare case the network integration may conflict with a new installed 3rd-party Internet application. If you find any problems with network integration, please uncheck \"Use advanced browser integration\" box in IDM->Options->General dialog
+20541=You have turned off advanced browser integration. If you found a problem with advanced browser integration, we would like to fix the problem for you. In order to fix the problem, we need to collect and analyze some technical information about your computer configuration and installed Internet applications. IDM will collect and show you this information on the next stage before sending it to our support department.\r\n\r\n Would you like IDM to generate this information?
+20542=Turning off advanced browser integration
+20543=IDM is trying to download a test page to check your Internet connection. Please ensure that you are connected to the Internet. If you have a firewall, please ensure that the new version of IDM has permissions to access the Internet before proceeding. Then press \"Check\" button below, and IDM will try to download the test page again.
+20544=IDM has changed its network integration and need to check your Internet connection again. If you are not connected to the Internet please connect and press \"Check\" button.
+20548=Internet Download Manager network integration has been changed. You need to reboot your computer, because your Internet Applications will not communicate in the Internet properly until reboot.\r\n\r\nPlease save your work and close all applications now, the computer will reboot after you press OK button.
+
+//v4.01 build 4
+20549=This version of Internet Download Manager has Advanced Browser Integration feature. The installation of this feature may require system reboot.\r\n\r\nWhen Advanced Browser Integration is turned on, IDM can catch those downloads which were impossible to catch before in IDM, or in any other download manager. Also when using the integration, IDM can be integrated into any browsers and Internet applications to take over your FTP/HTTP downloads.\r\n\r\nIn a rare case this integration may conflict with a new installed 3rd-party Internet application. If you find any problems with network integration, you may uncheck \"Use advanced browser integration\" box in IDM->Options->General dialog to turn it off.\r\n\r\nDo you want to install Advanced Browser Integration?
+20550=Advanced Browser Integration has been installed successfully!
+
+//menu "File->Redownload"
+33009=Redownload
+
+//new (since v4.00) toolbar buttons of the main window
+//Please try to make all inscriptions for the buttons on the toolbar shorter. 
+//A long inscription can make all buttons wider and they may cross the border 
+//of the dialog.
+20551=Start Queue
+20552=Stop Queue
+
+//v4.01 build 5
+20553=Internet Download Manager automatically captured the download link from another Internet Application when it tried to download a file. If you DON'T WANT to download this file with IDM, please open Options dialog by clicking on Options button\r\n\r\n 1. If you don't want to download this type of files with IDM, you may delete the corresponding file type (file extension) from the list of automatically captured file types.\r\n\r\n 2. If you don't want to download any files from a particular site with IDM, you may add this site to the exclude list of sites.
+236=IDM tip: Automatic link capture
+1393=Don't show this tip again
+1397=IDM has a flexible mechanism to take over or ignore downloads from another Internet Applications. Would you like to read more?
+1396=Read more
+
+//v4.02
+20569=This error message is possible if IDM was used on several computers under the same Serial Number. Please note that IDM has per computer license. In order to use IDM on several computers at the same time please obtain licenses for each one.
+20570=Small Buttons
+20571=Large Buttons
+20572=Classic Buttons
+
+//new main menu items
+m33001=Toolbar
+33510=Classic Buttons
+34010=Small Buttons
+34011=Large Buttons
+
+//a new (since 4.401) button on the Options dialog
+1371=Help
+
+// The abbreviation of second, kilobytes, megabytes and gigabytes, 
+// it's used when denoting download speed measurement units, 
+// e.g. KB/sec --- kilobytes per second, etc.
+20575=sec
+20576=GB
+20577=MB
+20578=KB
+20579=Bytes
+
+//v4.03
+20588=Can not rebuild the downloaded file. The build sequence of downloaded parts got broken. Find below possible causes of this problem.\r\n\r\n 1.	The computer has been shut down unexpectedly because of power outages during downloading/assembling file parts.\r\n 2.	Another application or user killed Internet Download Manager process during downloading/assembling file parts. Please notice that it may take a while to rebuild large files. Please don't worry, be patient, and wait until IDM finishes assembling. Please don't terminate Internet Download Manager process from Task Manager.\r\n\r\nIf these events did not occur, please send %s file (if it exists) to Internet Download Manager support department for analysis.
+
+
+//v 5.00 --- grabber
+1429=< Back
+1430=Next >
+
+1405=Add Filter
+1421=Add Filter
+1437=Search files on this site only
+1459=Start downloading all matched files at once
+1471=You can explore the site at first, check the files that you need, and download them in the main Grabber window, or add them to the main list of IDM. This option downloads all explored files immediately.
+1515=Download the following files (file types)
+1516=Don't download the following files (file types)
+1480=Not less than
+1482=Not more than
+1483=Download the files located within the following paths/domains only :
+1486=Don't download the files located within the following paths/domains:
+1517=Download if file size is
+1488=Use semicolons ( ; ) to separate entries.
+
+241=IDM Site Grabber
+1446=Files Downloaded:
+1448=Files Found:
+1450=Web pages processed:
+
+244=Filters
+1423=Add
+1424=Edit
+1425=Delete
+
+245=Filter
+1426=Name
+1427=Mask
+
+1414=Grabber Project Name
+1510=Start page/address
+1439=Use authorization
+1441=Enter login and password manually at the following web page:
+1511=Project template
+1470=If you select a project template, the wizard will make the required project settings for the selected template on the next steps. Note that you may always change any settings manually.
+
+1514=Use original relative subfolders
+1468=Convert the links in downloaded html files to the local files for offline browsing
+1469=Overwrite existing files
+1436=Add checked files to IDM main list and to download queue on closing the grabber
+
+262=Settings of IDM Grabber
+1518=Use link texts as download descriptions when adding files to IDM main list
+1466=files to explore at the same time (1 to 10)
+1467=files to download at the same time (1 to 10)
+1509=Please note that a web server may reject requests if you set a large number of files to explore (download) at the same time.
+
+1416=Don't explore parent directories
+1490=levels within the base site
+1435=Explore the whole site
+1445=Explore the specified number of link levels:
+1491=levels on other sites
+1474=Explore web pages within the following paths/domains only:
+1476=Don't explore web pages within the following paths/domains:
+1512=At this step you should specify what web pages to explore to find the required files. At the next step, you will be able to set file types, location, and other filters.
+1489=What is the number of link levels?
+1493=Explore all sites within the main domain
+1494=Ignore popup windows
+
+268=Template Name
+1508=Please enter a name for the grabber template
+
+269=Saving the project of IDM Grabber
+1507=Save this project with the following name
+1513=Don't show this dialog if the name is unique
+
+270=Load project
+
+32811=Tutorials
+34022=Grabber Help
+      
+
+m1458=Project
+1458=New
+1438=Load...
+1442=Save
+34020=Save current settings as a template
+m34013=Recent Projects
+34013=Recent Projects list
+m1457=Options
+1457=Grabber Settings
+34021=Schedule the project
+
+t1398=Start Explore Site
+t1401=Stop Explore Site
+t1353=Check All Files
+t1354=Uncheck All Files
+t1432=Start Download checked files
+t1433=Stop download checked files
+t1434=Add checked files to the main IDM list and to the download queue
+
+
+20580=Custom settings
+20581=All Pictures of the web site
+20582=Audio files from the start page and from one next level
+20583=All Video files of the web site
+20584=All files of the web site except web pages and images
+20585=The whole web site
+
+20589=Web content
+20590=Advanced
+20591=Grabber projects
+20592=IDM Grabber
+20593=Please enter start page/address
+20594=Start page/address
+20595=Please enter login and password or uncheck the \"Use Authorization\" checkbox
+20596=Please enter manual login page or uncheck the corresponding checkbox
+20597=Manual login page
+20598=No checked files!
+20599=%ld files were added to the main IDM list.
+20600=Cannot add files. Too many files are checked. Please download them in this project by clicking \"Download Checked\" toolbar button.
+20601=Cannot add new files. The main IDM list contains too many files and it may slow down IDM. Please delete some files from the main list.
+
+20602=This name is reserved. Please select another name for your template.
+20603=The template with such name already exists. Do you want to replace the template?
+20604=Save the grabber project?
+
+//right click menu
+20605=Open project
+20606=Schedule project
+20607=Delete project
+
+20608=Please close the running grabber project at first.
+20609=Schedule the grabber project
+20610=Coming soon!!!\r\n\r\nCheck this feature in the next version of IDM
+
+//displayed statuses
+20611=Exploring site
+20612=Downloading
+20613=Complete
+20614=Stopped
+
+20615=The project with \"%s\" name already exists. Please select another name.
+20616=There are no saved projects of IDM grabber
+20617=Please select the project name!
+20618=Do you want to delete the \"%s\" grabber project?
+20619=Invalid number of files explored at the same time. Please set a correct number.
+20620=Invalid number of files downloaded at the same time. Please set a correct number.
+20621=Cannot open the file \"%s\"\r\n\r\n%s
+20622=Would you like to download and install IDM Grabber help file (about 100 KB) from IDM home site ?
+20623=Cannot load the project.\r\nMemory allocation error.
+20624=Cannot load the project.\r\nThe file of grabber project is corrupt or its version is not acceptable.
+20625=The file of grabber project is corrupt. Several files have not been loaded
+20626=Cannot load the template.\r\nThe file of template information is corrupt or its version is not acceptable.
+20627=Loading grabber template
+20628=Saving grabber template
+20629=Saving grabber project
+20630=Loading grabber project
+      
+//step dialogs captions
+20631=IDM Site Grabber. Step %d --- %s
+20632=Set start page
+20633=Save files to
+20634=Set explorer filters
+20635=Set file filters
+
+20636=Manual login page
+20637=Press the OK button when login process completes
+20638=OK
+20639=Cancel
+
+//v4.04
+20640=If you plan to take over downloads from Internet Explorer only, then you don\'t need this feature, and you should answer \"No\".
+
+//v4.06
+20641=Connecting to
+20642=Realm:
+1534=Save this password in IDM password list
+1536=Type your user name and password.
+1537=User name:
+1538=Password:
+
+//v4.07
+
+280=Batch download
+1553=It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc., img100.jpg to IDM download queue. Use the asterisk wildcard for the file name pattern. \nFor example:   http://www.internetdownloadmanager.com/pictures/img*.jpg
+1540=Numbers
+1541=Letters
+1556=From:
+1557=To:
+1547=Wildcard size
+1555=Replace asterisk to
+1558=First file:
+1559=Second file:
+1560=Last file:
+
+20643=Check all selected files
+20644=Uncheck all selected files
+
+1552=Replace file names using asterisk wildcard for the file name pattern:
+
+34024=Add batch download
+
+20645=There is no asterisk wildcard in URL to create a download file list!
+20646=Batch download
+20647=Too many files. The number of files should not exceed 1000. Please select another \"from : to :\" range.
+20648=Save to directory/category
+
+//v5.00 beta
+
+20574=Grabber
+20649=Please enter the logout page or uncheck the corresponding checkbox
+
+20554=All Files
+20555=Images Files
+20556=Video Files
+20557=Audio Files
+20558=Executable Files
+20559=Compressed Files
+20560=PDF Document Files
+
+20561=Don\'t use exclude filter
+
+20562=Site Map
+20563=Settings
+
+20564=Filter name
+20565=Mask
+20566=Please fill the filter name
+20567=Please fill the mask
+20568=The filter with \"%s\" name already exists. Please choose another name.
+
+20650=Please wait...
+20651=Deleting temporary files
+20652=Saving Grabber project
+20653=Deleting Grabber project
+20654=Applying changes
+20655=Loading Grabber project
+20661=Checking for changes
+20662=Downloading the manual login page
+
+20656=There is not enough free space on drive %s to process the grabber project. Please free some space and try again.
+20657=There is not enough free space on drive %s to open the grabber project. Please free some space and try again.
+20658=Cannot open the project. Some of project files have been corrupted or deleted.
+
+20659=Complete start page with all pictures, styles, and scripts for offline browsing
+20660=Complete start page
+
+20663=Cannot start downloading the manual login page. Please check the URL syntax.
+
+33010=Run site grabber
+
+1563=Press Advanced button to enable manual login or to disable a logout page
+1561=Don't open the logout page:
+1564=Many sites have a logout page(s) that the Grabber should not open.  You may use asterisk wildcard here to specify a pattern for different logout pages.
+1571=Hide duplicate files found in different locations
+1565=Process JavaScript
+1567=Use this option carefully. What is the risk?
+1573=Look up files in IE cache before downloading
+1568=Use asterisk as a wildcard pattern. Use commas without spaces to separate entries 
+
+//grabber dlg tree
+20664=All Files
+20665=Link View
+20671=Folder View
+20667=Other sites
+20668=sites
+
+20669=Exclude filters
+20670=Include filters
+
+t34023=Show grabber statistics
+271=IDM Grabber Statistics
+1574=Status:
+1575=Web pages processed
+1576=Simple
+1577=Advanced
+1578=Files
+1579=Total
+1580=Explored
+1581=Matched
+1582=Downloaded
+
+//v5.00 build 3
+20672=Thumbnails View
+20673=No downloaded files
+
+20674=Not Found
+20675=Forbidden
+20676=Error
+
+//v5.01
+284=Schedule the grabber project
+1583=One-time exploring/downloading
+1584=Periodic synchronization
+1585=Explore only
+1586=Explore site and download matched files
+1587=Download checked files
+1588=Step 3. Schedule
+1601=Step 2. Select action
+1600=Step 1. Select type
+1593=Project:
+1590=Open the following file when done:
+1595=Start again every
+1597=hours
+1598=min
+1599=Daily
+1602=Note: IDM should be running in system tray at the specified time to start a scheduled project
+20677=To use project scheduler you should save the project at first. Save the project now?
+20678=Internet Download Manager has finished processing of grabber project. According to project scheduler settings your computer is shutting down.
+t33010=Run site grabber
+t34021=Schedule the project
+t34025=Update all
+20679=The scheduled grabber project could not be started at %d:%02d because the project was running at this time.
+20680=The scheduled grabber project could not be started at %d:%02d because the project settings were being edited at this time.
+20681=The Java-script will not be processed for the web pages which have been already explored/processed. If you want to process Java-script for these pages you will need to press \"Update all\" toolbar button on the Grabber Action dialog.
+20682=The update button will update the project by (a) starting to explore the site from the start page, (b) updating files if they have been changed on the server, and (c) downloading new files.
+20683=The update button will update the project by (a) starting to explore the site from the start page, (b) updating downloaded and checked files if they have been changed on the server.
+20684=Note that the old files that have been found before the update won't be deleted. The grabber will parse all web pages on the site again, and it may take a while.\r\n\r\nAre you sure you want to update this project?
+
+//version 5.02
+20685=Rename project
+20686=Minimize to system tray
+20688=Restore all download windows
+20689=You may turn on this dialog in \"Options->Downloads\"
+20690=IDM settings
+20691=Downloaded %s (%I64d Bytes)
+20692=The file may not have been downloaded completely because the file size is unknown.
+20693=Remember this path for \"%s\" category
+20694=Download complete
+1610=Address
+1611=The file saved as
+1606=Open folder
+1607=Don't show this dialog again
+t1608=Browse
+20695=IDM Downloads
+1615=Ignore file modification time changes when resuming a download
+1613=Read more
+20696=IDM checks for a new release every 2 weeks by requesting an update page from its home site. If your firewall is blocking the update request of IDM and shows a corresponding warning message, you should understand that the request is OK and it's safe to allow it.
+1617=Address
+1619=Address:
+1618=You may use asterisk as a wildcard pattern
+
+//Please note that the old menu item string changed from m32771=URL to m32771=Tasks
+//also strings 32771 and 148 have been changed
+
+//v 5.02 Build 2
+1621=Update notice
+290=IDM update notice
+20697=No minimized downloads
+
+// v 5.02 Build 3
+1622=Note: These settings don't relate to queue processing
+
+// v 5.02 Build 6
+20698=Browse
+
+// v 5.02 Build 10
+20586=Find below possible reasons for this error:\r\n\r\n 1. The Internet Connection not found. Please check your Internet Connection.\r\n\r\n 2. You have a firewall application on your computer, and you have just installed, replaced or updated your current version of Internet Download Manager. Please check your firewall settings and ensure that IDM has permits to access the Internet.\r\n\r\n 3. A service that finds servers in the Internet called Domain Name Service (DNS) has temporary problems, or the network connection between DNS and your computer gets broken. It's possible that you need to reboot your computer.\r\n
+1570=Referer:
+
+// v 5.02 Build 12
+20587=When trying to resume the download, Internet Download Manager got a response from the server that it doesn't support resuming the download. \r\nIt's possible that it's a temporary error of the server, and you will be able to resume the file at a later time, but at this time IDM can download this file from the beginning. \r\n\r\n Do you want to download this file from the beginning?
+
+// v 5.03
+20699=The file types that are not listed in any other category
+20700=You pressed on "Download Later" button, but actually IDM had downloaded a part of the file already. IDM always starts downloading while displaying "Download File Info" dialog. You may turn this option off in "Options->Downloads" dialog
+20701=Download later
+20702=Temporary directory is required for storing file parts during download.\n If you have several physical drives on your computer, you should select different physical drives for temporary directory and "Save To" folders for faster assembling of downloaded files.
+20703=Automatically put in \"%s\" category the following file types:
+20704=Save to
+20705=Categories, file types, folders
+1623=Start downloading immediately while displaying "Download File Info" dialog
+
+292=Rebooting computer
+1627=Stop
+20706=Rebooting in %d seconds
+20707=Reboot now
+
+// v 5.04
+//Options->File Types and Options->General changes (for basic integration)
+20708=File types
+20709=Downloaded file types
+20711=Note: Opera and OLD Mozilla based browsers can be integrated with IDM using plugins. This integration type does not support server exceptions list to prevent downloading with IDM. Also when you change file types list you need to restart these browsers to reload plugins.\n These restrictions are not applied if you use \"Advanced browser integration\" on \"General\" tab.
+1632=Details
+1633=Add browser...
+1634=Reintegrate All
+20710=Note: Opera and OLD Mozilla based browsers can be integrated with IDM using plugins. This integration type does not support special keys to prevent or force downloading with IDM from these browsers.\n If you want to prevent or force downloading with IDM by pressing special keys, you should use \"Advanced browser integration\".
+
+//MessageBoxes
+20713=IDM browser integration
+20712=IDM cannot find %s browser on your computer. Please locate the browser executable file on the next dialog.
+20714=The integration into browsers by using plugins has failed!
+20715=Plugins for %s browser have been installed.
+20716=Plugins for %s %s browser have been installed.
+20717=Plugins for %s browser have been removed.
+20718=Please restart the browser to apply changes.
+20719=Please locate the browser executable file on the next dialog.
+20720=Cannot install idmmzcc.xpi browser extension for Mozilla Firefox!
+20722=IDM has detected that %s %s browser is default browser on your computer. \n Would you like to integrate it with IDM?
+20723=Cannot install idmmzcc.xpi browser extension!
+20724= %s %s browser will be opened now to install the extension for integration with IDM.\n Please confirm the installation of idmmzcc.xpi extension from Tonec Inc. on corresponding browser dialog and restart the browser after the installation.
+20725=Cannot install plugins for %s %s browser!
+20726=IDM has been successfully integrated into Internet Explorer.\n You need to restart IE to apply changes.
+20727=IDM detected that %s %s browser had been also installed on your computer. \n Would you like to integrate it with IDM as well?
+20728=The selected browsers will be opened now to install the extension for integration with IDM.\n Please confirm the installation of idmmzcc.xpi extension from Tonec Inc. on corresponding browser dialog and restart the browser after the installation.
+20729=Plugins for the selected browsers have been installed.\n Please restart the browsers to apply changes.
+20730=IDM has been already integrated into Internet Explorer!
+20731=IDM cannot find this browser in basic integration database. You should try advanced browser integration to catch downloads from this browser.
+20732=Cannot install plugins for browsers with corresponding type of integration!
+
+//new dialogs
+296=Browsers integration
+1635=IDM has detected the following additional browsers on your computer. Please select browsers that you want to integrate with IDM.
+297=Browser details
+1636=Add version...
+20733=Browser
+20734=Type of integration
+20735=Path
+20736=Extension
+20737=Plugins
+
+//new menu item on main dlg popup menu and new button on Download complete dlg
+20738=Open with...
+1639=Open with...
+
+//
+20739=Locate the browser
+
+// v 5.05
+20740=IDM is downloading this file now!
+20741=Duplicate download link
+298=Duplicate download link
+20742=Show a dialog and ask what to do.
+20743=Add the duplicate with a numbered file name
+20744=Add the duplicate and overwrite the existing file
+20745=If existing file is complete, show download complete dialog; otherwise resume it.
+1641=This file already exists in your download list. You may choose one of the following options, or press Cancel button to skip the download of this file
+1645=Remember my selection and don't show this dialog again.\r\n You may change it in IDM Options->Downloads at a later time.
+1646=If a duplicate download link is added:
+
+20746=Internet Explorer, MSN Explorer, and IE based browsers
+20747=Netscape 8.0 and later
+20748=Netscape 7.xx and 6.xx
+
+// v 5.05 build 2
+20749=You may drag & drop this file
+//Dear translators, if you added "CompleteDlg.htm" topic to your help file, or you did not translate the help file and use the English version, please add and translate the phrase "Press F1 to read more" at the next line.
+20750=Drag this icon to start the drag and drop operation for the downloaded file.
+//or 20750=Drag this icon to start the drag and drop operation for the downloaded file.\r\nPress F1 to read more.
+20751=Drag and drop the downloaded file
+
+// v 5.07
+1647=Continue
+20754=You\'ll need to provide administrator permissions to save files in the selected location
+20755=You\'ll need to provide administrator permissions to perform this operation
+
+// v 5.07 build 2
+20756=The IDM Installation program must reboot your computer to replace files that were in use. Press OK button to reboot your computer now
+20757=Confirm reboot
+20758=Internet download manager has been installed successfully. It will start automatically and take over downloads from your browser.
+20759=You may also start it from \"Start -> All Programs -> Internet Download Manager\" menu.
+
+// v 5.07 build 6
+//new checkbox on Options->General
+1650=Run module for click monitoring in IE-based browsers (MSN, Avant, etc)
+
+//v 5.08 build 5
+//new dialogs
+302=Cancelling an automatically started download
+1651=You have cancelled this download twice.\n\n If IDM always takes over this download by mistake, you may add this address or this site to IDM list of exceptions:
+1652=Don't start downloading automatically from this site:
+1653=Don't start downloading automatically from this address:
+1655=Also you may edit exception lists on \"Options->File Types\" tab of the options dialog
+1654=Don't show this dialog again
+
+303=The list of address exceptions
+1661=Don't start downloading automatically from the following addresses:
+1659=Show the dialog to add an address to the list of exceptions for a twice-cancelled download
+
+304=Add an address to exceptions list
+
+//changes in "Options->File Types" dialog:
+1656=Edit list ...
+//label 1372 was divided into 2 parts
+1667=Don't start downloading automatically from the following sites:
+1662=(separate names by spaces)
+
+//v 5.08 build 7
+20763=The requested file looks like html web page.\r\n\r\n The server sent an html page on the second request. Some servers don\'t allow requesting the same file twice. Since you have \"Start downloading immediately while displaying Download File Info dialog\" option turned off, IDM sent the first request to find out file type and size, and sent the second request when you pressed on \"Start download\". \r\n\r\n Try to turn on \"Start downloading immediately while displaying Download File Info dialog\" option in \"Options->Downloads\", refresh the page in your browser, and try to download this file again.
+
+//v 5.09 build 4
+305=IDM could not take over the download
+20764=Some sites do not allow requesting the same file twice.\r\n\r\n The browser made the first request of \"%s\" file and then when IDM tried to request the same file again, the site sent a web page to IDM instead of the download.\r\n\r\n To take over this download you can set a special key in \"IDM Options->General->Keys...\". Press and hold this key while clicking on download link/button so that IDM could take over the download before the first browser request. Note that \"Ins\" key should work for most browsers.
+
+//v 5.11
+//new scheduler dialog
+308=Scheduler
+1675=New queue
+1678=Delete
+1684=Queues
+20783=Queues
+306=Schedule
+1680=Number of retries for each file if downloading failed :
+307=Files in the queue
+1687=Download limits
+20765=Download limits
+20767=Queue # %ld
+20768=Main download queue
+20769=Synchronization queue
+
+20770=Create new queue
+20771=Move to queue
+20772=Add to queue
+20773=Start now
+20774=Stop
+20775=Edit queue
+20776=Schedule
+20777=Do you really want to delete %s?
+20778=Start %s
+20779=Stop %s
+20780=IDM Queues
+20781=The pictures in \"Q\" column show which queue files belong to.\r\nYou can move files from one queue to another with file context menu.\r\nFor more information about queues, please refer to Scheduler help file.
+20782=Would you like to download and install \"IDM Scheduler and queues\" help file (about 100 KB) from IDM home site ?
+1685=You have scheduled the start time of queue processing.\r\nPlease note that in order to start the queue at the specified time, it's necessary to have IDM running at that time at least in the taskbar notification area - tray (see the picture below)
+310=Enter queue name
+1686=Enter a name for the new queue that will be displayed in the list of queues
+
+//menu items
+m34026=Start queue
+m34028=Stop queue
+34029=Scheduler and queues
+//tooltips for "Start queue" and "Stop queue" toolbar buttons.
+t34030=Start main download queue, or choose a queue to start from drop-down list
+t34031=Stop main download queue, or choose a queue to stop from drop-down list
+
+//v 5.11 build 3
+1679=One-time downloading
+
+//v 5.11 build 5
+20786=The data transfer has been interrupted and the server does not support \"resume\". It\'s only possible to download this file from the beginning.\r\n\r\n There are several possible ways to solve the problem:\r\n 1. It\'s possible that the server had temporary problems. Try to resume this download at a later time.\r\n 2. You can leave this file alone in the queue (create another new queue) and start the queue. In this case IDM will retry to download the file from the beginning until it downloads the file successfully.\r\n To achieve the best results, you should also set 1 connection for this site in the list of exceptions in IDM \"Options->Connection\" tab.\r\n
+20784=\"IDM CC\" extension for Mozilla based browsers has changed in this version of IDM. You will need to reinstall the extension to use new features. Do you want to reinstall the extension for %s %s browser?
+20785=\"IDM CC\" extension for Mozilla based browsers has changed in this version of IDM. You will need to reinstall the extension to use new features. Do you want to install the new  \"IDM CC\" extension for browsers which have an old \"IDM CC\" extension?
+
+//v 5.11 build 7
+//Items in context menu of browsers:
+20810=Download with IDM
+20811=Download FLV video with IDM
+20812=Download last requested FLV video
+20813=Choose from 10 last requested FLV videos
+20814=Download last requested FLV video with IDM
+20815=Download FLV videos with IDM from 10 last requested
+20816=Download all links with IDM
+20817=Download FLV video content with IDM
+
+20790=Saving FLV video
+20791=You can save FLV videos that you like by using \"Download FLV video content with IDM\" menu item in browser context menu. \r\n\r\nBrowser Context menu shows when you right click on a web page (but not on an FLV player) in your browser or by using context menu key on the keyboard
+20792=Cannot find FLV video links on this web page.\r\nIt\'s possible that your browser has not requested the video file yet. You will need to wait until your browser makes the request and try again. In some cases you just need to press \"Play\" button in your web player.
+20793=Download with IDM
+20794=Download All with IDM
+20795=Cannot find the links!\r\nIf this page does have links, please refresh this page, and try again. If the problem persists, please contact IDM support team.
+20796=Cannot find any FLV video links!
+20797=Cannot get internet video links requested by explorer!\r\nYou (or some peculiar spyware remover program) have disabled IDM Browser Helper Object in your IE. Please use \"Tools->Manage Add-ons->Enable or Disable Add-ons\" Internet Explorer menu item. Then find \"IDMIEHlprObj Class\" add-on and enable it.
+20798=Cannot connect to IDM interface that monitors internet video links requested by explorer.\r\nPossible causes:\r\n - You did not reboot your computer after upgrading IDM to the latest version. Please reboot your computer and try again\r\n - IDM was not installed correctly. Please try to download the latest version of IDM from its official site and try it again
+
+//new feature in "Options->General" dialog:
+1688=Edit...
+1689=Customize IDM menu items in context menu of browsers
+334=Internet Explorer and IE based
+335=Firefox and other Mozilla based
+1696=Selected menu items will appear in browser context menu:
+20818=Please restart Internet Explorer to apply changes
+20819=Changing IE context menu
+
+//v 5.11 b8
+20820=Exit now
+20821=Exit IDM
+20822=Internet Download Manager has finished queue processing. According to scheduler settings IDM is going to exit. But you have other downloads in progress which will be stopped on exit. Press Cancel button not to exit.
+
+//v 5.11 build 9
+20823=You have cancelled similar downloads.\n\n If IDM always takes over such downloads by mistake, you may add this site or a pattern for similar addresses to IDM list of exceptions:
+20824=Don\'t catch downloads from similar addresses by using this pattern:
+336=Report for IDM developers
+1702=You can send a report to IDM developers about the downloads that were taken over by mistake to make a workaround for this site in the future versions of IDM
+1698=Added the following exception:
+1700=The referrer URL from which the download was taken over by mistake:
+1703=You may use the asterisk wildcard for the address pattern.
+
+//v5.12
+20825=(Limited)
+1707=Use Speed Limiter
+337=Speed Limiter settings
+1704=Always turn on Speed Limiter on IDM startup
+1705=Show \"Use Speed Limiter\" checkbox on \"Download progress\" dialog
+1706=Remember user-made exceptions on \"Download Progress\" dialogs for using Speed Limiter independently whether global Speed Limiter is turned on or off
+1708=Maximum download speed for one file
+1709=KBytes/sec
+1710=Note: Internet servers may break connection when the speed is too limited! Thus it's not recommened to use Speed Limiter to download from servers that do not support \"resume\" feature.
+1711=Speed Limiter settings for individual downloads
+m34033=Speed Limiter
+34033=Turn on
+34034=Turn off
+34035=Settings...
+
+//v5.12 build 5
+20831=If an FLV video on the web page is played by your browser, it is possible that IDM cannot associate this FLV link with this web page. You should try to use \"Download FLV videos with IDM from 10 last requested\" browser context menu item.\r\n(The context menu of browsers may be customized in \"IDM Options->General tab\")
+20830=A CRC error occurred while downloading. That means that you had some problem with your hard disk. You should scan your disk for errors by using \"Error-checking\" on disk properties->tools Windows dialog.
+
+//5.12b7
+20832=You\'ll need to provide administrator permissions to register IDM for all users on this computer
+
+//5.12b8
+20837=Confirm deletion of downloads
+20833=The selected downloads are not complete. Are you sure you want to delete them from IDM list of downloads?
+20834=The selected download is not complete. Are you sure you want to delete it from IDM list of downloads?
+20835=There are incomplete downloads among selected ones. Are you sure you want to delete them from IDM list of downloads as well?
+20836=Are you sure you want to delete all completed downloads from IDM list of downloads?
+1715=Are you sure you want to delete selected downloads from IDM list of downloads?
+1713=Delete completely downloaded files from your hard disk as well. Be careful !
+
+//v5.14
+20850=video
+20851=audio
+20852=Download this %s
+20853=Download this %s with IDM
+20854=About this panel
+20855=Close
+20856=This is IDM download panel.\r\n It can be customized or turned off on \"IDM->Options dialog->General tab\"
+20857=IDM download panel
+20858=Download %s from this page
+20859=Download %s from this page with IDM
+20860=Download all
+20861=%ld %s files
+20862=file
+
+//new on Options->General
+1724=IDM Download panel for web-players in browsers
+1727=IDM can show its Download panel on a web-player in a browser when IDM detects a multimedia request from the web-player
+1728=Panel view:
+1717=Full mode
+1718=Mini mode
+1726=Show IDM download panel for the following file types:
+20863=Note: If you uncheck a file type on the list above and if the file type is in the list on \"Options->File Types\" tab, downloads of this file type are captured by IDM automatically and won\'t be played in the web-player. If you want to prevent it, check the box below:
+1720=Don't capture downloads from web-players automatically
+
+//on Scheduler dlg
+1729=Start download on IDM startup
+
+20864=You can use integration into this browser after enabling \"Advanced browser integration\" feature on this dialog
+1731=Warning: You are running IDM with Administrator privileges. \r\n IDM won't be able to take over downloads from browsers in this mode.
+20865=Firefox cannot transfer file download to Internet Download Manager because you have \"Run this program as an administrator\" box checked on the windows file properties dialog of IDMan.exe. \r\n\r\nPlease open IDM folder, right click on \"IDMan.exe\", select \"Properties\" menu item, switch to \"Compatibility\" tab, and remove the tick from \"Run this program as an administrator\" checkbox.
+
+//v5.16
+20867=Cannot resume downloading the file:
+20868=IDM is waiting for the new address to resume the file:
+20869=It\'s possible that the address of the file is not valid anymore or your session has expired.
+20870=Is this the new address for your expired download?
+20872=Refresh download address
+20873=IDM is waiting for a new address for another expired download. Only one expired download should use this feature at the same time.
+20874=IDM will open a web page in your browser where it captured this download. Please start the download of the same file from your browser again, and IDM will try to capture a new address or new session data to resume this download
+20871=Waiting for new data
+1732=Stop waiting
+20875=New link address for this file was received successfully.
+20876=Please start the download of the same file from your browser manually, and IDM will try to capture a new address or new session data to resume this download
+20877=Try to refresh the download session and get a new address by using \"Refresh download address\" menu item of the right click file menu in IDM download list. \r\nOr Try to delete this download, then start it again from your browser to download it with IDM from the beginning.
+20878=Downloading owner web page to refresh link address
+20879=The web site sent a web page instead of a file when IDM requested this file second time. Probably this site uses temporary links and does not allow requesting the same address twice.\r\n\r\nTry to delete this download, then start it again from your browser and, when IDM captures it, download it without a stop/pause.
+1741=The web page which this file was obtained from:
+20880=Checking address: %s
+20881=You have not checked any file to download!\r\n If you don\'t want to download anything please close \"%s\" dialog using \"Cancel\" button.
+20882=Adding files to download with IDM
+1739=Show queue selection panel on pressing "Download Later"
+1738=Show queue selection panel on adding batch downloads
+1735=Add files to the queue:
+20884=Don\'t add to any queue
+1736=Start queue processing
+1737=Don't ask me again
+20883=You may turn on this panel in \"Options->Downloads\"
+
+//v5.17b4
+34036=Add batch download from &clipboard
+20885=Several URLs found in clipboard. Do you want to download them?
+20886=Batch download from clipboard.
+20887=Cannot find any web address in the clipboard!
+
+//v5.18b3
+m34037=IDM tray icon
+34037=3D style
+34038=Classic style
+34039=Don't show
+
+//v5.18b5
+20889=Your license for Internet Download Manager has expired.\r\n IDM has stopped working. Please obtain a new license to use IDM
+20890=Attention:\r\nYour license for IDM will expire in %ld days.\r\n\r\n Please note that \"Registration->Registration\" menu item is disabled now,\r\n but it will be enabled once your license expires
+
+20891=You have NOT checked any days of week when the scheduler should start!
+20892=Start daily
+
+20893=You have entered a space before the user name. If the space was entered by mistake, would you like IDM to delete the space?
+20894=You have entered a space after the user name. If the space was entered by mistake, would you like IDM to delete the space?
+20895=You have entered a space before the password. If the space was entered by mistake, would you like IDM to delete the space?
+20896=You have entered a space after the password. If the space was entered by mistake, would you like IDM to delete the space?
+
+//5.19
+1748=Customize IDM Download panels in browsers 
+20899=For web-players
+20900=For selected files
+1749=IDM can show Download panel on a web-page when you select a text that contains download links.
+20901=(Currently this feature works for Internet Explorer, IE based browsers, Firefox and Mozilla-based browsers)
+20903=Download selected file(s) with IDM
+1744=Show Download panel for any selected links
+1745=Don't show Download panel for selected links
+1746=Show Download panel for selected links for the following sites only:
+1751=Capture downloads from the following browsers:
+1742=Check All
+1743=Clear All
+
+//5.19b3
+20904=IDM cannot find a component that installs/uninstalls advanced browser integration. Please reinstall IDM.
+20911=IDM will download a web-page instead of a file.
+20909=Would you like to know how to download files from rapidshare with IDM?
+20910=Would you like to know how to download from file sharing sites with IDM?
+20905=Cannot transfer the download to IDM
+20906=It\'s possible that your browser and IDM are set to run under different privileges (different Elevation levels).\r\n\r\nIf you run IDM using \"Run as an administrator\" menu item, please exit IDM (pick \"Tasks->Exit\" menu item from IDM main window) and run IDM again normally.\r\n\r\nMaybe you have \"Run this program as an administrator\" box checked on the Windows file properties dialog of IDMan.exe. Please open IDM folder, right click on \"IDMan.exe\", select \"Properties\" menu item, switch to \"Compatibility\" tab, and remove the tick from \"Run this program as an administrator\" checkbox. Also you need to remove the compatibility with previous versions of Windows if there are any enabled. Please restart IDM after that.
+20907=If \"Run this program as an administrator\" or \"compatibility with previous versions of Windows\" boxes are not checked for IDM, please uncheck them on Windows properties of your browser.
+
+//v6.0b
+20897=video %dx%d, duration %d:%02d
+20912=Duration
+20913=Please note that if you have several users on your computer, advanced browser integration will be turned off for all users.
+20914=After integrating Internet Download Manager into the new application you may turn off \"Detect New Applications\" option for better performance.
+20915=This is a BETA version of Internet Download Manager.\r\nIt will install a new network driver, which significantly improves integration with web players and changes old integration with several browsers like Chrome or Opera. If you encounter any problems when connecting to the Internet, for example, a system freezing, or crashes, etc., please open IDM options and turn off \"Use advanced browser integration\" checkbox on General tab. It will turn off the new driver.
+
+//v6.03b2
+20919=IDM found out that you computer might not have a player that would play %s videos. You will need to install any %s player.\r\n\r\nWould you like to read about a %s player?
+20920=%s video has been downloaded
+
+//
+//Dear translators, please note that we have changed several old strings:
+//
+t1278=Hide categories
+t32789=Add new download address manually
+t1004=Add a file to IDM list for downloading later
+t1061=Monitor system Clipboard for links to download with IDM
+187=IDM drop target. Drop web links to download here.
+20176=The requested file looks like html web page.\r\n\r\nIf this download was taken over from your browser automatically when you clicked on a link, try to hold Alt key when clicking on the link to let IE open the page.\r\n\r\nWould you like to continue downloading the file with IDM and save it as html page?
+20177=The downloaded file looks like html web page.\r\n\r\nIf this download was taken over from your browser automatically when you clicked on a link, try to hold Alt key when clicking on the link to let IE open the page.\r\n\r\nWould you like to rename the downloaded file to html page?
+34012=Look for new toolbars
+20573=Look for new toolbars
+57670=Help contents
+20721=IDM has been successfully integrated into Mozilla Firefox.\n You need to restart the Firefox browser to apply changes
+20342=Download link was found in clipboard. Do you want to download it?
+
+//Old strings 20016, 20017, 20350 replaced with:
+20916=An unknown error occurred during download. Please try again.
+20917=An error occurred during download. Please try again.
+20918=Your Serial Number for Internet Download Manager has been blocked because of different registrations. IDM is exiting...
+
+//And deleted the following strings: 
+//20178, 20179, 20180, 20181, 20182, 20183, 20184, 20185, 20186, 20187, 20188, 20189, 20190, 20191, 20192, 20193, 20194, 20195, 20196, 20197, 
+//20198, 20200, 20201, 20202, 20208, 20209, 20210, 20223, 20224, 1238, 1251, 1314, t1065, t1068, 20016, 20017, 20350
+
+//v6.03b3
+//We have changed the old strings: 20146 and 20033 (Tab name) 
+
+20921=Would you like to know how to download files from %s site with IDM?
+20923=IDM executable is on desktop
+20922=You have placed IDM\'s executable file on the desktop. IDM cannot work correctly without its other files, please move IDMan.exe back to programs, and create a shortcut to IDM on Desktop instead. To create a shortcut, open IDM folder in Programs, right click on IDMan.exe file and use \"Send To -> Desktop (create shortcut)\" popup menu item.
+20924=Note 2: Sometimes when you click on a link, your browser requests other files AT THE SAME TIME like Java scripts, web pages, pictures, etc. When you press and hold down a special key, IDM intercepts these files, and the browser may not request the necessary file because it will not run a Javascript, which has been intercepted by IDM erroneously. If you want to intercept and download only the necessary files with IDM, please turn on the option below:
+1753=While holding down a special key DO NOT take over the downloads which are web-pages, pictures, scripts and etc.
+20925=You have an obsolete %s browser integration, or %s integration is not installed. Would you like to read how to fix it?
+20926=IDM shows a download panel instead of capturing downloads in web players when %s integration is working correctly.
+
+//v6.04b2
+20928=IDM has intercepted this file from web media player because of the disabled download panel for the respective file type in IDM Options.\r\n\r\n If you want IDM to refrain from intercepting such files please go to the \"General\" tab in IDM Options, click \"Edit...\" button for download panels in browsers and turn on \"Don\'t capture downloads from web-players automatically\" checkbox in the pop-up window.
+20929=IDM cannot engage Advanced Browser Integration because of any of the following reasons:\r\n1. You do not have Administrator rights or you did not allow IDM helper program to execute as Administrator.\r\n2. You pressed Cancel button during IDM network driver installation.\r\n3. You blocked IDM network driver startup or installation by means of the third-party security software or antivirus.
+//v6.04b3
+20930=IDM cannot find %ld file(s) that are necessary for browser and system integration. Please reinstall IDM 
+
+//v6.06
+//"Serial Number" explanation on registration dialog
+20931=What is the \"%s\"?
+20932=%s is a product key of Internet Download Manager.\r\nThis is a unique alphanumeric code for each user that looks like\r\n xxxxx-xxxxx-xxxxx-xxxxx\r\n\r\nYou will receive your Serial Number ONLY after IDM purchase.\r\nPlease press \"%s\" button to buy IDM.
+
+//v6.07
+20933=These settings are unavailable for the downloads which are processed from IDM queue
+20934=These settings are unavailable when \"%s\" is turned on
+363=Download status
+364=Options on completion
+20935=Internet Download Manager has finished downloading a file. According to your settings for this download IDM is going to exit. But you have other downloads in progress which will be stopped on exit. Press Cancel button not to exit.
+20936=Internet Download Manager has finished downloading a file. According to your settings for this download IDM is going to hang up your modem.
+20937=Internet Download Manager has finished downloading a file. According to your settings for this download your computer is shutting down.
+1762= Show download panel for protected content \r\n which IDM may not download
+20938=protected content
+20939=IDM cannot download this protected stream for legal reasons. The download of such streams is not supported because IDM may not bypass the technological measures which are made for the protection of audio, video and data content.\r\n\r\nIt\'s possible to turn off download panel for the protected content that IDM may not download in \"IDM Options -> General tab\"
+
+//v6.07b7
+365=Speed Limiter
+1763=Maximum download speed:
+1765=Remember Speed Limiter settings for this file\r\n on download stop/resume
+1772=Hide tab
+367=Customize download progress dialog
+1767=Customize "Download progress" dialog
+1775=Start view:
+1774=Note: "Start view" option doesn't relate to queue processing. When IDM is processing queues,  "Download progress" dialog always starts minimized in system tray
+1768=Show "Speed Limiter" tab
+1769=Show "Options on completion" tab
+1773=Show "Hide tab" buttons
+
+//v6.07b12
+20941=Error connecting to VPN
+20940=It\'s possible that you need to change VPN connection that is set in IDM options, or turn off  \"Use Windows Dial Up / VPN Networking\" checkbox in IDM options -> \"Dial Up / VPN\" tab
+20942=quality
+
+//v6.08b2 beta
+20949=Proxy/Socks
+20948=Proxy / socks configuration
+369=Advanced proxy settings
+1777=Advanced...
+1778=Use proxy
+1785=Use this proxy for the following protocols:
+1779=Use socks
+1786=Socks server address
+20943=Cannot connect to socks server, authorization required
+20944=Socks server cannot connect to %s 
+20945=Cannot connect via socks server, unknown socks type
+20946=Cannot connect via socks server, authorization failed!
+20947=Cannot connect to the socks server %s
+
+//v6.09b2 beta
+1787=Exceptions
+370=Download panel exceptions
+1788=Don't show IDM download panel for the following sites:
+1789=Separate names by spaces. You may use asterisk as a wildcard pattern
+20950=IDM cannot engage Advanced Browser Integration because \"Base Filtering Engine\" Windows service is not running. Please right-click the Computer icon, select \"Manage\", navigate to \"Services and Applications -> Services\", then find \"Base Filtering Engine\" in the list and right-click on it to open Properties. Change Startup type to \"Automatic\", click \"Start\" and confirm changes.\r\n\r\nClick OK to visit a web page for additional information.
+20951=IDM cannot engage Advanced Browser Integration because \"Base Filtering Engine\" Windows service is missing. This could happen because of your system being damaged by a computer malware.\r\n\r\nClick OK to open a web page with recovery instructions.
+
+//v6.11
+341=Add file type
+349=Enter site name
+1790=Automatically put in this category the files from the following sites only:
+1793=Separate sites by spaces. You may use asterisk as a wildcard pattern
+20952=Please note that according to IDM license that you have accepted during IDM installation, now you should either uninstall IDM or purchase it
+
+//v6.11b7
+20953=Recent...
+
+//v6.12b2
+20954=Your browser may not open IDM website because an important system file is damaged on your computer. Repair this file?
+20955=IDM cannot check for updates because an important system file is damaged on your computer. Repair this file?
+
+//v6.12b5
+1795=Set file creation date as provided by the server
+
+//v6.12b6
+20956=In order to update a part of IDM extension for Firefox please close Firefox (or SeaMonkey) and then press \"Retry\" button\r\nOr you will need to restart your computer later
+
+//v6.12b8
+//Please pay attention that we added the possibility to translate text for IDM installer and IDM uninstaller. 
+//You can find the template to translate installer in "template_inst.lng" file in "Languages" folder
+
+//v6.12b22
+20995=IDM started to download the file using one connection because of data corruption when newly received data in several connections did not match the same data downloaded earlier.\r\nDo you want to read about possible reasons of data corruption?
+20996=IDM started to download the file from the beginning since data was corrupted because newly received data did not match the same data downloaded earlier.\r\nDo you want to read about possible reasons of data corruption?
+20997=IDM extension has been successfully installed into (or updated in) Google Chrome browser.\nYou need to restart the Chrome to apply changes
+
+//v6.15
+1796=Use automatic configuration script
+20998=Proxy authorization is required for this proxy server. Or please turn off \"Use automatic configuration script\" checkbox in IDM Options->Proxy/Socks
+20999=IDM has detected that you are using the following automatic proxy configuration script in Internet Explorer:\r\n%s\r\n\r\nWould you like to use the same proxy settings in IDM?
+//v6.15b7
+21000=This is a live stream broadcast. If you stop it, you will not be able to resume downloading from the current position.\r\nWould you like to stop and save the broadcast as a complete file?
+21001=Live stream saving
+
+//v6.15b9
+21002=Downloading of proxy script failed
+21003=Would you like to read detailed instructions how to configure your firewall to work with IDM?
+
+//6.15b10
+21004=unknown format (%d)
+20898=Downloading until a match with a frame in the next file part...
+
+//v6.16
+21105=Advanced Browser Integration cannot be enabled because a flawed version of Kaspersky TDI driver is installed!\r\n If automatically updating your Kaspersky product does not help, please contact Kaspersky support to get an update for the \"kltdi\" driver.
+
+//v6.17b7
+21106=An error has occurred during assembling the file
+21109=This version of IDM does not support this type of downloading. Try to update IDM to the latest version.
+21110=IDM extension has been successfully installed into (or updated in) Google Chrome browser.\r\nYou must enable \"IDM Integration module\" extension in Google Chrome settings if you want IDM to work with Chrome properly
+21111=1. Please RESTART Google Chrome and press on Chrome menu (arrow 1 on the image)\r\n2. Select \"More tools\" menu item (arrow 2 on the image).\r\n3. Select \"Extensions\" menu item (arrow 3 on the image). \r\n4. Check that \"IDM Integration Module\" extension is enabled (arrow 4 on the image).\r\n5. If you use incognito mode in Chrome, you need to enable \"Allow in incognito\" checkbox (arrow 5 on the image).
+
+//v6.17b9
+//Dear translators, please pay attention that we have added one new line (1062) to template_inst.lng file. Please translate it, and add it to your installer translation file.
+
+//v6.18b3 
+//One more :) 
+//Please pay attention that we have added one more new line (21112) to template_inst.lng file. Please translate it, and add it to your installer translation file.
+
+//v6.18b8
+//we have changed Options->Connection tab
+21113=Low speed: Dial Up modem / ISDN / Bluetooth / Mobile Edge / IrDA
+21114=Medium speed: ADSL / DSL /  Mobile 3G / Wi-Fi / Bluetooth 3.0 / other
+21115=High speed: Direct connection (Ethernet/Cable) / Wi-Fi / Mobile 4G / other
+21116=Please use a high number of connections with caution. Some servers may have specific limitations for a number of connections from one client. When the number of connections is high, the servers can put your computer to a black list, especially when you are downloading several files at the same time with a high number of connections.\r\n\r\nMoreover, for some connection types, or for low performance computers or routers, the download speed may decrease when you increase the number of connections.
+
+//v6.19
+21117=There is only a folder name in your selection. Please enter a name for the file.
+21118=The size of \"%s\" file is %.1f GBytes.\r\nThe drive \"%s\" where you want to save this file has %s file system. The files larger than %d GBytes cannot be written on this file system.\r\n\r\nPlease choose a folder for this file on another drive with NTFS file system
+21119=The size of \r\n%s\r\n file is %.1f GBytes.\r\nIDM\'s temporary directory for storing file parts during download is located on drive \"%s\", this drive has %s file system. The files larger than %d GBytes cannot be written on this file system.\r\n\r\nTo continue downloading, please change temporary directory location to another drive in \"Options->Save to\" and then resume downloading
+
+//v6.19b8
+21005=audio track only
+21006=video track only
+
+//v6.19b9
+21120=Check for updates failed, because update information is invalid.\r\nIf you use wi-fi that requires logging in in the browser, please log in before checking for updates
+21121=Some application has damaged IDM integration into browsers\r\n\r\nYou will need to reinstall IDM to restore it. Or try to update IDM by using \"Help->Check for updates\" IDM menu item.\r\nAlso verify that IDM integration into your browser is turned on in IDM Options -> General tab.
+
+//6.21b3
+21125=Move
+21126=Move/Rename
+
+//new "Find file" dialog
+487=Find file
+21122=Find file
+21123=No such files found
+21124=The search is finished
+1807=File name or part of the name:
+1809=Description or part of the description:
+1811=Match case
+1812=Match whole string only
+1673=Find
+//New subitems in "Downloads" main menu
+34040=Find (Ctrl-F)
+34041=Find Next (F3)
+
+//v6.21b5
+21128=IDM could not start Update application. This may be due to incorrect antivirus software settings for the folder containing IDM service files.\r\n\r\nIDM will now open this folder, and you can run \"idmupdt.exe\" file manually.\r\n\r\nOr you can download the latest version of IDM from IDM home site, and install it over your current version
+21129=Other Qualities...
+21130=If you would like to download this video in another quality, please select the desired quality in the web player. Thereafter, the selected quality will appear in the drop-down menu of IDM\'s Download panel.
+21131=Select a Folder
+
+//v6.21b11
+21132=IDM has downloaded %s file that uses a new codec that is not installed on your computer.\r\nPlease read more information on IDM home site to play such files in your player.
+1813=Use Advanced web page processing
+21133=Several IDM modules have not been updated. Please reinstall the latest version of IDM, reboot your computer, and try again to download this file
+
+//v6.21b16
+21134=IDM will not be able to wake up computer from sleep to start your download queue at a scheduled time.
+21135=Please note that when you switch to Metro mode, desktop may go to a sleeping mode.
+21136=If you want IDM to download the queue at a scheduled time, please enable wake timers in Windows settings.\r\nOpen \"Control Panel\\Power Options\\Change Plan Settings\\Change advanced power settings\", then open \"Sleep\\Allow wake timers\" node and set it to \"Enable\".\r\n\r\nDo you want to see how to do it on screenshots?
+
+//v6.23b12
+21137=Please note that this version and all previous versions of IDM may not use \"hosts\" file when they connect to IDM home site. When you change this file, you close the access to IDM website for your web browser only. Once you press on OK button, IDM will check for updates successfully even with your damaged \"hosts\" file.
+21138=Your browser may not open IDM website because an important system file is damaged on your computer. IDM will repair this file now.
+
+//v6.25b16
+21139=The serial number for IDM that you entered is used on another computer and connected to a different e-mail address
+21140=The serial number for IDM\r\n%s\r\nthat you entered is used on another computer.\r\n\r\nIf you want to use this serial number on this computer, then you need to uninstall IDM from another computer (or all other computers) where this serial number was used earlier. If you are using the same serial number on different computers at the same time, this serial number will be blocked automatically.\r\n\r\nWould you like to continue IDM registration with\r\n%s\r\nserial number?
+//Please pay attention that we have added one more new line (1063) to template_inst.lng file. Please translate it, and add it to your installer translation file.
+
+//v6.25b18
+21142=Would you like to read more?
+21141=You registered IDM with the serial number below\r\n%s\r\n\r\nThis serial number is blocked on IDM servers. IDM is exiting...
+
+//v6.26b5
+21146=IDM has found unreferenced and not deleted parts of old downloads in IDM temporary folder\r\n%s\r\nWould you like IDM to delete them to free your disk space?
+
+//v6.27
+21147=Your serial number starts with:  %s...............
+488=Minimum size
+1822=Min. size
+21148=Do not show \"Download this audio\" panel if audio file size is below the following minimum size in kilobytes
+21149=Do not show \"Download this video\" panel if media file size is below the following minimum size in kilobytes
+21150=Note: This limitation works only if the size of media file is known. There are situations when only duration is known, or nothing is known until file is fully downloaded. For such situations this limitation of file size will not work.
+
+//v6.28b7
+21151=It\'s possible that you have obsolete Windows XP cryptographic libraries.\r\nWould you like to read more?
+
+21153=Shut down
+21154=Sleep
+21155=Hibernate
+21157=Internet Download Manager has finished queue processing. According to scheduler settings your computer is going to sleep mode.
+21158=Internet Download Manager has finished processing of grabber project. According to project scheduler settings your computer is going to sleep mode.
+21159=Internet Download Manager has finished downloading a file. According to your settings for this download your computer is going to sleep mode.
+21160=Internet Download Manager has finished queue processing. According to scheduler settings your computer will hibernate.
+21161=Internet Download Manager has finished processing of grabber project. According to project scheduler settings your computer will hibernate.
+21162=Internet Download Manager has finished downloading a file. According to your settings for this download your computer will hibernate.
+21163=Sleep mode
+21164=Sleep now
+21165=Hibernate now
+
+21167=IDM integration into Firefox 53 and later will work only when \"Use advanced browser integration\" is turned on in IDM Options -> General tab
+
+//v6.30
+1823=Manual proxy/socks configuration
+1824=Automatically detect proxy settings for this network
+1825=Use system settings
+1826=No proxy/socks
+21169=IDM cannot detect the URL of the Proxy Auto-Configuration file for this network!/r/n/r/nIf you do not have automatic configuration set up for your network, you should not use this option to avoid delays when IDM is trying to find the proxy pack file.
+489=Integration into Microsoft Edge browser
+21170=A new "IDM integration module" extension for Edge has been released. This extension is necessary for the full-fledged integration into Microsoft Edge browser. IDM will now start the installation of this extension from Microsoft store.\r\nMicrosoft Store dialog to install IDM extension will appear when you close this dialog.\r\nPlease press on "Get" button on Microsoft Store dialog as it's illustrated on the image below.
+1828=Then please wait for the installation to finish and run Edge browser. In a a few seconds Edge will show a notification of the new extension. Please confirm by pressing on "Turn it on" button. See image below.
+
+//v6.30b7
+p21171=Please enter your email address where we will send IDM serial number and other registration information after the purchase.
+p21172=Note that this email can be used to retrieve IDM serial number if you will lose it, or it can be used for prioritized IDM support. Thus, it\'s important to enter a correct e-mail.
+p21173=Enter your e-mail
+
+p21174=Your IDM one-year license with a serial number that starts with %s...
+p21175=is expiring (or has expired) on %s
+
+p21176=Would you like to extend this license to next year?
+p21177=Extend my license now
+p21178=You may also press on Buy button in web page menu to open a regular purchase page
+
+//v6.30b8
+21179=Your IDM license was extended until %s
+
+//v6.33
+21180=Improve capture of downloads
+21181=IDM will send a report about a problem with repeated download requests from %s web site, and the rules to process downloads from this web site without special keys should be added to IDM servers in some time.\r\n\r\nIt's also possible that IDM servers already have a solution to download from this web site, then IDM will update its database after sending this report.
+21182=The rules to process downloads from %s web site have been updated.\r\nNow downloads from this website can be intercepted without the usage of special keys.\r\n\r\nPlease note that old downloads that were added before the update will not be resumed, you need to delete them and take them over from your browser again.
+21183=Not modified
+21184=IDM intercepted a download that according to %s web site settings can be requested only once, therefore IDM tries to request it before the browser. But there is no enough data in the intercepted request to download this file.\r\n\r\nIt's possible that you add a download to browser using an unconventional way bypassing web page processing on a sharing web site. In this case you need to start over with a public link to a download and pass all necessary steps so that intercepted request will have all necessary data.\r\n\r\nIf it's not a download and IDM intercepted it by mistake, please set a special key ("Del" should work for most browsers) in IDM Options -> General -> "Customize keys to prevent or force downloading with IDM" and hold it while clicking on a link to prevent downloading with IDM
+21185=The file with download rules that was downloaded from IDM servers has a new format.\r\nPlease update IDM by using \"Help->Check for updates\" IDM menu item so that IDM could use these rules.
+
+//v6.33b3
+21186=This problem may occur because "IDM integration module" extension is disabled or not installed in your browser.
+
+//v6.33b5
+21187=Please install extension for Pale Moon browser from IDM website.
+21188=Please note that your browser uses an extension for setting VPN connections. Most likely IDM can\'t download the file because the browser uses different proxy/socks for request of this file and the website declines direct requests from IDM. IDM could not detect the proxy or socks server used by this extension.\r\n\r\nTry to turn off this extension in your browser and try to intercept this download again. If you cannot intercept and download the file without VPN extension, try another VPN extension.
+21189=Or try to to intercept this download from another browser
+1838=Virus checking settings
+1839=User-Agent for manually added downloads:
+
+//please note that "[File]" in square brackets should not be translated because it's a command line parameter
+21190=If you would like to run antivirus software on download completion, you should type or browse the complete path to its executable file. If IDM knows about necessary parameters for a given executable file name, it will set them automatically. Otherwise, you will have to set them manually in \"Command line parameters\" according to antivirus software documentation. The scanned file among different parameters should be written as\r\n[File]\r\n(you should type square brackets as well). If no parameters are set, IDM will execute antivirus software appending the complete path of a downloaded file.
+21191=Note that all modern antivirus software have \"real-time protection\" feature that checks all operations with files on your computer, and it includes all files downloaded in IDM. Thus, you need to add antivirus software scanner to IDM settings only when real-time protection is turned off in antivirus software settings.\r\nAlso, in some cases, real time protection may significantly slow down the assembly of files made by IDM. Then you need to add IDMan.exe process to exceptions according to antivirus software documentation, and set up antivirus scan on this dialog.
+
+//v6.35b7
+21192=The video has not been mixed with the audio because the audio stream has a different format. The audio file will be saved separately as\r\n%s
+21193=On Double click
+21194=You cannot open this file because its download is not complete.\r\nYou may change double click action to \"Properties\" in right click menu
+
+//v6.35b9
+21195=Such problem is possible also when one of IDM files with download rules for specific web sites is deleted, or installed incorrectly. It could happen because of invalid IDM installation.\r\nPlease download and install the latest IDM version from official IDM web site.
+21196=IDM found out that some application had disabled loading of IDM module that is required for IDM integration into browser.\r\nIDM will try to restore the normal operation of this module now. You will need to confirm running \"Internet Download Manager assistant\" with administrative rights on the next step.
+21197=IDM has unblocked the module for integration into browsers. However, it may be necessary to restart the computer for the changes to take effect.
+
+//v6.35b18
+1842=Use TLS 1.3 from Microsoft (Experimental)
+21198=This is a global Windows setting, so some applications using the Windows Internet Options may work with errors\r\nAlso you will need to confirm running \"Internet Download Manager assistant\" with administrative rights on the next step
+21199=Cannot load ssl library. Please try to reinstall IDM.
+21200=Error on loading ssl library. Please try to reinstall IDM.
+21201=Unknown error on loading ssl library.
+1843=Note: IDM will use socks only for the protocols that are NOT checked above
+
+//v6.35b05
+21202=You must install "IDM Integraton Module" extension (add-on) to turn on IDM integration into Firefox browser. IDM will open add-on installation page. Then please press "+ Add to Firefox" button, and confirm the installation.
+
+//v6.36b07
+1844=Use proxy/socks from a browser's request if there are download errors for the downloads intercepted from the browser
+
+//v6.37b6
+21203=subtitles
+
+//v6.37b7
+21204=This is 30 day trial version of Internet Download Manager. Do you want to register your copy of IDM now?
+
+//v6.37b10
+34042=Dark Mode support
+21205=This changes will apply only after restarting IDM. Do you wish to restart IDM now?
+21206=IDM will use Dark Mode when it enabled in Windows settings\r\n(Right click on Desktop -> Personalize -> Colors -> Dark app mode)
+
+//v6.37b15
+21143=The digital signature of IDM update file is invalid. It\'s possible that the update file is corrupted.\r\nYou can download a new version of IDM from IDM home site and install it over your current version manually
+21144=IDM cannot download the update file.\r\nYou can download a new version of IDM from IDM home site and install it over your current version manually
+21145=This license expires on  %s
+21207=IDM is registered
+
+//v6.38b8
+21208=Already purchased?
+//this question is used in combination with 20347 line. It looks like:
+//Already purchased? Please enter your Serial Number 
+
+//v6.38b19
+// Dear translators, please pay attention that 21209 line below has "<font color="red"></font>" html tag to 
+// highlight a part of string in red. You must not translate this tag
+// This is our new trial version dialog. It's not activated at the moment, but you can view it and verify 
+// translated strings by using a special query:
+// Press "Add URL" button on IDM toolbar and enter the following special link
+//    test://dl=N
+// where N - the number of days less than 31, for example:
+//    test://dl=10
+// and N is -1 when trial period expires:
+//    test://dl=-1
+// Press OK and wait for 2-3 seconds until IDM requests a file from its web site
+
+21209=You have <font color="red">%d days left</font> to use Internet Download Manager
+21210=Don't wait for trial period expiration. Choose a special price option below to buy IDM license right now
+21211=Internet Download Manager free trial period has expired
+21212=You may buy IDM to continue using it, or uninstall it. Click on special price buttons below to buy IDM
+
+
+//v6.39
+21213=This is a lifetime license
+
+// We have changed the search dialog and added SearchBar, find below the new lines for them
+// To test the translation, you can call the search dialog by pressing Ctrl-F (as before) or by using "Downloads->Find" menu item 
+
+1856=Find:
+1076=Settings...
+t1076=IDM Search settings
+t1854=Close SearchBar
+
+1861=File name or part of the name
+1858=Description or part of the description
+1859=Site name/Download link/Parent web page/Referer
+21215=The checkbox for at least one of the search targets must be enabled
+
+21216=Parent Web Page
+// new "View->Arrange files->..." main menu item:
+34043=By Parent Web Page
+
+//v6.39b3
+1862=Do not start downloading, only add files to the queue
+21217=IDM could not take over the download despite existing special rules of taking over downloads from %s web site. The rules may have to be changed.\r\nDo you want to send the report about this problem to IDM web site?
+
+//v6.40
+//new menu
+m34045=Font
+34045=Choose Font...
+34046=Reset to default Font
+21218=The font size changes on the main dialog will apply only after restarting IDM. Do you want to restart IDM now?
+
+//Options dlg -> Proxy tab
+1863=Get system
+
+//v6.40b3
+21219=Mixing audio and video streams into one file
+
+//v6.41
+//We have changed "Dial up" tab in IDM options to "Dial up / VPN" a long time ago
+//But we have not made the changes in this template file
+//Now we have added new strings for this tab name and its description
+21221=VPN
+21222=VPN Settings
+
+//Also we have changed 1058 string
+//Previously it was higher, and without VPN 1058=Use Windows Dial Up Networking
+//The new one is below
+1058=Use Windows Dial Up / VPN Networking 
+
+21223=Because of frequent updates of browsers and changes on web sites, IDM needs to accommodate to these updates and changes, and that's why IDM is updated frequently.\r\nThus, it's very important to always use the latest version of IDM to keep all IDM functions working.\r\n\r\nAre you sure that you don't need to update to the latest version of IDM?
+
+//v6.41b19
+21225=Internet Download Manager cannot turn on its integration into browsers because your device is missing an important Windows update.\r\nWould you like to read how to install this update on our web site?
+
+//v6.42b49
+21231=Please enter a valid email address.
+21232=Please ensure the email address entered is accurate, as it may be used to recover your IDM serial number or access prioritized support.
+1865=Advanced browser integration is enabled
+1866=Restart
+21233=Advanced browser integration is disabled
+21234=Enable

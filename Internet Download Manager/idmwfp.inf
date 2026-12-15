@@ -1,0 +1,113 @@
+;;;
+;;; Copyright (c) Tonec FZE. All rights reserved.
+;;;
+;;; IDM WFP driver install configuration.
+;;;
+
+[Version]
+Signature	= "$Windows NT$"
+Provider	= %Company%
+DriverVer	= 06/13/2026,6.43.1.91
+Class		= NetService
+ClassGuid	= {4d36e974-e325-11ce-bfc1-08002be10318}
+CatalogFile	= idmwfp.cat
+PnpLockdown	= 1
+
+[DestinationDirs]
+DriverFiles32	= 12	; %windir%\system32\drivers
+DriverFiles64	= 12	; %windir%\system32\drivers
+DriverFilesAA	= 12	; %windir%\system32\drivers
+
+;;
+;; Default install sections
+;;
+
+[DefaultInstall.NTx86]
+OptionDesc	= %ServiceDesc%
+CopyFiles	= DriverFiles32
+
+[DefaultInstall.NTamd64]
+OptionDesc	= %ServiceDesc%
+CopyFiles	= DriverFiles64
+
+[DefaultInstall.NTarm64]
+OptionDesc	= %ServiceDesc%
+CopyFiles	= DriverFilesAA
+
+[DefaultInstall.NTx86.Services]
+AddService	= %ServiceName%,0,IdmWfp.Service
+
+[DefaultInstall.NTamd64.Services]
+AddService	= %ServiceName%,0,IdmWfp.Service
+
+[DefaultInstall.NTarm64.Services]
+AddService	= %ServiceName%,0,IdmWfp.Service
+
+;;
+;; Default uninstall sections
+;;
+
+[DefaultUninstall.NTx86]
+LegacyUninstall	= 1
+DelFiles	= DriverFiles32
+
+[DefaultUninstall.NTamd64]
+LegacyUninstall	= 1
+DelFiles	= DriverFiles64
+
+[DefaultUninstall.NTarm64]
+LegacyUninstall	= 1
+DelFiles	= DriverFilesAA
+
+[DefaultUninstall.NTx86.Services]
+DelService	= %ServiceName%,0x200	; SPSVCINST_STOPSERVICE
+
+[DefaultUninstall.NTamd64.Services]
+DelService	= %ServiceName%,0x200	; SPSVCINST_STOPSERVICE
+
+[DefaultUninstall.NTarm64.Services]
+DelService	= %ServiceName%,0x200	; SPSVCINST_STOPSERVICE
+
+;;
+;; Services Section
+;;
+
+[IdmWfp.Service]
+DisplayName	= %ServiceName%
+Description	= %ServiceDesc%
+ServiceBinary	= %12%\idmwfp.sys	; %windir%\system32\drivers\idmwfp.sys
+ServiceType	= 2			; SERVICE_FILE_SYSTEM_DRIVER
+StartType	= 2			; SERVICE_AUTO_START
+ErrorControl	= 0			; SERVICE_ERROR_IGNORE
+Dependencies	= BFE
+
+;;
+;; Copy Files
+;;
+
+[DriverFiles32]
+idmwfp.sys,idmwfp32.sys,,0x4004		; COPYFLG_IN_USE_RENAME COPYFLG_NOVERSIONCHECK
+
+[DriverFiles64]
+idmwfp.sys,idmwfp64.sys,,0x4004		; COPYFLG_IN_USE_RENAME COPYFLG_NOVERSIONCHECK
+
+[DriverFilesAA]
+idmwfp.sys,idmwfpAA.sys,,0x4004		; COPYFLG_IN_USE_RENAME COPYFLG_NOVERSIONCHECK
+
+[SourceDisksNames]
+1 = %SourceDisk%
+
+[SourceDisksFiles]
+idmwfp32.sys	= 1
+idmwfp64.sys	= 1
+idmwfpAA.sys	= 1
+
+;;
+;; String Section
+;;
+
+[Strings]
+Company		= "Tonec FZE"
+SourceDisk	= "Internet Download Manager WFP Driver Installation Files"
+ServiceDesc	= "Internet Download Manager WFP Driver"
+ServiceName	= "IDMWFP"

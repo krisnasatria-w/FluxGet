@@ -1,0 +1,108 @@
+﻿instlng=0x0b Finnish
+full_lng=idm_fi.lng
+
+//This template should be used to translate Internet Download Manager installer to foreign languages.
+//All files of installer translations should be named using inst_*.lng name pattern convention. 
+//Please place the abbreviated language name (e.g. de, en, es, fr, etc. :) instead of the asterisk. 
+//For example: inst_de.lng, inst_fr.lng etc.
+ 
+//The first string inside the template should be lang=ID Name
+//where Name - the full name of the language,
+//ID - hex number that defines Windows API value of the language, it is the same as in the main lng file.
+//The second line "full_lng=idm_*.lng" is the name of your main lng file
+ 
+
+//It's IMPORTANT when a string has any special characters 
+//(%i %s %d %x %ld %I64d %% \r\n), they should all remain in the translated 
+//string and cannot change places. Remember that IDM inserts dynamic 
+//values instead of these special characters in a predefined order. 
+//Instead of %s IDM inserts a string, %% - %, in all other cases IDM inserts a number.
+ 
+//The strings beginning with // are comments 
+//and you don't need to translate them and it is better if you delete them
+
+//You can read how to test installer translation on the following page
+// http://www.internetdownloadmanager.com/support/testinsttr.html
+
+20984=Internet Download Managerin asennusavustaja
+20992=Lue IDM-lisenssi
+20985=Valitse kohde
+20986=Valitse ohjelmanhallintaryhmä
+20987=Aloita Internet Download Managerin asennus
+20988=Asennus
+20989=Asennus valmis
+20990=Valitse poistomenetelmä
+20991=Poista asennus
+20993=Internet Download Managerin pikapäivitys
+1050=Tervetuloa Internet Download Managerin asennusohjelmaan. Tämä ohjelma asentaa Internet Download Managerin tietokoneellesi.
+1053=Sulje kaikki verkkoselaimet ennen asennusohjelman suorittamista. Jatka asennusta napsauttamalla Seuraava.
+1054=VAROITUS: Tämä ohjelma on tekijänoikeuslain ja kansainvälisten sopimusten suojaama.
+1055=Tämän ohjelman tai sen osan luvaton kopiointi tai levittäminen voi johtaa vakaviin siviili- ja rikosoikeudellisiin seuraamuksiin ja on lain mukaan rangaistavaa täysimääräisesti.
+1039=Asennusohjelma asentaa Internet Download Managerin seuraavaan kansioon.
+1040=Asentaaksesi eri kansioon, napsauta Selaa ja valitse toinen kansio.
+1041=Kohdekansio
+1016=Selaa...
+1044=Anna sen Program Manager -ryhmän nimi, johon haluat lisätä Internet Download Manager -kuvakkeet:
+1047=Olet nyt valmis asentamaan Internet Download Managerin.\r\n\r\nAloita asennus napsauttamalla Seuraava tai muuta asennustietoja napsauttamalla Takaisin.
+1035=Internet Download Manager on asennettu onnistuneesti.
+1036=Suorita asennus loppuun napsauttamalla Valmis.
+1037=Jos haluat IDM:n ottavan latauksesi haltuunsa heti asennuksen jälkeen, sulje kaikki verkkoselaimet ennen jatkamista. Voit avata selaimesi IDM:n käynnistämisen jälkeen.
+1042=Nykyinen tiedosto
+1038=Tiedoston kopiointi:
+1043=Kaikki tiedostot
+108=IDM:n asentaminen
+1059=Asennusohjelma ei ole valmis. Jos suljet asennusohjelman nyt, Internet Download Manageria ei asenneta.\r\nVoit suorittaa asennusohjelman myöhemmin asennuksen loppuun saattamiseksi.
+1060=Jatka asennusta napsauttamalla Jatka. Poistu asennusohjelmasta napsauttamalla Poistu asennusohjelmasta.
+1000=Jatka
+1001=Poistu asennusohjelmasta.
+1015=< Takaisin
+1008=Seuraava >
+1009=Valmis >
+1007=Peruuta
+1058=Tervetuloa Internet Download Managerin asennuksen poisto-ohjelmaan.
+1057=Voit poistaa tämän ohjelmiston valitsemalla "Oletus"- tai "Valmis".
+1027=Oletus
+1028=Täysi
+1056="Oletus"-vaihtoehto poistaa kaikki IDM-suoritettavat tiedostot ja IDM-integraatiot selaimista.
+1061=”Täysi”-vaihtoehto poistaa myös kaikki keskeneräiset lataukset, tyhjentää IDM-latauslistan ja poistaa IDM-asetukset. Älä käytä ”Täysi”-vaihtoehtoa, jos aiot käyttää IDM:ää myöhemmin ja haluat tallentaa latauksesi ja asetuksesi.
+
+1045=Olet nyt valmis poistamaan Internet Download Managerin järjestelmästäsi.
+
+1046=Napsauta ”Valmis”-painiketta poistaaksesi asennuksen. Napsauta ”Peruuta”-painiketta viimeistelläksesi asennuksen poistamisen.
+
+1049=Internet Download Managerin asennusta poistetaan...
+1048=Poista tiedosto:
+1051=Valitse IDM:n käyttöliittymän kieli (voit vaihtaa sen myöhemmin valikosta ”Näytä->Kieli”)
+20957=Tuntematon virhe tapahtui poistettaessa IDM-integraatiota selaimesta %s. Sinun on ehkä poistettava tiedosto %s manuaalisesti.
+20958=IDM:n asennusta poistetaan.
+20960=Jäljellä oleva aika: %i minuuttia %i sekuntia
+20962=IDM:n asennusta suoritetaan.
+20963=Huomio!
+20964=Tämä kansio sisältää tiedostoja.\r\nAsennus tähän kansioon voi vahingoittaa olemassa olevia tietoja\r\nJos haluat edelleen jatkaa asentamista tähän kansioon, paina OK\r\nJos haluat valita eri kansion asennusta varten, paina PERUUTA.
+20965=IDM-asennusohjelman on käynnistettävä tietokone uudelleen korvatakseen/poistaakseen käytössä olevia tiedostoja. Käynnistä tietokone uudelleen painamalla OK.
+20966=Vahvista uudelleenkäynnistys.
+20971=Windows ei voi rekisteröidä kaikkia IDM-komponentteja kansioon "%s". Valitse IDM:n asennuspolku, joka sisältää vain latinalaisia ​​merkkejä.
+20972=IDM-verkko-ohjainta päivitetään...
+20973=Älä peruuta Windowsin tiedostokopiointi-ikkunaa.
+20974="Pääsy estetty" -virhe tapahtui luotaessa kansiota määritettyyn sijaintiin! Valitse eri polku IDM:n asentamiseksi tai kirjaudu sisään järjestelmänvalvojana.
+20975=%s\r\nKansiota ei voitu luoda määritettyyn sijaintiin! Valitse toinen polku IDM:n asentamiseen.
+20976=IDM-asennusohjelma vaatii noin 10 Mt levytilaa. Valitulla levyllä ei ole tarpeeksi vapaata tilaa IDM-asennusta varten! Vapauta levytilaa tai valitse toinen polku IDM:n asentamiseen.
+20980=IDM:n päätiedoston kopioinnissa määritettyyn sijaintiin tapahtui virhe!\r\n\r\nAsennusta ei voida jatkaa. Valitse toinen polku IDM:n asentamiseen tai kirjaudu sisään järjestelmänvalvojana.
+20981=IDM-asennusohjelma ei voinut asentaa yhtä tai useampaa IDM:ään liittyvää tiedostoa. Tämä ei kuitenkaan ole kriittinen virhe, IDM:n pitäisi olla käynnissä ja asennusprosessia voidaan jatkaa. Haluatko jatkaa asennusta?
+20982=Internet Download Manager on päivitetty onnistuneesti.
+20983=Internet Download Manager on käynnissä.\r\nEnnen kuin jatkat, sulje Internet Download Manager valitsemalla IDM:n pääikkunasta valikkokohta \"Tehtävät->Poistu\" (tai \"URL->Poistu\" vanhemmissa versioissa).
+
+//Vaihda XXX kielelle, jolle käännät IDM:n
+20994=IDM:n on ladattava vironkielinen pääkäännöstiedosto IDM:n kotisivulta
+
+//new v6.17
+1062=Luo IDM-kuvake työpöydälle
+
+//new v6.18b3
+21112=Jos asennat IDM:n valittuun kansioon, IDM ei voi integroitua Internet Exploreriin, jos parannettu suojaustila on käytössä.\r\n\r\nIDM on asennettava kansioon \"%s\".\r\n\r\nHaluatko vaihtaa asennuskansion kansioon \r\n\"%s\"?
+
+//new v6.25b15
+1063=Hyväksyn käyttöoikeussopimuksen ehdot
+
+//new v6.33b3
+20970=Internet-protokolla-asetuksia on muutettu. Sinun on käynnistettävä tietokone uudelleen, koska Internet-sovellukset eivät kommunikoi oikein Internetin kautta ennen uudelleenkäynnistystä.\r\n\r\nTallenna työsi ja sulje kaikki sovellukset välittömästi. Tietokone KÄYNNISTYY UUDELLEEN, kun olet napsauttanut OK.

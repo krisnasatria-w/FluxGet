@@ -1,0 +1,2216 @@
+lang=0x25 Estonian
+tips=tips_et.txt
+
+
+// Dialogs
+
+//main dialog
+1281=Kategooriad
+t1278=Peida kaustad
+20369=Q
+20370=Faili nimi
+20371=Staatus
+20372=Suurus
+20373=Järelejäänud aeg
+20374=Edastuskiirus
+20375=Kirjeldus
+
+//toolbar
+//Please try to make all inscriptions for the buttons on the toolbar shorter. 
+//A long inscription can make all buttons wider and they may cross the border 
+//of the dialog.
+20376=Lisa URL
+20377=Jätka
+20378=Peata
+20379=Peata kõik
+20380=Kustuta
+20446=Kustuta kõik...
+20381=Seaded
+20382=Ajakava
+20383=Räägi sõbrale
+//tooltips for buttons
+t32789=Uue URL-i käsitsi lisamine/laadimine
+t32790=Alusta/Jätka valitud failide allalaadimist
+t32791=Peata valitud failide allalaadimine
+t32792=Peata kõik allalaadimised
+t32793=Eemalda valitud failid loendist
+t32794=Eemalda kõik käivitatud failid loendist
+t32795=Brauseri/süsteemi integratsioon, faililaiendid, puhverserver, paroolid ja muu
+t32798=Ajasta ja loo allalaadimisjärjekord
+t32788=Kirjuta sõbrale IDM-i kohta kiri
+
+//Registration dialog
+138=Interneti allalaadimishalduri registreerimine
+1326=Sisestage registreerimisandmed õigetele väljadele ja vajutage nuppu OK
+1330=Seerianumber
+1327=Eesnimi
+1328=Perekonnanimi
+1329=E-post
+1191=OK
+1201=&Kuidas litsentsida
+1080=&Tühista
+
+//Download progress dialog
+103=Allalaadimisprotsess
+1154=(tundmatu)
+1178=<< Peida teave
+20426=<< Peida teave
+1158=Paus
+20392=Paus
+20424=Alusta
+20425=Kuva teave >>
+1300=Faili suurus
+1301=Alla laaditud
+1302=Bitikiirus
+1303=Järelejäänud aeg
+1149=(tundmatu)
+1299=Olek:
+1030=Ühenduse loomine...
+1305=Alguskohad ja allalaadimise edenemine ühenduse järgi
+1304=Jätkamise valik
+1175=(tundmatu)
+2=Tühista
+20416=Ligikaudu
+20417=Laaditud
+20418=Info
+20419=Jah
+20420=Ei
+20421=%d tundi %d minutit
+20422=%d minutit %d sekundit
+20423=%d sekundit
+
+130=Allalaaditud faili üksikasjad
+1006=&Alusta allalaadimist
+1010=Sirvi...
+1004=Laadi alla hiljem
+1298=Kirjeldus
+1173=Eelvaade
+1297=Kategooria
+1296=Salvesta nimega
+t1004=Lisa faili URL loendisse ja laadi alla hiljem
+t1006=Alusta faili allalaadimist
+
+148=Sisesta uus allalaadimisaadress
+1182=Kasuta autoriseerimist
+1184=Logi sisse
+1186=Parool
+1022=OK
+
+//Options Dialog
+134=Interneti allalaadimishalduri seaded
+1092=OK
+20286=Üldine
+20287=Ühendus
+20288=Allalaadimised
+20289=Puhverserver
+20290=Veebisaidi sisselogimised
+20291=Telefonivõrk
+20292=Helid
+20293=Üldine
+20294=Ühendus
+20295=Allalaadimised
+20296=Puhverserver
+20297=Sisselogimised
+20298=Telefonivõrk
+20299=Helid
+20300=Brauseri/süsteemi integratsioon
+20301=Ühenduse tüüp
+20302=Allalaadimise vaikeseaded
+20303=HTTP, HTTPS ja FTP seaded
+20304=Serverite/saitide kasutajanimed ja paroolid
+20305=Telefonivõrgu seaded
+20306=Heli seaded
+//General tab
+1056=Käivita Internet Download Manager süsteemi käivitamisel
+1061=Alusta lõikelauale kopeeritud URL-ide automaatset allalaadimist
+1065=Integreeri Internet Explorer, MSN Explorer ja IE-põhised brauserid
+1077=&Vaikimisi
+1238=Kasuta ALT-klahvi, et takistada IDM-il linkide allalaadimist
+1251=Kasuta CTRL-klahvi, et sundida IDM-i linke alla laadima
+1314=Laiendused
+1169=Failitüübid...
+1270=Alusta järgmiste failitüüpide automaatset allalaadimist:
+t1056=Käivita Internet Download Manager süsteemi käivitamisel
+t1061=Jälgi lõikelauale paigutatud URL-e
+t1065=Jälgi Internet Exploreri URL-i klikke
+t1068=Jälgi Netscape Navigatori URL-i klikke
+//Puhverserveri vahekaart
+1102=Kasuta HTTP puhverserverit
+1272=Kinnita parool
+1122=Puhverserver
+1123=Port
+1124=Kasutajanimi
+1125=Parool
+1107=Impordi asukohast IE
+1108=Kasuta FTP puhverserverit
+1274=Kinnita parool
+1126=Puhverserver
+1127=Port
+1128=Kasutajanimi
+1129=Parool
+1113=Impordi IE-st
+1116=Kasuta FTP-d PASV-režiimis
+1118=Kasuta HTTPS-proksit
+1273=Kinnita parool
+1133=Proovi
+1135=Port
+1137=Kasutajanimi
+1139=Parool
+1141=Impordi IE-st
+t1107=Proovi leida HTTP-proksi Internet Exploreri seadetest
+t1116=Kasuta FTP-protokolli passiivses režiimis (nõutav tulemüüride taga)
+//Ühenduse tal
+1153=Ühenduse tüüp/kiirus
+1306=Maksimaalne ühenduste arv
+1254=Allalaadimispiirangud
+//Allalaadimiste vahekaart
+1049=Sirvi
+1190=Jäta meelde viimase salvestuskoha "Üldine" kategooriasse
+1136=Vaikimisi allalaadimiskaust "Üldine" kategooriasse
+1132=Salvesta faili...
+1236=Kuva "allalaadimine lõpetatud" aken
+1317=Viirusekontroll
+1318=Viirusetõrjeprogramm
+1165=Sirvi
+1319=Käsurea muutujad
+1316=Allalaadimise edenemine
+1315=Windows
+1059=Kuva aken "alusta allalaadimist"
+1138=Ajutine kaust
+1054=Sirvi
+//Sissehelistamisvahekaart
+1313=Ühendus:
+1307=Ühenduse seaded
+1166=Määra
+1308=Uuestivalimise seaded
+1309=Uuestivalimise katsed (0, kui lõpmatu):
+1310=Katsete vaheline aeg:
+1312=sekundid
+1311=korda
+1058=Kasuta Windowsi sissehelistamisvõrku
+//Sakk Helid
+1320=Vali Interneti allalaadimishalduri sündmuste helid
+1172=Sirvi...
+1091=Vali
+//Passwords tab
+20436=Sait/Aadress
+20437=Kasutaja
+20438=Parool
+1087=Uus
+1196=Muuda
+1050=Kustuta
+
+//File properties dialog
+135=Faili seaded
+1325=Tüüp:
+1324=Suurus:
+1323=Salvesta:
+1082=&Sirvi...
+1322=Logi sisse
+1289=Parool
+1321=Kinnita parool
+1164=Ava
+1240=Viimane katse
+1241=Tulemus:
+
+100=Teave Interneti allalaadimishalduri kohta
+1284=Avaleht:
+1285=Tugimeeskond:
+1286=See toode on litsentseeritud järgmise litsentsi alusel:
+1181=Registreerimata versioon
+1161=&Kontrolli värskendusi
+1185=Registreerimine
+1085=Osta
+1262=Versioon:
+t1187=Külasta IDM-i kodulehte
+t1189=Võta ühendust IDM-i toega
+t1161=Kontrolli värskendusi aadressilt www.internetdownloadmanager.com
+t1185=Registreeri IDM antud registreerimisvõtmega
+t1201=Klõpsa IDM-i litsentsi saamiseks
+t1085=Osta registreeritud IDM-programm
+
+150=Sule
+1263=Interneti allalaadimishaldur on järjekorra töötlemise lõpetanud. Taimeri sätete kohaselt lülitub teie arvuti kohe välja.
+
+1170=Sule kohe
+
+1163=Jah
+1088=Jah kõigile
+1202=Ei
+1051=Ei kõigile
+
+177=Ajasta
+1331=Allalaadimisjärjekord
+1333=Allalaadimine
+1332=Ajasta
+1218=Alusta allalaadimist
+1219=Üks kord
+1221=Iga päev
+1062=Pühapäev
+1057=Esmaspäev
+1066=Teisipäev
+1069=Kolmapäev
+1222=Neljapäev
+1223=Reede
+1224=Laupäev
+1225=Peata allalaadimine
+1228=Lülita välja pärast lõpetamist
+1235=Sunni protsesside peatamine
+1089=Määra
+1232=Alusta kohe
+1233=Stopp
+1079=Sule
+1227=Lülita modem välja pärast lõpetamist
+1264=MBitid
+1265=tund
+1266=Ära laadi alla rohkem kui
+1171=Abi
+1267=iga
+1268=Kuva hoiatus enne allalaadimise peatamist
+1271=Sulge IDM pärast lõpetamist
+1335=faile korraga
+t1229=Liiguta üksus alla
+t1230=Liiguta üksus üles
+t1231=Eemalda üksus allalaadimisjärjekorrast
+t1232=Alusta järjekorda
+t1233=Peata järjekord
+t1235=Kasuta seda sätet hädaolukorra režiimis. See võib põhjustada andmete kadu.
+
+184=Telefonivõrk
+1247=Ühenduse loomine...
+1167=Tagasikutsumine
+
+186=Telefonivõrgu seaded
+1336=Helista
+1237=Salvesta parool
+1288=Kasutajanimi
+
+187=Lisa hüperlingid siia
+
+190=Laadi alla IDM-i komponendid
+1=OK
+1258=Laadi komponendid alla
+
+191=Ekspordi allalaadimiste loend
+1259=Ekspordi allalaadimiste järjekord
+1260=Ekspordi valitud failid
+1261=Ekspordi kõik failid
+
+192=Impordi lingid IDM-i
+1168=Muuda...
+1090=Kustuta
+
+193=Alusta allalaadimist automaatselt järgmiste siltide puhul:
+
+105=Päeva nipp
+1001=Kuva käivitamisel näpunäiteid
+1003=&Järgmine nipp
+107=&Päeva nipp...
+108=Kas teadsite...
+109=Nõuandefail ei ole määratud kaustas
+110=Probleemid näpunäitefaili peatükiga
+
+146=Logi saidile sisse
+1337=Serveri tee
+1290=Kinnita parool
+1287=Märkus. Sisestage tee ainult siis, kui teil on erinevate serverikaustade jaoks erinevad sisselogimisnimed.
+
+182=Kiirvärskendus
+1295=Kontrolli uuemat versiooni
+
+194=Allalaadimislimiit on saavutatud!
+
+144=Interneti allalaadimishalduri uus versioon on saadaval
+1162=Uuenda kohe
+1086=Tühista
+
+//Zip preview dialog
+196=ZIP-i eelvaade
+20254=Faili nimi
+20255=ZIP-pakitud
+20256=Suurus
+20257=Muudetud
+
+//New category dialog
+204=IDM kategooriad
+1174=Sirvi...
+1291=Kategooria nimi
+1292=Lisa järgmised failitüübid automaatselt sellesse kategooriasse:
+1293=Märkus: sisesta failikategooriad tühikuga eraldatult (nt avi mpg mpeg)
+1239=Jäta meelde viimase salvestuskoha tee
+1294=Salvesta selle kategooria uued allalaadimised kausta:
+
+
+// Menu
+m32771=Ülesanded
+32771=Lisa uus allalaadimine
+32809=Kuva "rippsihtkoht"
+m32821=Eksport
+32821=IDM-sõnum faili
+32823=tekst faili
+m32816=Import
+32816=IDM imporditud failist
+32818=Tekst failist
+32772=&Välju
+
+m32774=Fail
+32774=Peata allalaadimine
+32775=Kustuta
+32776=Laadi kohe alla
+
+m32778=Allalaadimised
+32778=Peata kõik
+32779=Peata kõik
+32794=Kustuta kõik lõpetatud
+32801=Ajasta
+32803=Alusta järjekorda
+32805=Välju järjekorrast
+32781=Seaded
+
+m32825=Kuva
+32825=Peida kategooriad
+m32828=Sorteeri faile
+32828=Lisamise järgi
+32830=Failinime järgi
+32832=Suuruse järgi
+32834=Staatuse järgi
+32836=Järelejäänud aja järgi
+32838=Edastuse järgi
+32840=Kirjelduse järgi
+m32841=Keel
+
+m57670=Abi
+57670=Indeks
+32811=Õpetused
+106=Päeva nipp...
+32813=IDM-i avaleht
+32784=Võta meiega ühendust
+32787=Kiirvärskendus
+32786=IDM-i kohta
+32788=Soovita sõbrale
+
+m32785=Registreerimine
+32785=Telli veebist
+32783=Registreerimine
+//end menu
+
+
+//Strings & messages
+101=IDM-i kohta...
+32799=Avatud port
+32800=Port avatud
+32802=Seadme ühendumine
+32804=Seade ühendatud
+32806=Kõik seadmed ühendatud
+32807=Alustatakse kontrollimist
+32808=Kinnituse teatis
+32810=Kinnituse uuesti proovimine
+32812=Taotletakse tagasihelistamist
+32814=Taotletakse parooli muutmist
+32815=Alustatakse planeerimisfaasi
+32817=Lingi kiiruse arvutamine
+32819=Kontrollimine aktsepteeritud
+32820=Uuesti kontrollimine alustatud
+32822=Kinnitatud
+32826=Ootab modemi lähtestamist
+32827=Ootab tagasihelistamist
+32829=Interaktiivne
+32831=Kinnituse uuesti proovimine
+32833=Helistaja tagasihelistamise seaded
+32835=Parool aegunud
+32837=Ühendatud
+32839=Ühend katkenud
+
+20000=Faili %s allalaadimine on lõpetatud.\n\nAlla laaditud %s (%I64d bitti)\nFail salvestatud %s
+20001=See funktsioon on saadaval ainult registreeritud versioonis.
+20002=Ajutise kausta (%s) allalaaditud faili ei saanud ümber nimetada kaustast %s. Fail on salvestatud ajutisse faili.
+20003=Parooli kinnitamine ebaõnnestus! Palun proovige uuesti.
+20004=Parooli pole sisestatud!
+20005=Kasutajanime pole sisestatud! Palun proovige uuesti.
+20006=Veebisaiti/teed pole sisestatud! Palun proovige uuesti.
+20007=Kas olete kindel, et soovite selle saidi sisselogimisandmed kustutada?
+20008=Allalaadimiste loendis on fail, mida laaditakse alla.
+20009=.\nKas soovite selle kasutajanime ja parooli allalaadimisele lisada?
+20010=.\nKas muuta selle allalaadimise kasutajanimi ja parool väärtuseks \"anonüümne\"?
+
+20011=Selle saidi/tee sisselogimisteave on juba paroolide loendis.\nUusi sisselogimisteavet pole lisatud. Vajadusel muutke vanemat teavet.
+
+20012=Olete muutnud välja \"sait/tee\". Selle uue saidi/tee sisselogimisteave on juba paroolide loendis.\nSisselogimisteavet pole muudetud. Vajadusel muutke vanemat teavet.
+
+20013=Sait pole ajutiselt saadaval!
+
+20014=Selle saidi/tee jaoks on vaja autoriseerimist. Saate selle allalaadimise sisselogimisteabe määrata, valides hiire parema nupuga üksuse Seaded. Või lisage sisselogimisteave jaotises \"Seaded/Saidi paroolid\", et kasutada saidilt tulevikus allalaadimiseks sama kasutajanime/parooli.
+
+
+20015=Valitud puhverserveri jaoks on vaja puhverserveri autoriseerimist. Saate puhverserveri kasutajanime ja parooli muuta jaotises \"Seaded/Puhverserver\"
+20016=Allalaadimise ajal ilmnes tundmatu viga.\rPalun saatke logifailid %s ja %s (kui neid on) tarkvaraarendajale.
+20017=Allalaadimise ajal ilmnes viga.\n Proovige uuesti. Kui saate faili alla laadida teise programmiga, aga mitte IDM-iga, saatke logifail %s (kui see on olemas) tarkvaraarendajale.
+20018=Faili ei saa alla laadida.
+20019=Faili ei saa alla laadida.
+20020=Allalaadimise jätkamiseks pole piisavalt mälu.
+20021=Ühendust ei õnnestunud luua, kuna sihtserver keeldus. \nTeenus on suletud või teil on installitud tulemüür, mis blokeerib IDM-i allalaadimist. Kui teil on tulemüür, veenduge, et selle sätted lubavad IDM-il Internetist alla laadida.
+20022=Juurdepääs keelatud.
+20023=Taotletud aadressi ei saa määrata. Taotletud aadress ei ole kehtiv.
+
+20024=Kaugserver sulges olemasoleva ühenduse. Tavaliselt on selle põhjuseks kaugserveri programmi sulgumine (nt krahh), serveri taaskäivitamine või serveri poolt \"Hard shutdown\" kasutamine.
+
+20025=Socketi toiming ebaõnnestus, kuna sihtmasin polnud üleval. Soketi toiming kohtas nn "surnud host" (ühendust ei saanud luua). Ühenduste vahel ei õnnestunud liiklust luua.
+
+20026=Ühenduse viga. Hosti ei tuvastata. Nimi ei ole ametlik hostinimi ega alias või seda ei leita andmebaasist päringu abil.
+
+20027=Puhverserveri teenus ei saa tundmatu võrguga ühendust luua. See tähendab, et kohalik programm ei tea teed kaugserverini jõudmiseks.
+
+20028=Server, millega ühendusite, jooksis kokku ja taaskäivitus.
+
+20029=Puhverserver kohtas "surnud võrku". See viitab tõsisele veale võrgusüsteemis (nt protokolliviga, mille korral WinSocki DLL ei tööta) või kohalikus võrgus.
+20030=Liiga palju avatud võrguühendusi. Palun oodake hetk, kuni allalaadimine aeglustub.
+20031=Ühenduse loomisel ilmnes viga.
+20032=Faili %s suurus on %I64d baiti.\nKehal \'%s\', kuhu fail salvestatakse, pole enam ruumi.\nKui te allalaadimise ajal ruumi ei vabasta. Fail salvestatakse ajutisse kausta nimega %s
+20033=Draivil \'%s\' pole allalaaditud failiosade salvestamiseks piisavalt salvestusruumi.\nAllalaadimise jätkamiseks vabastage salvestusruumi või muutke ajutise salvestusruumi kausta menüüs Seaded\\Üldine ja jätkake allalaadimist.
+20034=Serverit %s ei leitud.
+20035=Puhverserverit %s ei leitud.
+20036=Sihtkohaga %s:%ld ei saa ühendust luua.
+20037=Puhverserveriga %s:%ld ei saa ühendust luua.
+20038=Puhverserveriga %s:%ld ei saa ühendust luua.\nAjalõpp.
+20039=Puhverserveriga %s:%ld ei saa ühendust luua.\nAjalõpp.
+20040=Allalaaditud failide liitmisel või failiosade ühendamisel üheks failiks ilmnes tundmatu viga.
+20041=Allalaaditud osade ühendamisel üheks failiks ilmnes tundmatu viga.
+20042=Kohalikku faili ei saa avada, kuna allalaaditud osi liidetakse üheks failiks.
+20043=Ei saa kätte. järgmise osa suurus, kuna allalaaditud osad liidetakse üheks failiks
+20044=Virtuaalmälu eraldamise viga allalaaditud osade liitmisel üheks failiks
+20045=Allalaaditud osade liitmisel üheks failiks tekkis tõsine kirjutamisviga
+20046=Allalaaditud osade liitmisel üheks failiks tekkis tõsine lugemisviga
+20047=Vana allalaaditud osade manustamisel ilmnes tundmatu faili- või registriviga.
+20048=Serveriga ei saa ühendust luua.
+20049=Interneti-sokli lugemise viga.
+20050=Interneti-sokli kirjutamise viga.
+20051=Ühenduse aegumine.
+20052=Ühenduse aegumine.
+20053=Ühenduse aegumine, taaskäivitamine...
+20054=Ühendus ebaõnnestus; taaskäivitamine...
+20055=Viga andmete vastuvõtmisel.
+20056=Server sulges ühenduse.
+20057=FTP-serverisse ei õnnestunud sisse logida.
+20058=FTP-serverist ei leitud faili.
+20059=FTP-server ei luba ühendusi.
+20060=FTP-serverilt vastuse vastuvõtmisel ilmnes viga.
+20061=FTP-serveri vastuses ilmnes viga: sobimatu vastuse vorming
+20062=PASV-käsu vastus ei leidnud andmesoklile IP-aadressi.
+20063=Interneti-soklit ei saa avada.
+20064=FTP-andmesoklit ei saa avada.
+20065=Aadressi ei saa interneti-sokliga siduda.
+20066=Viga funktsiooni listen() kutsumisel andmesoklil.
+20067=Viga funktsiooni accept() kutsumisel interneti-soklil.
+20068=Käsku PORT ei saa saata.\nViga funktsiooni getsocketname() kutsumisel.
+20069=Käsu PORT täitmine ebaõnnestus.
+20070=Internetiserveritelt andmete vastuvõtmisel tekkis faili kirjutamise viga.\nVõimalik põhjus: kõvaketas on täis.
+20071=Andmesideühendust ei saa avada, kuna FTP-server ei toeta PASV-käsku ja märkeruut \'Kasuta FTP-d PASV-režiimis\' menüüs Seaded\\Puhverserver/Tulemüür on keelatud.
+20072=Serveri vastuses ei leitud faili suurust %s.
+20073=Server saatis taaskäivituskäsule vale vastuse.
+20074=Server saatis uue asukoha ja failinime. %s on muutunud nimeks %s.\n\nKas soovite allalaadimist jätkata?
+20075=Ühenduse katkestamine...
+20076=Allalaadimine on lõppenud. Kõik allalaaditud osad ühendatakse üheks failiks...
+20077=Alternatiivsed ühendused on loodud.
+20078=Ühenduse loomine...
+20079=Valimine ebaõnnestus.
+20080=Ühendus on valmis.
+20081=Internetiserveritelt andmete vastuvõtmisel tekkis faili kirjutamise viga.
+20082=Funktsioon Recv() ebaõnnestus.
+20083=Server sulges ühenduse.
+20084=Katkesta ühendus.
+20085=Ootan vastust...
+20086=Vastus OK.
+20087=Andmete vastuvõtmine...
+20088=Valmis.
+20089=Andmesideühendus: Ühenduse loomine...
+20090=Andmesideühendus: OK.
+20091=Andmete vastuvõtmiseks valmis
+20092=Käskude jada kontrollimine: kõik käsud saadetakse korraga...
+20093=Käskude jada kontrollimine: esimene vastus on korras, ootan teist vastust...
+20094=Failiinfo vastuvõtmine...
+20095=Serveri vastuse käsurea lõppu ei leitud.
+20096=FTP-serveri vastuse käsurea lõppu ei leitud.
+20097=Saatmise LÕPETAMINE.
+20098=Server pole uue kasutaja jaoks valmis.
+20099=Ühendatud juhtpuldiga.
+20100=Kasutajanime saatmine...
+20101=Parooli saatmine...
+20102=Kasutajanime saatmine ebaõnnestus
+20103=Kasutajanimi on korras
+20104=Parooli saatmine ebaõnnestus
+20105=Parool on korras
+20106=PASV-käsu saatmine...
+20107=Server ei toeta PASV-funktsiooni.
+20108=PASV korras, aadressi lahendamine...
+20109=Socketi ühendus korras. Proovige kutsuda funktsiooni listen()
+20110=Vastuvõtmine...
+20111=Vastuvõtmine korras
+20112=PORT-käsu saatmine...
+20113=PORT OK
+20114=Serveri töökataloogi muutmine...
+20115=CWN ebaõnnestus.
+20116=CWD korras
+20117=Ühendus ebaõnnestus.
+20118=TYPE saatmine...
+20119=TYPE käsk ebaõnnestus.
+20120=TYPE korras.
+20121=REST käskluse saatmine...
+20122=REST ebaõnnestus
+20123=REST korras
+20124=RETR käskluse saatmine...
+20125=RETR ebaõnnestus.
+20126=SIZE käskluse saatmine...
+20127=LIST käskluse saatmine.
+20128=LIST ebaõnnestus.
+20129=LIST korras
+20130=SIZE ebaõnnestus.
+20131=Faili suurust vastuses ei leitud.
+20132=SUURUS OK
+20133=Juhtpesa pole serveriga ühendatud.
+20134=Allalaadimine taaskäivitatakse, kuna kohalik fail on kustutatud. Segmenteeritud allalaadimine pole sel juhul võimalik.
+20135=Ühendus taaskäivitatud...
+20136=Server ei pruugi käskude marsruutimist toetada.
+20137=Käskude järjestus: OK
+20138=HEAD-i saatmine...
+20139=GET-i saatmine...
+20140=Vanade allalaaditud failiosade taastamine...
+20141=Ühendamine...
+20142=Allalaadimine on lõpetatud. Alla laaditud kokku %I64d bitti
+20143=Andmete vastuvõtmine...
+20144=Alternatiivsed ühendused, ühenduse loomine...
+20145=Allalaadimine ebaõnnestus. Alla laaditud: kokku %I64d bitti
+20146=Suurus %s on %I64d bitti.\nDraivil \'%s\' pole allalaaditud osade jaoks enam ruumi.\nAllalaadimise jätkamiseks vabastage salvestusruumi või eemaldage see fail allalaadimiste loendist. Muutke ajutise kataloogi asukohta menüüs Seaded\\Üldine ja proovige uuesti.
+20147=Draivil \'%s\' pole enam salvestusruumi.
+20148=Allalaaditud failiosi ei saa uuesti luua.
+20149=See allalaadimine on juba lõpule viidud. Kohalikku teed pole muudetud.
+20150=Faili muutmise kuupäev serveris on muutunud.\nKas soovite kogu faili nullist alla laadida?
+20151=Teil on Internet Download Manageri uusim versioon. Kontrollige aeg-ajalt värskendusi.
+20152=Andmete salvestamisel ilmnes viga. Proovige hiljem uuesti.
+20153=Virtuaalmälu eraldamisel ilmnes viga. Proovige sulgeda teised programmid ja vajutada nuppu \'Proovi uuesti\'.
+20154=Ehita uuesti
+20155=Taotletud serveri nimi on kehtiv, kuid sellel pole õigeid andmeid saadaval (host on olemas, kuid seda ei saa otse ühendada).
+20156=Fail %s - alla laaditud %s (%I64d bitti). Fail ei pruugi olla täielikult alla laaditud, kuna faili suurus on teadmata.\nFail salvestatud kui %s
+20157=Sihtkohta pole valitud!
+20158=Liigu üles
+20159=Liigu alla
+20160=Kustuta sihtkoht
+20161=Faili ei saa alla laadida. Vigane HTTP-serveri vastus.
+20162=Uut IDM-i abifaili versiooni ei leitud!
+20163=Uut IDM-i abifaili newIDMan.hlp ei saa ümber nimetada idman.hlp-ks. Proovige seda käsitsi teha.
+20164=IDM-i kiirvärskendus serverist www.internetdownloadmanager.com. Uute failide vastuvõtmine...
+20165=IDM-i kiirvärskendus serverist www.tonec.com. Uue abifaili vastuvõtmine...
+20166=Interneti allalaadimishalduri kasutusjuhend
+20167=Kasutaja tühistas allalaadimise
+20168=Kiirvärskendus nurjus. Uute IDM-failide allalaadimisel ilmnes viga. Proovige hiljem uuesti.
+20169=Taotletud faili pole olemas.
+20170=\nKas soovite selle avada?
+20171=Fail on juba allalaadimiste loendis. Kas soovite lisada duplikaadi?
+20172=Server vastas, et teil pole selle faili allalaadimiseks luba.
+20173=Telefoniraamatu lugemisel ilmnes viga.
+20174=Internetiga ei saa ühendust luua.
+20175=Faili ei saa ajalõpu tõttu alla laadida.
+20176=Taotletud fail näeb välja nagu HTML-leht.\r\n\r\nKui see allalaaditav fail võeti automaatselt Internet Explorerist, kui klõpsasite allalaadimislingil. Proovige lehe avamiseks vajutada ALT-klahvi ja klõpsata IE-s allalaadimislingil.\r\n\r\nKas soovite jätkata allalaadimist IDM-iga ja salvestada faili HTML-lehena?
+20177=Allalaaditud fail näeb välja nagu HTML-leht.\r\n\r\nKui see allalaaditav fail võeti automaatselt Internet Explorerist, kui klõpsasite allalaadimislingil. Proovige lehe avamiseks vajutada ALT-klahvi ja klõpsata IE-s allalaadimislingil.\r\n\r\nKas soovite allalaaditud faili HTML-leheks ümber nimetada?
+20198=Interneti allalaadimishalduri integratsiooni IE-ga ei saa muuta. Tekkis viga. Palun saatke fail %s arendajatele.
+20199=Interneti allalaadimishalduri integratsiooni IE-ga ei saa muuta. Teil ei pruugi olla süsteemiregistrile piisavalt õigusi.
+20200=Interneti allalaadimishaldur on edukalt Internet Explorerisse integreeritud. Muudatuste rakendamiseks peate Internet Exploreri taaskäivitama.
+20201=IDM-i integratsioon on Internet Explorerist edukalt eemaldatud. Muudatuste rakendamiseks peate IE taaskäivitama.
+20202=Täiendavaid laiendusi ei saa värskendada. Lisateavet leiate failist \"%s\".
+20203=See on Interneti allalaadimishalduri 60-päevane prooviversioon.
+20204=Fail on teisaldatud.
+20205=Fail %s on teisaldatud.
+20206=Ava allalaaditud fail
+20207=Laadi alla IDM-komponent
+20208=Internet Download Manageri ja Netscape'i integratsiooni ei saa muuta. Teil ei pruugi olla süsteemiregistri muutmiseks piisavalt õigusi.
+20209=Faili versioon etcprotocol.dll on aegunud. Kas soovite alla laadida uue versiooni? Sulgege Internet Explorer, et fail üle kirjutada!
+20210=Faili %s ei saa ümber nimetada nimeks %s. Proovige Internet Explorer sulgeda ja teha seda käsitsi.
+20211=Fail %s salvestatakse nimega %s. Sisestatud failinimi on teie arvutis juba olemas. Kas soovite olemasoleva faili asendada?\n\n Vajutage \"JAH\", et see üle kirjutada, \"EI\", et fail teise nimega salvestada, \"TÜHISTA\", et faili allalaadimisloendisse lisamine tühistada.
+20212=Fail %s salvestatakse nimega %s. Antud failinimi on juba allalaadimisloendis. Kas soovite selle selle nimega salvestada?\n\n Kinnitamiseks vajutage nuppu \"JAH\", faili salvestamiseks teise nimega vajutage \"EI\", faili allalaadimisloendisse lisamise tühistamiseks vajutage \"TÜHISTA\".
+20213=Impordi IDM-i
+20214=Faililt ei saa linke lugeda või fail on vigane
+20215=Fail ei ole kehtiv IDM-i ekspordifail või on vigane
+20216=Fail ei sisalda veebilinke
+20217=Toimingu käivitamisel ilmnes tundmatu viga!
+20218=Faili ei saa alla laadida. FTP-server ei pruugi toetada allalaadimise jätkamist. Kas soovite sama faili uuesti lisada ja algusest peale alla laadida?
+20219=Faili, mida proovisite salvestada, nimi oli \"%s%s\", kuid server andis sellele nime \"%s\". Kas soovite faili salvestada serverilt saadud nimega?
+20220=Faili %s allalaadimine on lõpetatud.\nSee m3u-fail sisaldab internetilinki mp3-failile. Kas soovite selle mp3-faili alla laadida?
+20221=Faili %s allalaadimine on lõpetatud.\nSee m3u-fail sisaldab ühte või mitut internetilinki mp3-failidele. Kas soovite need mp3-failid allalaadimisloendisse lisada?
+20222=M3U-fail on alla laaditud.
+20223=Lisalaiend
+20224=MIME tüüp
+20225=Viirusekontrolli ei saa käivitada.\n%s
+20226=Interneti allalaadimishalduri järjekorda panemise protsess on lõpetatud. IDM-i ajakava sätete kohaselt sulgeb IDM modemiühenduse.
+20227=Sulge modem
+20228=Sulge kohe
+20229=Välju kohe
+20230=Allalaadimislimiit saavutatud!
+
+20231=Andmed on kehtetud
+
+20232=Tundide väärtus \"Allalaadimislimiit\" peab olema vahemikus 1–23. Palun parandage ja eemaldage linnuke märkeruudust \"Allalaadimislimiit\".
+
+20233=Kas soovite alla laadida juhendi (umbes 60 kb) IDM-i avalehelt?
+
+20234=Kas soovite alla laadida ja installida abifaili (umbes 200 kb) IDM-i avalehelt?
+
+20235=Faili HHCtrl.ocx ei leitud, et abifaili lugeda!
+
+20236=IDM-i abi
+
+20237=Faili suurus on serveris muutunud.\nFail laaditakse uuesti algusest peale.
+
+20238=Puhverserveri kaudu ühendust ei saa luua.
+
+20239=Turvalise ühenduse loomisel %s ilmnes viga.
+20240=Päringusõnumi dekodeerimisel ilmnes viga.
+20241=Security.dll laadimisel ilmnes viga. HTTPS-ühendust ei saa luua.
+20242=Parooli ja parooli kinnituse väljad ei ühti HTTP-puhverserveri puhul. Palun proovige uuesti.
+20243=Parooli ja parooli kinnituse väljad ei ühti HTTPS-puhverserveri puhul. Palun proovige uuesti.
+20244=Parooli ja parooli kinnituse väljad ei ühti FTP-puhverserveri puhul. Palun proovige uuesti.
+20245=Interneti allalaadimishalduri valikud
+20246=Allalaadimine lõpetatud
+20247=Allalaadimine ebaõnnestus
+20248=Protsessi järjekord peatatud/käivitati
+20249=Protsessi järjekord alustatud
+20250=Sündmus
+20251=Helifail
+20252=Valitud helifaili ei saa IDM-i helikausta kopeerida!
+20253=Interneti allalaadimishalduri kasutamiseks on jäänud %d päeva. Kas soovite IDM-i kohe registreerida?
+20258=Kõik allalaadimised
+20259=Pooleli
+20260=Lõpetatud
+20261=Programmid
+20262=Muusika
+20263=Video
+20264=Mängud
+20265=Dokumendid
+20266=Lisa kategooria
+20267=Kustuta
+20268=Seaded
+20269=Kas soovite tõesti kategooria \"%s\" IDM-i kategooriate loendist eemaldada?
+20270=Eemalda kategooria IDM-i kategooriate loendist
+20271=Lisa kategooria IDM-i kategooriate loendisse
+20272=Muuda kategooria teavet
+20273=Sisestage nimi väljale \"Kategooria nimi\".
+20274=Kausta \"%s\" pole olemas.\r\nKas soovite kausta luua?
+20275=Kausta loomine ebaõnnestus!\r\n%s
+20276=Peida kategooriad
+20277=Kuva kategooriad
+20278=Vali fail
+20279=Üldine
+20280=Kas soovite kõik vanad allalaadimised failitüübi järgi nendesse kategooriatesse paigutada? Faile ei teisaldata kõvakettale. Failinimed liidetakse aga oma allalaadimiskategooriatesse.
+20281=Kas soovite kõik vanad failitüübi \"%s\" allalaadimised sellesse kategooriasse teisaldada? Faile ei teisaldata kõvakettale. Failinimed liidetakse aga oma allalaadimiskategooriatesse.
+20282=IDM-i kategooriad
+20283=IDM sai allalaaditud osade üheks failiks liitmisel vea \"Ühendus keelatud\". Põhjuseks võivad olla muud programmid, nt viirusprogramm või tulemüür, mis avasid faili, kuid ei sulgenud seda korralikult. Võib-olla proovisite faili allalaadimise ajal avada. Taaskäivitage arvuti ja vajutage faili ühendamiseks nuppu "Jätka".
+20284=Kategooria \"%s\" vaikeallalaadimiskataloog
+20285=Jäta meelde kategooria \"%s\" viimane salvestustee
+20307=- Vali oma internetiühendus -
+20314=256K Kaabel/DSL/Muu
+20315=300K Kaabel/DSL/Muu
+20316=512K Kaabel/DSL/Muu
+20319=muu
+20320=IDM-i kohta
+20321=Taasta
+20322=Välju
+20323=Võta meiega ühendust
+20324=Abi
+20325=Telli veebist
+20326=Registreeru
+20327=Peata allalaadimine
+20328=Kustuta
+20329=Jätka allalaadimist
+20330=Seaded
+20331=Sobimatu URL. Palun parandage viga.
+20332=See allalaadimine pole lõppenud. Kas soovite kustutamist jätkata?
+20333=Internet Exploreri seadetes ei leitud puhverserveri sätteid.
+20334=Interneti allalaadimishaldur on sellelt URL-ilt juba faili alla laadinud. Kas soovite selle uuesti alla laadida?
+20335=Sellel URL-il olev fail on juba allalaadimiste loendis ja ootab allalaadimise lõpetamist. Kas soovite allalaadimist jätkata?
+20336=Liiga palju sama nimega faile. Palun kustutage need või muutke nimesid salvestuskaustas.
+20337=Sisestage oma sisselogimisnimi.
+20338=Teie kasutatavat brauserit ei leitud.
+20339=Kiirvärskendajat ei leitud.
+20340=Sisestage oma registreeritud nimi.
+20341=Sobimatu registreerimisnumber.
+20342=Lõikelaualt leiti URL. Kas soovite selle alla laadida?
+20343=Sisesta oma eesnimi
+20344=Sisesta oma perekonnanimi
+20346=Sisesta oma e-posti aadress
+20347=Sisesta oma seerianumber
+20348=Sisestasid seerianumbri valesti
+20349=Internet Download Manager on registreeritud vale seerianumbriga. IDM suletakse...
+20350=Selle seerianumbriga on liiga palju Internet Download Manageri registreeringuid. IDM suletakse...
+20351=Internet Download Manager on registreeritud vale seerianumbriga. IDM suletakse...
+20352=Internet Download Manager pole olnud registreeritud 60 päeva. Prooviperiood on läbi ja IDM suletakse...
+20353=Internet Download Manager pole olnud registreeritud 15 päeva. IDM suletakse...
+20354=Tundmatu viga
+20355=Tundmatu
+20356=Lisa allalaadimisjärjekorda
+20357=Eemalda järjekorrast
+20358=Alusta järjekorda panemist
+20359=Lõpeta järjekord
+20360=Ava
+20361=Viimase katse kuupäev:
+20362=Tulemused:\n
+20363=Palun vali avamiseks ainult üks fail!
+20364=Ava
+20365= on juba sinu arvutis. Kas soovid olemasoleva faili asendada?\n Vajuta \"JAH\" asendamiseks, \"EI\", et salvestada fail teise nimega, \"TÜHISTA\", et allalaadimine tühistada.
+20366=Laadimine alla
+20367=Salvesta
+20368=Kas soovid kustutada kõik lõpetatud allalaadimised?
+20384=Kuva "kukutamise sihtmärk"
+20385=Hoiatus: See arvutiprogramm on kaitstud autoriõiguse ja rahvusvaheliste lepingutega. Programmi või selle mis tahes osa ebaseaduslik kopeerimine või levitamine võib kaasa tuua seaduse alusel kohtumenetluse koos maksimaalse karistusega.
+20386=Ära loo kausta %s, veakood = %ld\n
+20387=Viga
+20388=FAILID
+20389=Kõik failid
+20390=Detailid:\n
+20391=Valmis.
+20393=Allalaadimine lõpetatud. Viirusekontroll on pooleli...
+20394=AVI: Resolutsioon %dx%d, %d sämplit sekundis, pikkus %s
+20395=, pikkus:
+20396=, laul:
+20397=, esitaja:
+20398=, album:
+20399=, žanr:
+20400=WAV: %d sämplit sekundis, %d bitti sämpli kohta, pikkus: %s
+20401=MPEG: Resolutsioon %dx%d, %.1f valimit sekundis, %d bitti valimi kohta
+20402=%s, kokku %ld faili
+20403= Prooviversioon
+20404= Täis
+20405=Kordus %ld
+20406=Määratlemata RAS-kõne viga.
+20407=Programmi keelemuudatused toimivad alles pärast taaskäivitamist. Kas soovite taaskäivitada?
+20408=Ajavahemikus %d:%02d kuni %d:%02d laadisite alla %d MB. Kõik IDM-i allalaadimised on peatatud, kuna olete ületanud IDM-i ajakavas (või menüüs \'Seaded->Ühendused\') määratud allalaadimislimiidi!
+20410=Valmis
+20411=Ümberehitus...
+20412=Ühenduse katkestamine...
+20413=Tekstifailid
+20414=IDM-i eksporditud failid
+20415=Salvesta nimega...
+20427=Ärge sulgege allalaadimisakent, kui IDM faili manustab. Vastasel juhul võidakse andmed valesti manustada.
+
+20428=Kiirvärskendus
+
+20429=Allalaaditud fail edastati IDM-i...
+20430=Sirvimise jätkamiseks klõpsake nuppu „Tagasi”.
+
+20431=IDM-il ei õnnestunud allalaadimist alustada. Käivitusfaili ei leitud.
+
+20433=Hoiatus
+20434=Vali fail
+20435=Viirusetõrjeprogramm
+20439=Helifailid
+20440=Valmis
+20441=Faili seaded
+20442=Internet%20Download%20Manager%20-%20really%20necessary%20program!!!
+20443=Laadi alla%20 saidilt %20
+
+//Palun ära asenda sõna "inglise" oma kohalikku keelde, palun lihtsalt tõlki "ingliskeelne" sõna
+20444=Kasuta inglise keelt
+
+20445=Tundmatu
+
+20447=Kuva normaalsuuruses
+20448=Kuva vähendatult
+20449=Ära näita
+
+//Please change XXX on the language you are translating IDM to.
+q1=Interneti allalaadimishaldur on tuvastanud, et Windowsis kasutatakse vaikimisi eesti keelt. Kas soovite IDM-is eesti keele alla laadida ja installida?
+
+20500=Osta ja installi esmalt IDM-i täisversioon!
+
+1338=Vali IDM-i keel (saad seda hiljem menüüst "Vaade->Keel" muuta)
+20501=Interneti allalaadimishaldurit pole 15 päeva registreeritud. IDM suletakse...
+20502=Muuda...
+20503=Lisamise kuupäev
+20504=Viimase katse kuupäev
+20505=Salvesta
+20506=Viitaja
+33001=Kohanda tööriistariba...
+33002=Muuda URL-ide loendit...
+33004=Salvesta tee
+33005=Puhverserveri abil
+33006=Viimase katse abil
+20507=Veerud...
+
+209=Veerud
+1339=Valige veerud, mida soovite loendis kuvada. Kasutage veergude korraldamiseks üles- ja allaliigutamise klahve.
+1160=Liigu üles
+1083=Liigu alla
+1340=Kuva
+1048=Peida
+1053=Lähtesta
+1341=Valitud veeru laius peaks olema
+1342=pikslit
+
+//new category
+20508=Pakitud
+
+//new dialog
+226=Serveriga ühenduste maksimaalne arv
+1348=Server
+
+1350=Vaikimisi ühenduste maksimaalne arv
+1343=Ühenduste maksimaalne arv
+1344=Uus
+1345=Kustuta
+1346=Muuda
+1347=Erandid:
+20509=Server
+20510=Arv
+
+228=Laadi kõik lingid IDM-iga alla
+20511=Failitüüp
+20512=Lingi tekst
+1234=Kasuta lingi teksti allalaadimise kirjeldusena
+1055=Peida HTML-failid
+1060=Peida duplikaatfailid
+1353=Märkige kõik
+1354=Tühista kõik valikud
+1352=Muuda...
+1355=Valige lingid, mida soovite IDM-i allalaadimisloendisse lisada, ja vajutage nuppu OK.\r\nVõite oodata, kuni IDM kontrollib ja täidab kõik failitüübid.
+
+20513=Faili, mida proovite salvestada, nimi oli \"%s\", kuid server saatis failitüübi \"%s\" ja fail peaks olema salvestatud nimega \"%s\". Kas soovite faili salvestada serverilt saadud nimega, mis vastab õigele tüübile?
+
+//vers. 4.00
+20514=Laadi uuesti alla
+20515=Ava kaust
+
+q2=Programm \"%s\" (%s) soovib programmist faili \"%s\" alla laadida.\n\nKas soovite, et IDM võtaks programmilt allalaadimise üle?\nIDM-i allalaadimiste \"%s\" seadeid saate hiljem muuta IDM->Seaded->Üldine kaudu.
+
+20516=IDM ei toeta hetkel andmeedastusprotokolli \"%s\". Võib esineda ka õigekirjaviga. Kontrollige teksti õigekirja ja proovige uuesti.
+
+20517=IDM sai faili osade ühendamisel veateate \"Ühendus keelatud\". Võimalik, et failiosa oli avatud mõnes teises programmis, nt viirusetõrjes, või proovisite seda ise avada. Osade ühendamiseks peate arvuti taaskäivitama, valima faili IDM-is ja vajutama nuppu Jätka.
+20518=Palun registreeri IDM enne värskendamist.\r\n Vali menüüst \"Registreeru->Registreeru\" ja sisesta oma registreerimisandmed. Vali menüüst \"Abi->Kiirvärskendus\" ja alusta värskendamist.
+20523=Vastavalt litsentsilepingule, millega oled nõustunud, on sul lubatud Internet Download Managerit tasuta värskendada ühe aasta jooksul alates ostukuupäevast. Kui soovid IDM-i värskendamist jätkata ka pärast seda perioodi, pead liituma tellimusteenusega.\r\nKas soovid näha IDM-i tellimusteenuse lehte?
+20519=Allalaadimise takistamise võtmed ei tohi olla samad, mis allalaadimise sundvõtmed.\r\n Palun vali teine ??võti.
+20525=Ühenduse viga. Serverit ei tuvastata. Nimi ei ole ametlik serveri nimi ega alias. Seda ei leitud andmebaasipäringust.\r\n\r\nAllpool on toodud võimalikud vea põhjused:\r\n\r\n1. Teie arvutisse on installitud tulemüür ja olete installinud, muutnud või värskendanud Internet Download Manageri versiooni. Kontrollige tulemüüri seadeid ja veenduge, et IDM-il on täielik juurdepääs Internetile.\r\n\r\n2. Internetis servereid otsiv teenus nimega domeeninimede teenus (DNS) on probleemidega või võrguühendus teie arvuti ja DNS-i vahel on maas. Taaskäivitamine võib probleemi lahendada.\r\n\r\n3. Serveri nimes on õigekirjaviga. Kontrollige õigekirja.\r\n
+20522=IDM ei leia %d faili, mis on brauseri ja süsteemi integreerimiseks vajalikud. Kas soovite need alla laadida?
+
+//Options->general
+1370=Otsi uut tarkvara, mis üritab internetist faile alla laadida
+1368=Muuda võtmeid, et takistada IDM-i allalaadimist
+1367=Võtmed...
+1375=IDM-i integreerimine brauseritega:
+
+229=Kasuta erivõtmeid
+1361=Kasuta järgmist klahvi, et takistada IDM-il linkide automaatset allalaadimist:
+1067=Kasuta järgmist klahvi iga lingi allalaadimiseks IDM-iga:
+1366=Hiire vasak nupp + valitud klahv, samal ajal vajutades, et sundida IDM-i linki alla laadima
+1374=Märkus: Allalaadimislingile klõpsamisel võib veebisait näidata, et allalaadimine algab X sekundi pärast. Sellisel juhul peate järgmise sätte eemaldama, et IDM saaks automaatselt alla laadida.
+
+//Download all links with IDM
+1356=Salvesta
+1357=Sorteeri failid õigetesse kaustadesse kategooria järgi
+1358=Kõik failid ühte kategooriasse
+1359=Kõik failid ühte kausta
+1360=Sirvi...
+
+//Options->Proxy
+1378=Ärge kasutage puhverserverit aadresside puhul, mis algavad:
+1377=Eraldage nimed tühikuga
+20526=Interneti allalaadimishalduri võrguintegratsioon
+20527=Interneti allalaadimishaldur tuvastas, et selle võrguintegratsioon eemaldati teise programmi installimisel. Kas soovite IDM-i võrguintegratsiooni taastada?
+20528=Interneti allalaadimishaldur tuvastas, et teine programm muutis IDM-i võrguintegratsiooni. Selle põhjuseks võib olla uute võrguprogrammide või programmi installimine, mis taastab registrikirjed nende algsele olekule. Kas soovite IDM-i võrguintegratsiooni taastada?
+20529=Interneti allalaadimishalduri võrguintegratsioon on muutunud. Soovitame taaskäivitada. Kas soovite kohe taaskäivitada?
+20530=Interneti allalaadimishalduri võrguintegratsioon on muutunud. Peate arvuti taaskäivitama, kuna teie tulemüür ei ole muudatusi tuvastanud. Internetiprogrammid ei suhtle enne käivitamist korralikult.\r\n\r\nSalvestage oma töö ja sulgege kohe kõik programmid. Teie arvuti taaskäivitub, kui vajutate nuppu OK.
+20531=Kui soovite integreerida Internet Download Manageri töötavasse programmi. Peate programmi taaskäivitama, kuna IDM ei saa töötavatesse programmidesse integreeruda.\r\n\r\nPärast IDM-i integreerimist saate optimeeritud jõudluse tagamiseks tühistada valiku \"Kontrolli uut tarkvara\".
+20532=Kontrolli uut tarkvara
+
+//v 4.01
+//Download All Links with IDM dialog
+1385=Peida pildid sellel saidil
+//Options->General dialog
+1381=Kasuta täiustatud brauseri integratsiooni
+20547=Lülitus põhiseadetelt brauseri integratsioonile. Võimalik, et peate arvuti taaskäivitama. Kas soovite jätkata?
+//new dialog
+230=Kontrolli internetiühendust
+1382=Vali
+20536=IDM laadib internetiühenduse kontrollimiseks väikest testlehte. Palun oota paar sekundit.
+20537=IDM testib Internet Explorerit. Palun oota paar sekundit. Internet Explorer laadib väikest testlehte
+//Problem report dialog
+232=Interneti allalaadimishalduri probleemi aruanne
+20546=Oleme loonud installiaruande, mille saate meile saata. Palun saatke see meile, et saaksime vea tulevastes IDM-i versioonides parandada. Teie saadetud andmed on tehnilised. Me ei kogu teie isikuandmeid ja käsitleme teavet konfidentsiaalse ja anonüümsena.
+1386=Lisage allpool kommentaar või päring
+1391=Kui soovite saada teavitust probleemi lahendamisest, sisestage allpool oma e-posti aadress
+20545=Andmete saatmine...\r\nPalun oodake paar sekundit
+1390=Saada
+
+//new messages
+20533=IDM on tuvastanud, et kasutate Internet Exploreris puhverserveri teenust. Kas soovite IDM-is samu sätteid kasutada?
+
+20534=Interneti allalaadimishalduri esmakordne käivitamine
+20535=IDM on tuvastanud, et kasutate Interneti-ühenduse loomiseks Windowsi võrgu sissehelistamist. Kas soovite IDM-is samu sätteid kasutada?
+
+20538=Testilehte ei saa laadida. Võimalik, et IDM-i võrguintegratsioon on vastuolus mõne teise Interneti-programmi või tulemüüriga. IDM eemaldab brauseri integratsiooni ja taastab algsed sätted. Brauseri integratsiooni saate hiljem IDM-i sätete -> eelistuste -> üldise akna kaudu sisse lülitada.
+20539=Algsete sätete taastamiseks peate arvuti taaskäivitama. Salvestage oma töö ja sulgege programmid kohe. Arvuti taaskäivitub, kui vajutate nuppu OK.
+
+20540=Interneti allalaadimishalduri võrguintegratsioon on edukalt installitud. Harvadel juhtudel on veebiintegratsioon vastuolus uute Interneti-programmidega. Kui teil on integratsiooniga probleeme, tühjendage märkeruut „Kasuta brauseri integratsiooni” IDM->Seaded->Üldine aknas.
+20541=Olete brauseri integratsiooni keelanud. Kui teil oli brauseri integratsiooniga probleeme, soovime selle probleemi teie jaoks lahendada. Probleemi lahendamiseks peame koguma ja analüüsima teie arvuti ja selle sätete kohta tehnilist teavet. IDM kogub ja kuvab kogutud teabe järgmises etapis enne selle meie toele saatmist. Kas soovite, et IDM selle teabe hangiks?
+20542=Sulgeb brauseri integratsiooni.
+20543=IDM proovib laadida testlehte teie internetiühenduse kontrollimiseks. Veenduge, et teil on internetiühendus. Kui teil on tulemüür, veenduge enne testi alustamist, et see lubab IDM-il internetile juurde pääseda. Vajutage allpool nuppu „Kontrolli” ja IDM proovib testlehte uuesti laadida.
+20544=IDM on muutnud oma võrguintegratsiooni ja kontrollib teie internetiühendust uuesti. Kui te pole internetiga ühendatud, looge kohe ühendus ja vajutage nuppu \"Kontrolli\".
+
+20548=Interneti allalaadimishalduri võrguintegratsioon on muutunud. Peate arvuti taaskäivitama, kuna internetiprogrammid ei suhtle enne käivitamist korralikult.\r\n\r\nSalvestage oma töö ja sulgege kohe kõik programmid. Teie arvuti taaskäivitub, kui vajutate nuppu OK.
+
+//v4.01 build 4
+20549=Sellel interneti allalaadimishalduril on relvakontrolli integratsiooni funktsioon. Funktsiooni installimiseks on vaja arvuti taaskäivitada.\r\n\r\nKui brauseri integratsioon on lubatud. IDM suudab jäädvustada kõik allalaadimised, mis olid eelmistes versioonides või teistes allalaadimisprogrammides võimatud. Selle integratsiooni kasutamisel saab IDM-i integreerida mis tahes brauserisse või internetiprogrammi, et jäädvustada teie FTP/HTTP allalaadimisi.\r\n\r\nHarvadel juhtudel on integratsioon uute internetiprogrammidega vastuolus. Kui integratsioon tekitab probleeme, saate IDM->Seaded->Üldine aknas tühistada valiku \"Kasuta brauseri integratsiooni\".\r\n\r\nKas soovite brauseri integratsiooni installida?
+20550=Brauseri integratsioon on edukalt installitud!
+
+//menu "File->Redownload"
+33009=Laadi uuesti
+
+//new (since v4.00) toolbar buttons of the main window
+//Please try to make all inscriptions for the buttons on the toolbar shorter. 
+//A long inscription can make all buttons wider and they may cross the border 
+//of the dialog.
+20551=Alusta järjekorda
+20552=Peata järjekord
+
+//tooltips for these buttons. You can write long descriptions here.
+t32803=Alusta järjekorda
+t32805=Peata järjekord
+
+//v4.01 build 5
+20553=Interneti allalaadimishaldur jäädvustas allalaadimislingi automaatselt teisest internetiprogrammist. Kui te ei soovi faili IDM-iga alla laadida, avage sätete aken, vajutades nuppu Seaded\r\n\r\n 1. Kui te ei soovi, et IDM seda tüüpi faile alla laadiks, saate failitüübi (faililaiendi) automaatselt jäädvustatud failitüüpide loendist eemaldada.\r\n\r\n 2. Kui te ei soovi, et IDM soovitud saidilt faile alla laadiks, lisage see sait välistatud saitide loendisse.
+
+236=IDM-i vihje: lingi automaatne jäädvustamine
+1393=Ära enam vihjet kuva
+1397=IDM-il on paindlik mehhanism teistest Interneti-programmidest allalaadimiste jäädvustamiseks või vältimiseks. Kas soovite lisateavet lugeda?
+1396=Loe edasi
+
+//v4.02
+20569=See veateade on võimalik, kui IDM-i on kasutatud mitmes sama seerianumbriga arvutis. Pange tähele, et IDM-i litsents on masina kohta. Kui soovite IDM-i kasutada korraga mitmes arvutis, vajate iga arvuti jaoks eraldi litsentsi.
+20570=Väikesed nupud
+20571=Suured nupud
+20572=Klassikalised nupud
+20573=Vaata, mis on uut
+
+//new main menu items
+m33001=Tööriistariba
+33510=Klassikalised nupud
+34010=Väikesed nupud
+34011=Suured nupud
+34012=Vaata, mis on uut
+
+//a new (since 4.401) button on the Options dialog
+1371=Abi
+
+// The abbreviation of second, kilobytes, megabytes and gigabytes, 
+// it's used when denoting download speed measurement units, 
+// e.g. KB/sec --- kilobytes per second, etc.
+20575=sek
+20576=GB
+20577=MB
+20578=KB
+20579=Bitti
+
+//v4.03
+20588=Allalaaditud faili ei saa ühendada. Allalaaditud osad on katki. Allpool on toodud mõned probleemi põhjused.\r\n\r\n 1. Arvuti sulgus ootamatult failide allalaadimise/liitmise ajal.\r\n 2. Teine programm või kasutaja on IDM-protsessi allalaadimise või osade ühendamise ajal sulgenud. Pange tähele, et suurte osade ühendamine võib võtta kauem aega. Ärge muretsege, olge suurte failidega kannatlik ja oodake protsessi lõppu. Ärge lõpetage IDM-protsessi Windowsi tegumihalduri kaudu.\r\n\r\nKui neid sündmusi ei toimunud, saatke fail %s (kui see on olemas) Internet Download Manageri arendajatele analüüsimiseks.
+
+//v 5.00 --- grabber
+1429=< Eelmine
+1430=Järgmine >
+
+1405=Lisa filter
+1421=Lisa filter
+1437=Otsi faile ainult sellelt saidilt
+1459=Alusta kohe kõigi sobivate failide allalaadimist
+1471=Saate kõigepealt saiti sirvida ja valida vajalikud failid. Saate need alla laadida peamises kaaperdaja aknas või lisada need IDM-i peamisse loendisse. See valik laadib kõik sirvitud failid kohe alla.
+
+1515=Laadige alla järgmised failid (failitüübid)
+1516=Ärge laadige alla järgmisi faile (failitüübid)
+1480=Vähemalt mitte vähem kui
+1482=Mitte rohkem kui
+1483=Laadige alla failid, mis asuvad järgmistel radadel/domeenidel:
+1486=Ärge laadige alla faile, mis asuvad järgmistel radadel/domeenidel:
+1517=Laadige alla, kui faili suurus on
+1488=Kasutage kirjete eraldamiseks semikoolonit ( ; ).
+
+241=IDM-i veebisaidi kaaperdaja
+1446=Allalaaditud failid:
+1448=Leitud failid:
+1450=Töödeldud lehed:
+
+244=Filtrid
+1423=Lisa
+1424=Muuda
+1425=Kustuta
+
+245=Filter
+1426=Nimi
+1427=Mask
+
+1414=Salvesta projekti nimi
+1510=Avaleht/aadress
+1439=Kasuta autoriseerimist
+1441=Sisesta sisselogimisnimi ja parool käsitsi järgmistel saitidel:
+1511=Projekti mall
+1470=Kui valid projekti malli, konfigureerib häälestusviisard projekti sätted valitud malli järgi. Pea meeles, et saad sätteid alati käsitsi muuta.
+
+1514=Kasuta algsele vastavaid alamkaustu
+1468=Tõlgi allalaaditud HTML-failide lingid kohalikuks sirvimiseks
+1469=Kirjuta olemasolevad failid üle
+1436=Lisa valitud failid IDM-i põhiloendisse ja allalaadimisjärjekorda, kui kaaperdaja sulgub
+
+262=IDM-i kaaperdaja seaded
+1518=Kasuta lingi teksti allalaadimise kirjeldusena faili lisamisel IDM-i põhiloendisse
+1466=Samal ajal sirvitavad failid (1-10)
+1467=Samal ajal allalaaditavad failid (1-10)
+1509=Pange tähele, et server võib keelduda, kui määrate korraga liiga palju allalaadimisi/päringuid.
+
+1416=Ära sirvi põhikaustu
+1490=Põhisaidi väljad
+1435=Sirvi kogu saiti
+1445=Sirvi määratud arvu lingivälju:
+1491=Teiste saitide väljad
+1474=Sirvi saite ainult järgmistel teedel/domeenidel:
+1476=Ära sirvi saite järgmistel teedel/domeenidel:
+1512=Selles etapis peate määrama, milliseid lehti failide leidmiseks sirvida. Järgmises etapis saate määrata failitüübid, asukoha ja muud filtrid.
+1489=Lingiväljade arv?
+
+1493=Sirvi kõiki peamise domeeni saite
+1494=Jäta hüpikaknad vahele
+
+268=Malli nimi
+1508=Sisesta kaaperdaja malli nimi
+
+269=Salvesta IDM-kaaperdaja projekt
+1507=Salvesta projekt nimega
+1513=Ära näita seda akent, kui nimi on eriline
+
+270=Laadi projekt
+
+32811=Õpetused
+34022=Kaaperdaja abi
+
+m1458=Projekt
+1458=Uus
+1438=Laadimine...
+1442=Salvesta
+34020=Salvesta praegused sätted mallina
+m34013=Hiljutised projektid
+34013=Hiljutiste projektide loend
+m1457=Seaded
+1457=Kaaperdaja sätted
+34021=Projekti ajakava
+
+t1398=Alusta serveri sirvimist
+t1401=Lõpeta serveri sirvimine
+t1353=Vali kõik failid
+t1354=Tühista kõigi failide valik
+t1432=Alusta valitud failide allalaadimist
+t1433=Lõpeta valitud failide allalaadimine
+t1434=Lisa valitud failid IDM-i peakataloogi ja allalaadimisjärjekorda
+
+20580=Kohandatud seaded
+20581=Kõik saidil olevad pildid
+20582=Helifailid avalehelt ja järgnevatelt lehekülgede tasemetelt
+20583=Kõik saidil olevad videofailid
+20584=Kõik saidil olevad failid, välja arvatud veebilehed ja pildid
+20585=Kogu avaleht
+
+20589=Veebisisu
+20590=Täpsemad seaded
+20591=Kaaperdaja projektid
+20592=IDM-i kaaperdaja
+20593=Sisesta avaleht/aadress
+20594=Avaleht/aadress
+20595=Sisesta kasutajanimi ja parool või eemalda linnuke märkeruudust \"Kasuta autoriseerimist\"
+20596=Sisene käsitsi sisselogimise lehele või eemalda linnuke märkeruudust
+20597=Käsitsi sisselogimise leht
+20598=Faile pole valitud
+20599=%ld faili lisatud IDM-i põhiloendisse.
+20600=Faile ei saa lisada. Liiga palju faile on valitud. Laadige need sellesse projekti alla, vajutades tööriistariba nuppu \"Laadi valitud alla\".
+20601=Uusi faile ei saa lisada. IDM-i põhiloend sisaldab liiga palju faile allalaadimiseks ja see aeglustab IDM-i. Palun eemaldage põhiloendist mõned failid.
+
+20602=See nimi on juba võetud. Palun valige oma mallile teine ??nimi.
+20603=Selle nimega mall on juba olemas. Kas soovite malli muuta?
+
+20604=Salvesta salvestusprojekt?
+
+//right click menu
+20605=Ava projekt
+20606=Projekti ajakava
+20607=Kustuta projekt
+
+20608=Sulge esmalt töötav kaaperdaja projekt.
+20609=Ajasta kaaperdaja projekt
+20610=Varsti tulekul!!!\r\n\r\nPalun kontrollige seda funktsiooni järgmises IDM-i versioonis
+
+//displayed statuses
+20611=Sirvi saiti
+20612=Laadimine
+20613=Valmis
+20614=Peatatud
+20615=Projekt nimega \"%s\" on juba olemas. Palun vali teine ??nimi.
+20616=IDM-i kaaperdajal pole salvestatud projekte
+20617=Vali projekti nimi!
+20618=Kas soovid kaaperdaja projekti \"%s\" kustutada?
+20619=Korraga sirvitakse sobimatu arv faile. Määra number õigesti.
+20620=Korraga alla laaditakse sobimatu arv faile. Määra number õigesti.
+20621=Faili \"%s\" ei saa avada\r\n\r\n%s
+20622=Kas soovid IDM-i kaaperdaja abifaili (umbes 100KB) IDM-i avalehelt alla laadida ja installida?
+20623=Projekti ei saa laadida.\r\nMälu asukoha viga.
+20624=Projekti ei saa laadida.\r\nPüüdja ??projektifail on rikutud või selle versioon pole kehtiv.
+20625=Püüdja projektifail on rikutud. Mitut faili ei laadita.
+20626=Mudelit ei saa laadida.\r\nMudelifaili teave on rikutud või selle versioon pole kehtiv.
+20627=Püüdja mudeli laadimine
+20628=Püüdja mudeli salvestamine
+20629=Püüdja projekti salvestamine
+20630=Püüdja projekti laadimine
+      
+//step dialogs captions
+20631=IDM-i saidi kaaperdaja. Sammud %d --- %s
+20632=Määra avaleht
+20633=Salvesta failid
+20634=Määra brauseri filtrid
+20635=Määra failifiltrid
+
+20636=Manuaalne sisselogimisleht
+20637=Kui sisselogimisprotsess on lõppenud, vajutage nuppu OK
+20638=OK
+20639=Tühista
+
+//v4.04
+20640=Kui plaanite alla laadida ainult Internet Explorerist. Te ei vaja seda funktsiooni ja vastake \"Ei\".
+
+//v4.06
+20641=Ühenda
+20642=Piirkond:
+1534=Salvesta see parool IDM-paroolina loendisse
+1536=Sisesta oma kasutajanimi ja parool.
+1537=Kasutajanimi:
+1538=Parool:
+
+//v4.07
+
+280=Paketi allalaadimine
+1553=IDM võimaldab teil allalaadimisjärjekorda lisada järjestikuseid failinimesid img001.jpg, img002.jpg jne, img100.jpg. Kasutage failinimes tärni metamärki. \nNäide: http://www.internetdownloadmanager.com/pictures/img*.jpg
+1540=Numbrid
+1541=Astr
+1556=Saatja:
+1557=Millal:
+1547=Metsamärgi suurus
+1555=Muuda tärni
+1558=1. fail:
+1559=2. fail:
+1560=Viimane. ebaõnnestus:
+
+20643=Vali kõik soovitud failid
+20644=Tühjenda menüüst kõik soovitud failid
+
+1552=Installifaili nimi tärniga metamärgistusega failinimi:
+
+34024=Lisa partii allalaadimine
+
+20645=URL ei sisalda tärni metamärki, te ei loo allalaadimisfaili lugemiseks!
+
+20646=Partii allalaadimine
+20647=Liiga palju faile. Failide arv ei tohi ületada 1000. Palun vali teine ??\"alates : kuni\" intervall.
+
+20648=Salvesta kataloogi/kategooriasse
+
+//v5.00 beta
+
+20574=Kaaperdaja
+20649=Sisene väljalogimislehele või eemalda linnuke
+
+20554=Kõik failid
+20555=Pildifailid
+20556=Videofailid
+20557=Helifailid
+20558=Täiendatavad failid
+20559=Tihendatud failid
+20560=PDF-dokumendifailid
+
+20561=Ära kasuta möödaviigufiltrit
+
+20562=Saidi kaart
+20563=Seaded
+
+20564=Filtri nimi
+20565=Mask
+20566=Sisesta filtri nimi
+20567=Täitemask
+20568=Filter nimega \"%s\" on juba olemas. Palun vali teine ??nimi.
+
+20650=Palun oota...
+20651=Kustuta ajutised failid
+20652=Salvesta jäädvustamisprojekt
+20653=Kustuta jäädvustamisprojekt
+20654=Määra muudatused
+20655=Laadi jäädvustamisprojekt
+20661=Kontrolli muudatusi
+20662=Laadi käsitsi sisselogimise leht
+
+20656=Kehal %s pole piisavalt salvestusruumi jäädvustamisprojekti avamiseks. Vabastage ruumi ja proovige uuesti.
+
+20657=Kehal %s pole piisavalt salvestusruumi jäädvustamisprojekti avamiseks. Vabastage ruumi ja proovige uuesti.
+
+20658=Projekti ei saa avada. Mõned projektifailid on rikutud või kustutatud.
+
+20659=Kogu avaleht koos kõigi piltide, stiilide ja käsuridadega võrguühenduseta sirvimiseks
+20660=Kogu avaleht
+
+20663=Manuaalse sisselogimislehe laadimist ei saa alustada. Kontrollige URL-i süntaksit.
+
+33010=Alusta saidi jäädvustamist
+
+1563=Klõpsake nuppu Täpsemad sätted, et käsitsi sisse logida või väljalogimisleht keelata
+1561=Ära ava väljalogimislehte:
+1564=Paljudel saitidel on väljalogimisleht, mida kaaperdaja ei tohiks avada. Erinevate väljalogimislehtede jaoks tekstistriimi määramiseks võite kasutada tärni metamärki.
+1571=Peida erinevatest asukohtadest leitud duplikaatfailid
+1565=Töötle JavaScripti
+1567=Kasuta seda sätet ettevaatlikult. Milline on risk?
+1573=Kontrolli faile IE vahemälus enne laadimist
+1568=Kasuta tärni metamärgina. Eralda kirjed komaga ilma tühikuta
+
+//grabber dlg tree
+20664=Kõik failid
+20665=Lingi kuvamine
+20671=Kausta kuvamine
+20667=Teised saidid
+20668=saidid
+
+20669=Filtrite välistamine
+20670=Filtrite kaasamine
+
+t34023=Kuva kaaperdaja statistika
+271=IDM-i kaaperdaja statistika
+1574=Olek:
+1575=Töödeldud saidid
+1576=Vähendatud
+1577=Täpsemalt
+1578=FAILID
+1579=Kokku
+1580=Sirvitud
+1581=Vastus
+1582=Alla laaditud
+
+//v5.00 build 3
+20672=Eelvaate kuva
+20673=Faile pole üles laaditud
+
+20674=Ei leitud
+20675=Keelatud
+20676=Viga
+
+//v5.01
+284=Ajasta kaaperdaja projekt
+1583=Ühekordne sirvimine/allalaadimine
+1584=Perioodiline sünkroniseerimine
+1585=Ainult sirvimine
+1586=Sirvi saiti ja lae alla soovitud failid
+1587=Allalaadimiseks valitud failid
+1588=3. samm. Ajakava
+1601=2. samm. Vali toiming
+1600=1. samm. Vali tüüp
+1593=Projekt:
+1590=Ava järgmine fail pärast allalaadimist:
+1595=Taaskäivita iga
+1597=Iga tund
+1598=Minutiti järel
+1599=Iga päev
+1602=Märkus. Projekti ajakava kasutamisel peab IDM-programm süsteemisalves töötama.
+20677=Projekti ajakava kasutamiseks peate projekti salvestama. Salvesta kohe?
+20678=Internet Download Manager on kaaperdaja projekti lõpetanud. Projekti ajakava sätete kohaselt lülitatakse teie arvuti välja.
+t33010=Alusta saidi jäädvustamist
+t34021=Projekti ajakava
+t34025=Uuenda kõiki
+20679=Ajastatud jäädvustamisprojekti ei saanud käivitada %d:%02d, kuna projekt töötas sel ajal.
+20680=Ajastatud jäädvustamisprojekti ei saanud käivitada %d:%02d, kuna projekti sätteid muudeti sel ajal.
+20681=Java käske ei töödelda veebilehtede puhul, mida on juba sirvitud/töödeldud. Kui soovite nende lehtede jaoks Java käske töödelda, vajutage jäädvustamistoimingute aknas tööriistariba ikooni \"Värskenda kõiki\".
+20682=Nupp „Värskenda“ värskendab projekti, (a) käivitades saidi avalehelt, (b) värskendades faile, kui need on serveris muutunud, ja (c) laadides alla uued failid.
+20683=Nupp „Värskenda“ värskendab projekti, (a) alustades saidi sirvimist avalehelt, (b) värskendades allalaaditud ja valitud faile, kui need on serveris muutunud.
+20684=Pange tähele, et enne värskendamist leitud vanu faile ei kustutata. Kaaperdaja parsib kõik serveris olevad veebilehed uuesti (see võib võtta veidi aega).\r\n\r\nKas olete kindel, et soovite seda projekti värskendada?
+
+//version 5.02
+20685=Nimeta projekt ümber
+20686=Minimeeri süsteemisalve
+20688=Taasta kõik allalaadimisaknad
+20689=Saad lubada akna \"Seaded->Allalaadimised\"
+20690=IDM-i seaded
+20691=Alla laaditud %s (%I64d bitti)
+20692=Faili ei pruugitud täielikult alla laadida, kuna faili suurus on teadmata.
+20693=Jäta kategooria \"%s\" tee meelde
+20694=Allalaadimine lõpetatud
+1610=Aadress
+1611=Fail salvestatud
+1606=Ava kaust
+1607=Ära seda akent enam näita
+t1608=Sirvi
+20695=IDM-i allalaadimised
+1615=Vaata faili muutmise aja muutusi allalaadimise jätkamisel
+1613=Loe edasi
+20696=IDM kontrollib iga kahe nädala tagant uue versiooni olemasolu, taotledes koduserverilt värskenduslehte. Kui teie tulemüür blokeerib värskendustaotluse ja kuvab hoiatuse, on hoiatus korras ja selle läbilaskmine on ohutu.
+1617=Aadress
+1619=Aadress:
+1618=Tärni saab tekstis metamärgina kasutada
+
+//Please note that the old menu item string changed from m32771=URL to m32771=Tasks
+//also strings 32771 and 148 have been changed
+
+//v 5.02 Build 2
+1621=Uuendusteade
+290=IDM-i värskendusteade
+20697=Minimeeritud allalaadimisi pole
+
+// v 5.02 Build 3
+1622=Märkus: Need muudatused ei mõjuta järjekorra funktsiooni
+
+// v 5.02 Build 6
+20698=Sirvi
+
+// v 5.02 Build 10
+20586=Vea võimalikud põhjused on järgmised:\r\n\r\n1. Internetiühendust ei leitud. Kontrollige oma internetiühendust.\r\n\r\n2. Teie arvutisse on installitud tulemüür ja olete installinud, muutnud või värskendanud Internet Download Manageri versiooni. Kontrollige tulemüüri seadeid ja veenduge, et IDM-il on täielik juurdepääs internetile.\r\n\r\n3. Internetis servereid otsival teenusel nimega domeeninimede teenus (DNS) on probleeme või võrguühendus teie arvuti ja DNS-i vahel on maas. Taaskäivitamine võib probleemi lahendada.\r\n
+1570=Soovitaja:
+
+// v 5.02 Build 12
+20587=Allalaadimise jätkamisel sai Internet Download Manager serverilt vastuse, et allalaadimise jätkamist ei toetata. \r\nSee võib olla serveri ajutine viga. Võite proovida hiljem uuesti alla laadida või lasta IDM-il fail algusest peale alla laadida. \r\n\r\n Kas soovite faili algusest peale alla laadida?
+
+// v 5.03
+20699=Failitüübid, mida teistes kategooriates pole märgitud
+20700=Vajutasite nuppu "Laadi alla hiljem", aga IDM on tegelikult juba väikese osa failist alla laadinud. IDM alustab allalaadimist, kui näete akent "Laadi alla faili üksikasjad". Selle sätte saate keelata aknas "Seaded->Allalaadimised".
+20701=Laadi alla hiljem
+20702=Failiosade salvestamiseks allalaadimise ajal on vaja ajutist kausta.\nKui teie arvutis on mitu füüsilist draivi, saate ajutise kausta jaoks valida erineva füüsilise draivi ja kaustad allalaaditud failide kiireks seostamiseks "Salvesta".
+20703=Lisage järgmised failitüübid automaatselt kategooriasse \"%s\":
+20704=Salvesta
+20705=Kategooriad, failitüübid, kaustad
+1623=Alusta allalaadimist kohe, kui ilmub aken "Laadi alla faili teave"
+
+292=Taaskäivita arvuti
+1627=Stopp
+20706=Taaskäivita %d sekundi pärast
+20707=Taaskäivita
+
+// v 5.04
+//Options->File Types and Options->General changes (for basic integration)
+20708=Failitüübid
+20709=Allalaaditavad failitüübid
+20711=Märkus. Opera ja vanad Mozilla-põhised brauserid saab integreerida programmilaiendiga. Integratsioonitüüp ei toeta serveri välistamise loendit IDM-iga allalaadimiste blokeerimiseks. Kui muudate failitüübi loendit, tuleb brauserid taaskäivitada.\n Neid piiranguid ei seata, kui kasutate menüüs "Üldine" valikut \"Brauseri integratsioon\".
+1632=Üksikasjad
+1633=Lisa brauser...
+1634=Integreeri uuesti
+20710=Märkus. Opera ja vanad Mozilla-põhised brauserid saab integreerida programmilaiendiga. Integratsioonitüübid ei toeta erivõtmeid IDM-i allalaadimiste blokeerimiseks või sundimiseks nendest brauseritest.\nKui soovite IDM-i allalaadimisi erivõtmetega blokeerida või sundida, peate kasutama \"Brauseri integratsioon\".
+
+//MessageBoxes
+20713=IDM-i brauseri integreerimine
+20712=IDM ei leia teie arvutist brauserit %s. Leidke brauseri käivitusfail järgmises aknas.
+20714=Lisandmoodulite integreerimine brauseritega ebaõnnestus!
+20715=Brauseri lisandmoodulid %s on installitud.
+20716=Brauseri lisandmoodulid %s %s on installitud.
+20717=Brauseri lisandmoodulid %s on eemaldatud.
+20718=Muudatuste laadimiseks taaskäivitage brauser.
+20719=Leidke brauseri käivitusfail järgmises aknas.
+20720=Brauseri laiendust idmmzcc.xpi ei õnnestunud Mozilla Firefoxis installida!
+20721=IDM on edukalt integreeritud Mozilla Firefox 1.5 ja uuematesse versioonidesse.\n Peate Firefoxi brauseri taaskäivitama.
+20722=IDM on tuvastanud brauseri %s %s teie arvuti vaikebrauserina. \n Kas soovite selle IDM-iga integreerida?
+20723=Brauseri laiendust idmmzcc.xpi ei õnnestunud installida!
+20724= Brauser %s %s avaneb IDM-i laiendusmooduli installimiseks.\n Kinnitage Tonec Inc.-i laiendusmooduli idmmzcc.xpi installimine brauseriaknas. Muudatuste laadimiseks taaskäivitage brauser pärast installimist.
+20725=Lisandmooduli %s %s brauserisse installimine ebaõnnestus!
+20726=IDM on edukalt Internet Explorerisse integreeritud.\n Muudatuste laadimiseks peate IE taaskäivitama.
+20727=IDM tuvastas teie arvutisse installitud brauseri %s %s. \n Kas soovite selle IDM-iga integreerida?
+20728=Valitud brauserid avatakse IDM-i integratsiooni installimiseks.\nKinnitage brauseriaknas Tonec Inc.-i laiendusmooduli idmmzcc.xpi olemasolu ja taaskäivitage brauser kõigi muudatuste laadimiseks.
+20729=Valitud brauserite lisamoodulid on installitud.\nMuudatuste laadimiseks taaskäivitage brauserid.
+20730=IDM on juba Internet Explorerisse integreeritud!
+20731=IDM ei leia brauserit põhilisest integratsiooniandmebaasist. Võite proovida brauseri täpsemaid integratsiooniseadeid, et jäädvustada allalaadimisi brauserist.
+20732=Lisamoodulit ei saa brauserisse installida ega integreerida!
+
+//new dialogs
+296=Brauseri integreerimine
+1635=IDM leidis teie arvutist järgmised brauserid. Valige brauserid, mida soovite IDM-iga integreerida.
+297=Brauseri teave
+1636=Lisa versioon...
+20733=Veebibrauser
+20734=Integratsiooni tüüp
+20735=Tee
+20736=Lisalaius
+20737=Laiendused
+
+//new menu item on main dlg popup menu and new button on Download complete dlg
+20738=Ava rakenduses...
+1639=Ava rakenduses...
+
+//
+20739=Brauseri lokaliseerimine
+
+// v 5.05
+20740=IDM laadib seda faili praegu alla!
+
+20741=Duplikaat allalaadimise link
+298=Duplikaat allalaadimise link
+20742=Kuva dialoog ja küsi, mida teha.
+
+20743=Lisa duplikaat nummerdatud failinimega
+
+20744=Lisa duplikaat ja kirjuta olemasolev fail üle
+
+20745=Kui olemasolev fail on valmis, kuva allalaadimise lõpetamise dialoog; vastasel juhul jätka.
+
+1641=See fail on juba teie allalaadimiste loendis olemas. Võite valida ühe järgmistest valikutest või vajutada nuppu Tühista, et selle faili allalaadimine vahele jätta.
+
+1645=Jäta minu valik meelde ja ära seda dialoogi enam kuva.\r\n Saate seda hiljem muuta IDM-i valikud->Allalaadimised alt.
+1646=Kui on lisatud topeltallalaadimislink:
+
+20746=Internet Explorer, MSN Explorer ja IE-põhised brauserid
+20747=Netscape 8.0 ja uuemad
+20748=Netscape 7.xx ja 6.xx
+
+// v 5.05 build 2
+20749=Võite seda faili lohistada
+//Head tõlkijad, kui lisasite oma abifaili teema "CompleteDlg.htm" või kui te ei tõlkinud abifaili ja kasutate ingliskeelset versiooni, siis palun lisage ja tõlkige järgmisele reale fraas "Vajutage F1, et lugeda edasi".
+
+20750=Lohistage see ikoon, et alustada allalaaditud faili lohistamist.
+//või 20750=Lohistage see ikoon, et alustada allalaaditud faili lohistamist.\r\nLisateabe saamiseks vajutage F1.
+
+20751=Lohistage allalaaditud fail
+
+// v 5.07
+1647=Jätka
+20754=Failide salvestamiseks valitud asukohta peate andma administraatori õigused.
+20755=Selle toimingu tegemiseks peate andma administraatori õigused.
+
+// v 5.07 build 2
+20756=IDM-i installiprogramm peab teie arvuti taaskäivitama, et asendada kasutusel olevad failid. Arvuti taaskäivitamiseks vajutage nuppu OK.
+20757=Kinnita taaskäivitamine.
+20758=Interneti allalaadimishaldur on edukalt installitud. See käivitub automaatselt ja võtab teie brauserilt allalaadimised üle.
+20759=Võite selle käivitada ka menüüst \"Start -> Kõik programmid -> Interneti allalaadimishaldur\".
+
+// v 5.07 build 6
+//uus märkeruut valikul Valikud->Üldine
+1650=Käivita klikkide jälgimise moodul IE-põhistes brauserites (MSN, Avant jne)
+
+//v 5.08 build 5
+//uued dialoogid
+302=Automaatselt alustatud allalaadimise tühistamine
+1651=Olete selle allalaadimise kaks korda tühistanud.\n\n Kui IDM võtab selle allalaadimise alati kogemata üle, võite selle aadressi või selle saidi IDM-i erandite loendisse lisada:
+1652=Ära alusta automaatselt allalaadimist sellelt saidilt:
+1653=Ära alusta automaatselt allalaadimist sellelt aadressilt:
+1655=Samuti saate erandite loendeid muuta valikute dialoogi vahekaardil \"Valikud->Failitüübid\"
+1654=Ära kuva seda dialoogi enam
+
+303=Aadresside erandite loend
+1661=Ära alusta automaatselt allalaadimist järgmistelt aadressidelt:
+1659=Kuva dialoog aadressi lisamiseks erandite loendisse kaks korda tühistatud allalaadimise korral
+
+304=Lisa aadress erandite loendisse
+
+//changes in "Options->File Types" dialog:
+1656=Muuda nimekirja ...
+//label 1372 was divided into 2 parts
+1667=Ära alusta automaatselt allalaadimist järgmistelt saitidelt:
+1662=(eralda nimed tühikutega)
+
+//v 5.08 build 7
+20763=Taotletud fail näeb välja nagu HTML-veebileht.\r\n\r\n Server saatis HTML-lehe teisel päringul. Mõned serverid ei luba sama faili kaks korda taotleda. Kuna valik \"Alusta kohe allalaadimist, kui kuvatakse failiteabe dialoogiaken\" on välja lülitatud, saatis IDM esimese päringu failitüübi ja suuruse väljaselgitamiseks ning teise päringu saatis siis, kui vajutasite nuppu \"Alusta allalaadimist\". \r\n\r\n Proovige sisse lülitada valik \"Alusta kohe allalaadimist, kui kuvatakse failiteabe dialoogiaken\" jaotises \"Valikud->Allalaadimised\", värskendage lehte brauseris ja proovige seda faili uuesti alla laadida.
+
+//v 5.09 build 4
+305=IDM could not take over the download
+20764=Some sites do not allow requesting the same file twice.\r\n\r\n The browser made the first request of \"%s\" file and then when IDM tried to request the same file again, the site sent a web page to IDM instead of the download.\r\n\r\n To take over this download you can set a special key in \"IDM Options->General->Keys...\". Press and hold this key while clicking on download link/button so that IDM could take over the download before the first browser request. Note that \"Ins\" key should work for most browsers.
+
+//v 5.11
+//new scheduler dialog
+308=Ajastaja
+1675=Uus järjekord
+1678=Kustuta
+1684=Järjekorrad
+20783=Järjekorrad
+306=Ajasta
+1680=Iga faili uuestikatsete arv allalaadimise ebaõnnestumise korral:
+307=Järjekorras olevad failid
+1687=Allalaadimispiirangud
+20765=Allalaadimispiirangud
+20767=Järjekorra nr %ld
+20768=Peamine allalaadimisjärjekord
+20769=Sünkroonimisjärjekord
+
+20770=Loo uus järjekord
+20771=Teisalda järjekorda
+20772=Lisa järjekorda
+20773=Alusta kohe
+20774=Stopp
+20775=Muuda järjekorda
+20776=Ajasta
+20777=Kas sa tõesti tahad %s kustutada?
+20778=Käivita %s
+20779=Peata %s
+20780=IDM järjekorrad
+20781=Pildid veerus \"Q\" näitavad, millisesse järjekorra failid kuuluvad.\r\nSaad faile ühest järjekorrast teise teisaldada faili kontekstimenüü abil.\r\nLisateavet järjekordade kohta leiad ajakava abifailist.
+20782=Kas soovid alla laadida ja installida abifaili \"IDM ajakava ja järjekorrad\" (umbes 100 KB) IDM-i kodulehelt?
+1685=Olete järjekorra töötlemise algusaja määranud.\r\nPange tähele, et järjekorra käivitamiseks määratud ajal peab IDM sel ajal töötama vähemalt tegumiriba teavitusalas - salves (vt allolevat pilti).
+310=Sisestage järjekorra nimi
+1686=Sisestage uue järjekorra nimi, mis kuvatakse järjekordade loendis
+
+//menu items
+m34026=Alusta järjekorda
+m34028=Peata järjekord
+34029=Ajastaja ja järjekorrad
+//tööriistaspiknupud "Alusta järjekorda" ja "Peata järjekord" kohta.
+t34030=Alusta peamist allalaadimisjärjekorda või vali rippmenüüst järjekord, mida alustada
+t34031=Peata peamist allalaadimisjärjekorda või vali rippmenüüst peatatav järjekord
+
+//v 5.11 build 3
+1679=One-time downloading
+
+//v 5.11 build 5
+20786=Andmeedastus on katkenud ja server ei toeta \"jätka\". Seda faili saab alla laadida ainult algusest peale.\r\n\r\n Probleemi lahendamiseks on mitu võimalust:\r\n 1. Võimalik, et serveril oli ajutisi probleeme. Proovige allalaadimist hiljem jätkata.\r\n 2. Võite selle faili järjekorda jätta (luua uue järjekorra) ja järjekorra käivitada. Sellisel juhul proovib IDM faili uuesti algusest peale alla laadida, kuni see on edukalt alla laaditud.\r\n Parima tulemuse saavutamiseks peaksite IDM-i vahekaardil \"Valikud->Ühendus\" määrama selle saidi jaoks ka ühe ühenduse erandite loendis.\r\n
+20784=\"IDM CC\" laiendus Mozilla-põhistele brauseritele on selles IDM-i versioonis muutunud. Uute funktsioonide kasutamiseks peate laienduse uuesti installima. Kas soovite laienduse %s %s brauserile uuesti installida?
+20785=Mozilla-põhiste brauserite laiendus \"IDM CC\" on selles IDM-i versioonis muutunud. Uute funktsioonide kasutamiseks peate laienduse uuesti installima. Kas soovite installida uue \"IDM CC\" laienduse brauseritele, millel on vana \"IDM CC\" laiendus?
+
+//v 5.11 build 7
+//Items in context menu of browsers:
+20810=Laadi alla IDM-iga
+20811=Laadi alla FLV-video IDM-iga
+20812=Laadi alla viimati taotletud FLV-video
+20813=Vali 10 viimase taotletud FLV-video hulgast
+20814=Laadi alla viimati taotletud FLV-video IDM-iga
+20815=Laadi alla FLV-videod IDM-iga 10 viimase taotletud video hulgast
+20816=Laadi alla kõik lingid IDM-iga
+20817=Laadi alla FLV-video sisu IDM-iga
+
+20790=FLV-video salvestamine
+20791=Saate salvestada teile meeldivaid FLV-videoid, kasutades brauseri kontekstimenüü menüüelementi \"Laadi alla FLV-video sisu IDM-iga\". \r\n\r\nBrauseri kontekstimenüü kuvatakse, kui paremklõpsate brauseris veebilehel (kuid mitte FLV-pleieris) või kasutate klaviatuuri kontekstimenüü klahvi.
+20792=Sellelt veebilehelt ei leita FLV-video linke.\r\nVõimalik, et teie brauser pole videofaili veel taotlenud. Peate ootama, kuni brauser taotluse esitab, ja proovima uuesti. Mõnel juhul peate lihtsalt veebipleieris vajutama nuppu \"Esita\".
+20793=Laadi alla IDM-iga
+20794=Laadi kõik alla IDM-iga
+20795=Linke ei leita!\r\nKui sellel lehel on lingid, värskendage lehte ja proovige uuesti. Kui probleem püsib, võtke ühendust IDM-i tugimeeskonnaga.
+20796=FLV-video linke ei leita!
+20797=Cannot get internet video links requested by explorer!\r\nYou (or some peculiar spyware remover program) have disabled IDM Browser Helper Object in your IE. Please use \"Tools->Manage Add-ons->Enable or Disable Add-ons\" Internet Explorer menu item. Then find \"IDMIEHlprObj Class\" add-on and enable it.
+20798=Cannot connect to IDM interface that monitors internet video links requested by explorer.\r\nPossible causes:\r\n - You did not reboot your computer after upgrading IDM to the latest version. Please reboot your computer and try again\r\n - IDM was not installed correctly. Please try to download the latest version of IDM from its official site and try it again
+
+//new feature in "Options->General" dialog:
+1688=Muuda...
+1689=Kohanda IDM menüüelemente brauserite kontekstimenüüs
+334=Internet Explorer ja IE-põhised
+335=Firefox ja muud Mozilla-põhised
+1696=Valitud menüüelemendid kuvatakse brauseri kontekstimenüüs:
+20818=Muudatuste rakendamiseks taaskäivitage Internet Explorer
+20819=IE kontekstimenüü muutmine
+
+//v 5.11 b8
+20820=Välju kohe
+20821=Välju IDM-ist
+20822=Interneti allalaadimishaldur on järjekorra töötlemise lõpetanud. Ajastaja sätete kohaselt IDM väljub. Kuid teil on käimas teisi allalaadimisi, mis peatatakse väljumisel. Väljumise vältimiseks vajutage nuppu Tühista.
+
+//v 5.11 build 9
+20823=Olete sarnased allalaadimised tühistanud.\n\n Kui IDM võtab sellised allalaadimised alati kogemata üle, võite selle saidi või sarnaste aadresside mustri lisada IDM-i erandite loendisse:
+20824=Ärge püüdke sarnastelt aadressidelt allalaadimisi kinni selle mustri abil:
+336=Aruanne IDM-i arendajatele
+1702=Saate saata IDM-i arendajatele aruande kogemata üle võetud allalaadimiste kohta, et leida sellele saidile IDM-i tulevastes versioonides lahendus.
+1698=Lisatud järgmine erand:
+1700=Viiteaadress, millelt allalaadimine kogemata üle võeti:
+1703=Aadressi mustri jaoks võite kasutada tärni metamärki.
+
+//v5.12
+20825=(Piiratud)
+1707=Kasuta kiirusepiirajat
+337=Kiirusepiiraja seaded
+1704=Lülita kiirusepiiraja alati IDM-i käivitamisel sisse
+1705=Kuva märkeruut \"Kasuta kiirusepiirajat\" dialoogiboksis \"Allalaadimise edenemine\"
+1706=Pea meeles kasutaja tehtud erandeid dialoogiboksides \"Allalaadimise edenemine\" kiirusepiiraja kasutamiseks olenemata sellest, kas globaalne kiirusepiiraja on sisse või välja lülitatud
+1708=Ühe faili maksimaalne allalaadimiskiirus
+1709=KBaiti sekundis
+1710=Märkus. Internetiserverid võivad ühenduse katkestada, kui kiirus on liiga piiratud! Seega ei ole soovitatav kiirusepiirajat kasutada allalaadimiseks serveritest, mis ei toeta \"jätka\" funktsiooni.
+1711=Kiirusepiiraja seaded üksikute allalaadimiste jaoks
+m34033=Kiirusepiiraja
+34033=Lülita sisse
+34034=Lülita välja
+34035=Seaded...
+
+//v5.12 build 5
+20831=Kui teie brauser esitab veebilehel olevat FLV-videot, on võimalik, et IDM ei saa seda FLV-linki selle veebilehega seostada. Peaksite proovima kasutada brauseri kontekstimenüü üksust \"Laadige IDM-iga alla FLV-videod alates 10 viimasest taotletud\".\r\n(Brauseri kontekstimenüüd saab kohandada \"IDM-i suvandid->Üldine vahekaart\")
+20830=Allalaadimisel ilmnes CRC-viga. See tähendab, et teil oli probleeme kõvakettaga. Peaksite oma ketast vigade suhtes skannima, kasutades \"Veakontrolli\" Windowsi dialoogiboksis ketta omadused->tööriistad.
+
+//5.12b7
+20832=Peate andma administraatori õigused IDM-i registreerimiseks kõigile selle arvuti kasutajatele
+
+//5.12b8
+20837=Kinnita allalaadimiste kustutamine
+20833=Valitud allalaadimised pole lõpetatud. Kas olete kindel, et soovite IDM-i allalaadimiste loendist kustutada?
+20834=Valitud allalaadimine pole lõpetatud. Kas olete kindel, et soovite selle IDM-i allalaadimiste loendist kustutada?
+20835=Valitud allalaadimiste hulgas on lõpetamata allalaadimisi. Kas olete kindel, et soovite ka IDM-i allalaadimiste loendist kustutada?
+20836=Kas olete kindel, et soovite kõik lõpetatud allalaaditud IDM-i allalaadimiste loendist kustutada?
+1715=Kas olete kindel, et valite allalaaditud IDM-i allalaadimiste loendist kustutada?
+1713=Kustutage ka täielikult allalaaditud failid kõvakettalt. Olge tahab!
+
+//v5.14
+20850=video
+20851=heli
+20852=Laadi alla %s
+20853=Laadi alla %s IDM-iga
+20854=Selle paneeli kohta
+20855=Sule
+20856=See on IDM-i allalaadimispaneel.\r\n Seda saab kohandada või välja lülitada jaotises \"IDM->Valikudialoog->Üldine\"
+20857=IDM-i allalaadimispaneel
+20858=Laadi %s sellelt lehelt alla
+20859=Laadi %s sellelt lehelt IDM-iga
+20860=Laadi alla kõik
+20861=%ld %s faili
+20862=fail
+
+//new on Options->General
+1724=IDM-i allalaadimispaneel veebimängijatele brauserites
+1727=IDM saab kuvada oma allalaadimispaneeli brauseri veebimängijas, kui IDM tuvastab veebimängijalt multimeediapäringu
+1728=Paneelivaade:
+1717=Täisrežiim
+1718=Minirežiim
+1726=Kuva IDM-i allalaadimispaneel järgmiste failitüüpide jaoks:
+20863=Märkus. Kui tühistate ülaltoodud loendis failitüübi märkimise ja kui failitüüp on loendis vahekaardil \"Valikud->Failitüübid\", jäädvustab IDM selle failitüübi allalaadimised automaatselt ja neid ei esitata veebimängijas. Kui soovite seda keelata, märkige allolev ruut:
+1720=Ärge jäädvustage veebimängijate allalaadimisi automaatselt
+
+//on Scheduler dlg
+1729=Alusta allalaadimist IDM-i käivitamisel
+
+20864=Saad selle brauseriga integratsiooni kasutada pärast funktsiooni "Täiustatud brauseri integratsioon" lubamist selles dialoogiboksis.
+1731=Hoiatus: IDM-i käitad administraatoriõigustega. IDM ei saa selles režiimis brauseritelt allalaadimisi üle võtta.
+
+20865=Firefox ei saa faili allalaadimist Internet Download Managerisse edastada, kuna IDMan.exe Windowsi failiomaduste dialoogiboksis on märgitud ruut "Käivita see programm administraatorina". Ava IDM-i kaust, paremklõpsa failil "IDMan.exe", vali menüüelement "Omadused", lülitu vahekaardile "Ühilduvus" ja eemalda linnuke ruudust "Käivita see programm administraatorina".
+
+//v5.16
+20867=Faili allalaadimist ei saa jätkata:
+20868=IDM ootab uut aadressi faili jätkamiseks:
+20869=Võimalik, et faili aadress enam ei kehti või teie seanss on aegunud.
+20870=Kas see on teie aegunud allalaadimise uus aadress?
+20872=Värskenda allalaadimise aadressi
+20873=IDM ootab uut aadressi teise aegunud allalaadimise jaoks. Seda funktsiooni peaks korraga kasutama ainult üks aegunud allalaadimine.
+20874=IDM avab teie brauseris veebilehe, kus see allalaadimine jäädvustati. Palun alustage sama faili allalaadimist uuesti oma brauserist ja IDM proovib jäädvustada uue aadressi või uued seansiandmed allalaadimise jätkamiseks.
+20871=Ootab uusi andmeid
+1732=Lõpeta ootamine
+
+20875=Selle faili uus lingiaadress saadi edukalt kätte.
+20876=Palun alustage sama faili allalaadimist brauserist käsitsi ja IDM proovib allalaadimise jätkamiseks uue aadressi või seansi andmeid jäädvustada.
+20877=Proovige allalaadimisseanssi värskendada ja uus aadress hankida, kasutades IDM-i allalaadimiste loendis paremklõpsuga failimenüüs menüüelementi \"Värskenda allalaadimise aadressi\". \r\nVõi proovige see allalaadimine kustutada ja seejärel brauserist uuesti alustada, et see IDM-iga uuesti alla laadida.
+20878=Omaniku veebilehe allalaadimine lingi aadressi värskendamiseks.
+20879=Veebisait saatis faili asemel veebilehe, kui IDM seda faili teist korda taotles. Tõenäoliselt kasutab see sait ajutisi linke ega luba sama aadressi kaks korda taotleda.\r\n\r\nProovige see allalaadimine kustutada ja seejärel brauserist uuesti alustada ning kui IDM selle jäädvustab, laadige see ilma peatuseta alla.
+1741=Veebileht, kust see fail saadi:
+20880=Aadressi kontrollimine: %s
+20881=Te pole ühtegi faili allalaadimiseks märkinud!\r\n Kui te ei soovi midagi alla laadida, sulgege dialoogiboks \"%s\" nupuga \"Tühista\".
+20882=Failide lisamine allalaadimiseks IDM-iga
+1739=Kuva järjekorra valiku paneel nupu "Laadi alla hiljem" vajutamisel
+1738=Kuva järjekorra valiku paneel partii allalaadimiste lisamisel
+1735=Lisa failid järjekorda:
+20884=Ära lisa ühtegi järjekorda
+1736=Alusta järjekorra töötlemist
+1737=Ära küsi enam
+20883=Saate selle paneeli sisse lülitada menüüs \"Valikud->Allalaadimised\"
+
+//v5.17b4
+34036=Lisa partii allalaadimine lõikelaualt
+20885=Lõikelaualt leiti mitu URL-i. Kas soovite need alla laadida?
+20886=Partii allalaadimine lõikelaualt.
+20887=Lõikelaualt ei leitud ühtegi veebiaadressi!
+
+//v5.18b3
+m34037=IDM-i salveikoon
+34037=3D-stiil
+34038=Klassikaline stiil
+34039=Ära näita
+
+//v5.18b5
+20889=Teie Interneti allalaadimishalduri litsents on aegunud.\r\n IDM on lakanud töötamast. Palun hankige IDM-i kasutamiseks uus litsents
+20890=Tähelepanu:\r\nTeie IDM-i litsents aegub %ld päeva pärast.\r\n\r\n Pange tähele, et menüüelement \"Registreerimine->Registreerimine\" on praegu keelatud,\r\n kuid see lubatakse pärast litsentsi aegumist.
+20891=Te EI OLE märkinud ühtegi nädalapäeva, millal ajakava peaks käivituma!
+20892=Alusta iga päev
+20893=Olete sisestanud tühiku kasutajanime ette. Kui tühik sisestati kogemata, kas soovite, et IDM kustutaks tühiku?
+20894=Olete sisestanud tühiku kasutajanime järele. Kui tühik sisestati kogemata, kas soovite, et IDM kustutaks tühiku?
+20895=Olete sisestanud tühiku parooli ette. Kui tühik sisestati kogemata, kas soovite, et IDM kustutaks tühiku?
+20896=Olete sisestanud tühiku parooli järele. Kui tühik sisestati kogemata, kas soovite, et IDM selle kustutaks?
+
+//5.19
+1748=Kohanda IDM-i allalaadimispaneele brauserites
+20899=Veebimängijatele
+20900=Valitud failidele
+1749=IDM saab kuvada allalaadimispaneeli veebilehel, kui valite teksti, mis sisaldab allalaadimislinke.
+20901=(Praegu töötab see funktsioon Internet Exploreri, IE-põhiste brauserite, Firefoxi ja Mozilla-põhiste brauserite puhul)
+20903=Laadi valitud fail(id) alla IDM-iga
+1744=Kuva allalaadimispaneel kõigi valitud linkide jaoks
+1745=Ära kuva allalaadimispaneeli valitud linkide jaoks
+1746=Kuva allalaadimispaneel valitud linkide jaoks ainult järgmiste saitide jaoks:
+1751=Jäädvusta allalaadimised järgmistest brauseritest:
+1742=Märkige kõik
+1743=Tühjenda kõik
+
+//5.19b3
+20904=IDM ei leia komponenti, mis installiks/desinstalliks täiustatud brauseri integratsiooni. Palun installige IDM uuesti.
+
+20911=IDM laadib alla veebilehe faili asemel.
+
+20909=Kas soovite teada, kuidas IDM-iga faile Rapidshare'ist alla laadida?
+
+20910=Kas soovite teada, kuidas IDM-iga failide jagamise saitidelt alla laadida?
+
+20905=Allalaaditud faili ei saa IDM-i üle kanda.
+
+20906=On võimalik, et teie brauser ja IDM on seatud töötama erinevate õigustega (erinevad õiguste tasemed).\r\n\r\nKui käivitate IDM-i menüüvaliku \"Käivita administraatorina\" abil, siis palun väljuge IDM-ist (valige IDM-i peaaknas menüüvalik \"Ülesanded->Välju\") ja käivitage IDM uuesti tavapäraselt.\r\n\r\nVõib-olla on IDMan.exe Windowsi failiomaduste dialoogiboksis märgitud ruut \"Käivita see programm administraatorina\". Palun avage IDM-i kaust, paremklõpsake failil \"IDMan.exe\", valige menüüelement \"Atribuudid\", lülitage vahekaardile \"Ühilduvus\" ja eemaldage linnuke märkeruudust \"Käivita see programm administraatorina\". Samuti peate eemaldama ühilduvuse Windowsi eelmiste versioonidega, kui need on lubatud. Seejärel taaskäivitage IDM.
+
+20907=Kui IDM-i puhul pole märkeruute \"Käivita see programm administraatorina\" või \"Ühilduvus Windowsi eelmiste versioonidega\" märgitud, eemaldage need oma brauseri Windowsi atribuutides.
+
+//v6.0b
+20897=video %dx%d, kestus %d:%02d
+20912=Kestus
+20913=Pange tähele, et kui teie arvutis on mitu kasutajat, lülitatakse brauseri täiustatud integratsioon kõigi kasutajate jaoks välja.
+
+20914=Pärast Internet Download Manageri integreerimist uude rakendusse saate parema jõudluse saavutamiseks välja lülitada valiku \"Tuvasta uusi rakendusi\".
+20915=See on Internet Download Manageri BETA-versioon.\r\nSee installib uue võrgudraiveri, mis parandab oluliselt integratsiooni veebimängijatega ja muudab vana integratsiooni mitme brauseriga, näiteks Chrome'i või Operaga. Kui teil tekib internetiühenduse loomisel probleeme, näiteks süsteemi hangumine või krahhid jne, avage IDM-i suvandid ja lülitage vahekaardil Üldine välja märkeruut \"Kasuta täiustatud brauseri integratsiooni\". See lülitab uue draiveri välja.
+
+//v6.03b2
+20919=IDM leidis, et teie arvutis ei pruugi olla mängijat, mis esitaks %s videoid. Peate installima mis tahes %s mängija.\r\n\r\nKas soovite lugeda %s mängija kohta?
+
+20920=%s video on alla laaditud
+
+//
+//Dear translators, please note that we have changed several old strings:
+//
+t1278=Peida kategooriad
+t32789=Lisa uus allalaadimisaadress käsitsi
+t1004=Lisa fail IDM-i loendisse hilisemaks allalaadimiseks
+t1061=Jälgi süsteemi lõikelauda IDM-iga allalaadimiseks
+187=IDM-i sihtmärk. Lohista siia allalaadimiseks mõeldud veebilingid.
+20176=Taotletud fail näeb välja nagu HTML-veebileht.\r\n\r\nKui see allalaadimine võeti teie brauserist automaatselt üle, kui klõpsasite lingil, proovige lingil klõpsates hoida all Alt-klahvi, et IE saaks lehe avada.\r\n\r\nKas soovite faili IDM-iga allalaadimist jätkata ja selle HTML-lehena salvestada? 20177=Allalaaditud fail näeb välja nagu HTML-veebileht.\r\n\r\nKui see allalaadimine võeti teie brauserist automaatselt üle, kui klõpsasite lingil, proovige lingil klõpsates hoida all Alt-klahvi, et IE leht avaks.\r\n\r\nKas soovite allalaaditud faili ümber nimetada HTML-leheks?
+
+34012=Otsi uusi tööriistaribasid
+20573=Otsi uusi tööriistaribasid
+57670=Abi sisu
+20721=IDM on edukalt Mozilla Firefoxisse integreeritud.\n Muudatuste rakendamiseks peate Firefoxi brauseri taaskäivitama
+20342=Lõikelaualt leiti allalaadimislink. Kas soovite selle alla laadida?
+
+//Old strings 20016, 20017, 20350 replaced with:
+20916=An unknown error occurred during download. Please try again.
+20917=An error occurred during download. Please try again.
+20918=Your Serial Number for Internet Download Manager has been blocked because of different registrations. IDM is exiting...
+
+//And deleted the following strings: 
+//20178, 20179, 20180, 20181, 20182, 20183, 20184, 20185, 20186, 20187, 20188, 20189, 20190, 20191, 20192, 20193, 20194, 20195, 20196, 20197, 
+//20198, 20200, 20201, 20202, 20208, 20209, 20210, 20223, 20224, 1238, 1251, 1314, t1065, t1068, 20016, 20017, 20350
+
+//v6.03b3
+//We have changed the old strings: 20146 and 20033 (Tab name) 
+
+20921=Kas soovite teada, kuidas IDM-i abil %s saidilt faile alla laadida?
+
+20923=IDM-i käivitatav fail on töölaual
+
+20922=Olete IDM-i käivitatava faili töölauale paigutanud. IDM ei saa ilma teiste failideta korralikult töötada, palun teisaldage IDMan.exe tagasi programmide hulka ja looge IDM-i otsetee töölauale. Otsetee loomiseks avage programmide all IDM-i kaust, paremklõpsake IDMan.exe failil ja valige hüpikmenüüst üksus \"Saada -> Töölauale (loo otsetee)\".
+
+20924=Märkus 2: Mõnikord, kui klõpsate lingil, taotleb brauser SAMAL AJAL teisi faile, näiteks Java-skripte, veebilehti, pilte jne. Kui vajutate ja hoiate all spetsiaalset klahvi, haarab IDM need failid kinni ja brauser ei pruugi vajalikku faili taotleda, kuna see ei käivita Java-skripti, mille IDM on ekslikult kinni püüdnud. Kui soovite IDM-iga pealt kuulata ja alla laadida ainult vajalikke faile, lülitage sisse allolev valik:
+1753=Eriklahvi all hoides ÄRGE võtke üle allalaadimisi, mis on veebilehed, pildid, skriptid jne.
+20925=Teil on aegunud %s brauseri integratsioon või %s integratsioon pole installitud. Kas soovite lugeda, kuidas seda parandada?
+
+20926=IDM kuvab veebimängijates allalaadimiste jäädvustamise asemel allalaadimispaneeli, kui %s integratsioon töötab õigesti.
+
+//v6.04b2
+20928=IDM on selle faili veebimeediamängijast pealt kuulanud, kuna IDM-i suvandites on vastava failitüübi allalaadimispaneel keelatud.\r\n\r\n Kui soovite, et IDM hoiduks selliste failide pealtkuulamisest, minge IDM-i suvandites vahekaardile \"Üldine\", klõpsake brauserites allalaadimispaneelide jaoks nuppu \"Muuda...\" ja lülitage hüpikaknas sisse märkeruut \"Ära jäädvusta veebimängijate allalaadimisi automaatselt\".
+20929=IDM ei saa täiustatud brauseri integratsiooni käivitada ühel järgmistest põhjustest:\r\n1. Teil pole administraatori õigusi või te ei lubanud IDM-i abiprogrammil administraatorina käivituda.\r\n2. Vajutasite IDM-i võrgudraiveri installimise ajal nuppu „Tühista“.\r\n3. Te blokeerisite IDM-i võrgudraiveri käivitamise või installimise kolmanda osapoole turvatarkvara või viirusetõrje abil.
+
+//v6.04b3
+20930=IDM ei leia brauseri ja süsteemi integratsiooniks vajalikke %ld faile. Palun installige IDM uuesti
+
+//v6.06
+//Selgitus „Seerianumber“ registreerimisdialoogis
+20931=Mis on \"%s\"?
+
+20932=%s on Internet Download Manageri tootevõti.\r\nSee on iga kasutaja unikaalne tähtnumbriline kood, mis näeb välja selline:\r\n xxxxx-xxxxx-xxxxx-xxxxx\r\n\r\nSaad oma seerianumbri AINULT pärast IDM-i ostmist.\r\nIDM-i ostmiseks vajuta nuppu \"%s\".
+
+//v6.07
+20933=Need seaded pole IDM-i järjekorras töödeldavate allalaadimiste jaoks saadaval.
+20934=Need seaded pole saadaval, kui \"%s\" on sisse lülitatud.
+363=Allalaadimise olek
+364=Valikud pärast lõpetamist
+20935=Internet Download Manager on faili allalaadimise lõpetanud. Vastavalt selle allalaadimise seadetele IDM sulgub. Kuid teil on käimas teisi allalaadimisi, mis peatatakse väljumisel. Väljumiseks vajutage nuppu Tühista.
+
+20936=Internet Download Manager on faili allalaadimise lõpetanud. Selle allalaadimise sätete kohaselt katkestab IDM teie modemi ühenduse.
+20937=Interneti allalaadimishaldur on faili allalaadimise lõpetanud. Selle allalaadimise sätete kohaselt lülitub teie arvuti välja.
+1762=Kuva allalaadimispaneel kaitstud sisu jaoks, mida IDM ei tohi alla laadida
+20938=kaitstud sisu
+20939=IDM ei saa seda kaitstud voogu juriidilistel põhjustel alla laadida. Selliste voogude allalaadimist ei toetata, kuna IDM ei pruugi mööda minna tehnoloogilistest meetmetest, mis on loodud heli-, video- ja andmesisu kaitsmiseks. IDM-i valikud -> Üldine vahekaardil on võimalik kaitstud sisu allalaadimispaneel välja lülitada.
+
+//v6.07b7
+365=Kiirusepiiraja
+1763=Maksimaalne allalaadimiskiirus:
+1765=Jäta kiirusepiiraja sätted selle faili jaoks meelde\r\n allalaadimise peatamisel/jätkamisel
+1772=Peida vahekaart
+367=Kohanda allalaadimise edenemise dialoogi
+1767=Kohanda "Allalaadimise edenemise" dialoogi
+1775=Avavaade:
+1774=Märkus. Suvand "Avavaade" ei ole seotud järjekorra töötlemisega. Kui IDM töötleb järjekordi, algab dialoogiboks "Allalaadimise edenemine" alati süsteemisalves minimeerituna.
+1768=Kuva vahekaart "Kiirusepiiraja"
+1769=Kuva vahekaart "Valikud pärast valmimist"
+1773=Kuva nupud "Peida vahekaart"
+
+//v6.07b12
+20941=Viga VPN-iga ühenduse loomisel
+20940=Võimalik, et peate muutma IDM-i suvandites seadistatud VPN-ühendust või lülitama välja märkeruudu \"Kasuta Windowsi sissehelistamise / VPN-võrku\" IDM-i suvandites -> vahekaardil \"Sissehelistamine / VPN\".
+20942=kvaliteet
+
+//v6.08b2 beta
+20949=Puhverserver/Socks
+20948=Puhverserveri/socksi konfiguratsioon
+369=Täpsemad puhverserveri seaded
+1777=Täpsem...
+1778=Kasuta puhverserverit
+1785=Kasuta seda puhverserverit järgmiste protokollide jaoks:
+1779=Kasuta socksi
+1786=Socksi serveri aadress
+20943=Socksi serveriga ei saa ühendust luua, vajalik on autoriseerimine
+20944=Socksi server ei saa ühendust saidiga %s
+20945=Socksi serveri kaudu ei saa ühendust luua, tundmatu socksi tüüp
+20946=Socksi serveri kaudu ei saa ühendust luua, autoriseerimine ebaõnnestus!
+20947=Socksi serveriga %s ei saa ühendust luua
+
+//v6.09b2 beta
+1787=Erandid
+370=Allalaadimispaneeli erandid
+1788=Ära kuva IDM-i allalaadimispaneeli järgmiste saitide jaoks:
+1789=Eralda nimed tühikutega. Võite kasutada tärni metamärgina
+20950=IDM ei saa täiustatud brauseri integratsiooni käivitada, kuna Windowsi teenus \"Base Filtering Engine\" ei tööta. Paremklõpsake arvutiikoonil, valige \"Halda\", navigeerige \"Teenused ja rakendused -> Teenused\", seejärel leidke loendist \"Base Filtering Engine\" ja paremklõpsake sellel, et avada atribuudid. Muutke käivitustüübiks \"Automaatne\", klõpsake \"Start\" ja kinnitage muudatused.\r\n\r\nLisateabe saamiseks veebilehe külastamiseks klõpsake nuppu OK.
+20951=IDM ei saa täiustatud brauseri integratsiooni käivitada, kuna Windowsi teenus \"Base Filtering Engine\" puudub. See võib juhtuda seetõttu, et teie süsteemi on kahjustanud arvuti pahavara.\r\n\r\nKlõpsake nuppu OK, et avada veebileht taastamisjuhistega.
+
+//v6.11
+341=Lisa failitüüp
+349=Sisesta saidi nimi
+1790=Lisa sellesse kategooriasse automaatselt ainult järgmiste saitide failid:
+1793=Eralda saidid tühikutega. Metamärgina võid kasutada tärni.
+20952=Pange tähele, et vastavalt IDM-i litsentsile, mille IDM-i installimise ajal aktsepteerisite, peaksite nüüd IDM-i kas desinstallima või ostma.
+
+//v6.11b7
+20953=Hiljutine...
+
+//v6.12b2
+20954=Teie brauser ei pruugi IDM-i veebisaiti avada, kuna teie arvutis on oluline süsteemifail kahjustatud. Kas parandada see fail?
+
+20955=IDM ei saa värskendusi kontrollida, kuna teie arvutis on oluline süsteemifail kahjustatud. Kas parandada see fail?
+
+//v6.12b5
+1795=Määra faili loomise kuupäev serveri poolt edastatud kujul
+
+//v6.12b6
+20956=Firefoxi IDM-laienduse osaliseks värskendamiseks sulgege Firefox (või SeaMonkey) ja vajutage nuppu \"Proovi uuesti\"\r\nVõi peate arvuti hiljem taaskäivitama
+
+//v6.12b8
+//Please pay attention that we added the possibility to translate text for IDM installer and IDM uninstaller. 
+//You can find the template to translate installer in "template_inst.lng" file in "Languages" folder
+
+//v6.12b22
+20995=IDM alustas faili allalaadimist ühe ühenduse kaudu andmete rikkumise tõttu, kuna mitme ühenduse kaudu saadud uued andmed ei vastanud varem alla laaditud andmetele.\r\nKas soovite lugeda andmete rikkumise võimalike põhjuste kohta?
+
+20996=IDM alustas faili allalaadimist algusest peale, kuna andmed olid rikutud, kuna saadud uued andmed ei vastanud varem alla laaditud andmetele.\r\nKas soovite lugeda andmete rikkumise võimalike põhjuste kohta?
+
+20997=IDM-i laiendus on edukalt installitud (või värskendatud) Google Chrome'i brauserisse.\nMuudatuste rakendamiseks peate Chrome'i taaskäivitama.
+
+//v6.15
+1796=Kasuta automaatset konfiguratsiooniskripti
+20998=Selle puhverserveri jaoks on vaja puhverserveri autoriseerimist. Või lülitage IDM-i suvandites->Proksi/Sokid välja märkeruut \"Kasuta automaatset konfiguratsiooniskripti\"
+20999=IDM on tuvastanud, et kasutate Internet Exploreris järgmist automaatset puhverserveri konfiguratsiooniskripti:\r\n%s\r\n\r\nKas soovite IDM-is kasutada samu puhverserveri sätteid?
+//v6.15b7
+21000=See on otseülekande ülekanne. Kui te selle peatate, ei saa te allalaadimist praegusest kohast jätkata.\r\nKas soovite peatada ja salvestada ülekande tervikliku failina?
+
+21001=Otseülekande salvestamine
+
+//v6.15b9
+21002=Puhverserveri skripti allalaadimine ebaõnnestus
+21003=Kas soovite lugeda üksikasjalikke juhiseid tulemüüri IDM-iga töötamiseks konfigureerimise kohta?
+
+//6.15b10
+21004=tundmatu vorming (%d)
+20898=Laaditakse alla kuni järgmises failiosas leitakse sobiv kaader...
+
+//v6.16
+21105=Täiustatud brauseri integratsiooni ei saa lubada, kuna installitud on vigane Kaspersky TDI draiveri versioon!\r\n Kui Kaspersky toote automaatne värskendamine ei aita, võtke ühendust Kaspersky toega, et saada draiveri "kltdi" värskendus.
+
+//v6.17b7
+21106=Faili kokkupanekul ilmnes viga
+21109=See IDM-i versioon ei toeta seda tüüpi allalaadimist. Proovige IDM-i värskendada uusimale versioonile.
+21110=IDM-i laiendus on edukalt installitud (või värskendatud) Google Chrome'i brauserisse.\r\nKui soovite, et IDM Chrome'iga korralikult töötaks, peate Google Chrome'i seadetes lubama laienduse "IDM-i integratsioonimoodul".
+21111=1. TAASKÄIVITA Google Chrome ja klõpsa Chrome'i menüül (pildil nool 1).\r\n2. Vali menüü-üksus "Rohkem tööriistu" (pildil nool 2).\r\n3. Vali menüü-üksus "Laiendused" (pildil nool 3). \r\n4. Kontrollige, et laiendus \"IDM Integration Module\" oleks lubatud (pildil nool 4).\r\n5. Kui kasutate Chrome'is inkognitorežiimi, peate lubama märkeruudu \"Luba inkognitorežiimis\" (pildil nool 5).
+
+//v6.17b9
+//Head tõlkijad, palun pöörake tähelepanu sellele, et oleme lisanud faili template_inst.lng ühe uue rea (1062). Palun tõlkige see ja lisage see oma installija tõlkefaili.
+
+//v6.18b3
+//Veel üks :)
+//Palun pöörake tähelepanu sellele, et oleme lisanud faili template_inst.lng veel ühe uue rea (21112). Palun tõlkige see ja lisage see oma installija tõlkefaili.
+
+//v6.18b8
+//oleme muutnud Valikud->Ühendus vahekaarti
+21113=Madal kiirus: Sissehelistamismodem / ISDN / Bluetooth / Mobile Edge / IrDA
+21114=Keskmine kiirus: ADSL / DSL / Mobiilne 3G / Wi-Fi / Bluetooth 3.0 / muu
+21115=Suur kiirus: Otseühendus (Ethernet/kaabel) / Wi-Fi / Mobiilne 4G / muu
+21116=Palun olge suure ühenduste arvu korral ettevaatlik. Mõnel serveril võivad olla ühe kliendi ühenduste arvule piirangud. Kui ühenduste arv on suur, võivad serverid teie arvuti musta nimekirja panna, eriti kui laadite alla mitu faili korraga suure hulga ühendustega.\r\n\r\nLisaks võib teatud tüüpi ühenduste või madala jõudlusega arvutite või ruuterite puhul allalaadimiskiirus ühenduste arvu suurendamisel väheneda.
+
+//v6.19
+21117=Teie valikus on ainult kausta nimi. Palun sisestage faili nimi.
+21118=Faili \"%s\" suurus on %.1f GB.\r\nDraivil \"%s\", kuhu soovite selle faili salvestada, on %s failisüsteem. Faile, mis on suuremad kui %d GB, ei saa sellesse failisüsteemi kirjutada.\r\n\r\nPalun valige selle faili jaoks kaust mõnelt teiselt NTFS-failisüsteemiga draivilt.
+21119=Faili \r\n%s\r\n suurus on %.1f GB.\r\nIDM-i ajutine kaust failiosade salvestamiseks allalaadimise ajal asub draivil \"%s\", sellel draivil on %s failisüsteem. Sellesse failisüsteemi ei saa kirjutada faile, mis on suuremad kui %d GB.\r\n\r\nAllalaadimise jätkamiseks muutke ajutise kataloogi asukohta menüüs \"Valikud->Salvesta asukohta\" teiseks draiviks ja seejärel jätkake allalaadimist.
+
+//v6.19b8
+21005=ainult heliriba
+21006=ainult videoriba
+
+//v6.19b9
+21120=Värskenduste kontrollimine ebaõnnestus, kuna värskendusteave on kehtetu.\r\nKui kasutate WiFi-ühendust, mis nõuab brauserisse sisselogimist, logige enne värskenduste kontrollimist sisse.
+21121=Mõni rakendus on IDM-i integreerimist brauseritesse kahjustanud\r\n\r\nSelle taastamiseks peate IDM-i uuesti installima. Või proovige IDM-i värskendada, kasutades IDM-i menüüvalikut \"Abi->Kontrolli värskendusi\".\r\nSamuti veenduge, et IDM-i integreerimine teie brauserisse on IDM-i suvandites -> Üldine vahekaardil sisse lülitatud.
+
+//6.21b3
+21125=Teisalda
+21126=Teisalda/Nimeta ümber
+
+//new "Find file" dialog
+487=Otsi faili
+21122=Otsi faili
+21123=Selliseid faile ei leitud
+21124=Otsing on lõppenud
+1807=Faili nimi või nime osa:
+1809=Kirjeldus või kirjelduse osa:
+1811=Suur- ja väiketähtede võrdlus
+1812=Leia ainult terve string
+1673=Otsi
+
+//New subitems in "Downloads" main menu
+34040=Otsi (Ctrl-F)
+34041=Otsi järgmine (F3)
+
+//v6.21b5
+21128=IDM ei saanud värskendusrakendust käivitada. See võib olla tingitud IDM-i teenusefaile sisaldava kausta valedest viirusetõrjetarkvara sätetest.\r\n\r\nIDM avab nüüd selle kausta ja saate faili \"idmupdt.exe\" käsitsi käivitada.\r\n\r\nVõi saate IDM-i uusima versiooni alla laadida IDM-i kodulehelt ja selle oma praeguse versiooni peale installida.
+21129=Muud kvaliteedid...
+21130=Kui soovite selle video alla laadida mõnes muus kvaliteedis, valige veebipleieris soovitud kvaliteet. Seejärel kuvatakse valitud kvaliteet IDM-i allalaadimispaneeli rippmenüüs.
+21131=Vali kaust
+
+//v6.21b11
+21132=IDM laadis alla faili %s, mis kasutab uut koodekit, mida pole teie arvutisse installitud.\r\nSelliste failide esitamiseks oma pleieris lugege lisateavet IDM-i avalehelt.
+
+1813=Kasutage täpsemat veebilehe töötlemist
+21133=Mitmed IDM-i moodulid pole värskendatud. Palun installige IDM-i uusim versioon uuesti, taaskäivitage arvuti ja proovige faili uuesti alla laadida.
+
+//v6.21b16
+21134=IDM ei saa arvutit unerežiimist äratada, et teie allalaadimisjärjekorda ajastatud ajal alustada.
+
+21135=Pange tähele, et Metro-režiimile lülitudes võib töölaud minna unerežiimi.
+21136=Kui soovite, et IDM laadiks järjekorra alla ajastatud ajal, lubage Windowsi seadetes äratustaimerid.\r\nAvage \"Juhtpaneel\\Toitesuvandid\\Muuda plaani sätteid\\Muuda täpsemaid toitesätteid\", seejärel avage sõlm \"Unerežiim\\Luba äratustaimerid\" ja määrake see väärtuseks \"Luba\".\r\n\r\nKas soovite näha, kuidas seda ekraanipiltidel teha?
+
+//v6.23b12
+21137=Pange tähele, et see versioon ja kõik eelmised IDM-i versioonid ei pruugi IDM-i avalehega ühenduse loomisel kasutada faili \"hosts\". Selle faili muutmisel sulgete juurdepääsu IDM-i veebisaidile ainult oma veebibrauseri jaoks. Kui vajutate nuppu OK, kontrollib IDM värskendusi edukalt isegi kahjustatud \"hosts\" failiga.
+
+21138=Teie brauser ei pruugi IDM-i veebisaiti avada, kuna teie arvutis on oluline süsteemifail kahjustatud. IDM parandab selle faili kohe.
+
+//v6.25b16
+21139=Sisestatud IDM-i seerianumber on kasutusel teises arvutis ja ühendatud teise e-posti aadressiga.
+21140=Sisestatud IDM-i seerianumber\r\n%s\r\n on kasutusel teises arvutis.\r\n\r\nKui soovite seda seerianumbrit selles arvutis kasutada, peate IDM-i desinstallima teisest arvutist (või kõigist teistest arvutitest), kus seda seerianumbrit varem kasutati. Kui kasutate sama seerianumbrit korraga erinevates arvutites, blokeeritakse see seerianumber automaatselt.\r\n\r\nKas soovite IDM-i registreerimist jätkata seerianumbriga\r\n%s\r\n?
+
+//Palun pöörake tähelepanu sellele, et oleme lisanud faili template_inst.lng veel ühe uue rea (1063). Palun tõlkige see ja lisage see oma installija tõlkefaili.
+
+//v6.25b18
+21142=Kas soovite rohkem lugeda?
+
+21141=Registreerisite IDM-i alloleva seerianumbriga\r\n%s\r\n\r\nSee seerianumber on IDM-i serverites blokeeritud. IDM väljub...
+
+//v6.26b5
+21146=IDM leidis IDM-i ajutisest kaustast vanadest allalaadimistest viitamata ja kustutamata osi\r\n%s\r\nKas soovite, et IDM need teie kettaruumi vabastamiseks kustutaks?
+
+//v6.27
+21147=Teie seerianumber algab tähega: %s..............
+488=Minimaalne suurus
+1822=Minimaalne suurus
+21148=Ära kuva paneeli \"Laadi see heli\", kui helifaili suurus on väiksem kui järgmine minimaalne suurus kilobaitides
+21149=Ära kuva paneeli \"Laadi see video\", kui meediafaili suurus on väiksem kui järgmine minimaalne suurus kilobaitides
+21150=Märkus. See piirang toimib ainult siis, kui meediafaili suurus on teada. On olukordi, kus on teada ainult kestus või pole midagi teada enne, kui fail on täielikult alla laaditud. Sellistes olukordades see failisuuruse piirang ei tööta.
+
+//v6.28b7
+21151=Võimalik, et teil on aegunud Windows XP krüptoteegid.\r\nKas soovite rohkem lugeda?
+
+21153=Lülita välja
+21154=Unerežiim
+21155=Talveunirežiim
+21157=Interneti allalaadimishaldur on järjekorra töötlemise lõpetanud. Ajastaja sätete kohaselt läheb teie arvuti unerežiimi.
+21158=Interneti allalaadimishaldur on grabber-projekti töötlemise lõpetanud. Projekti ajastaja sätete kohaselt läheb teie arvuti unerežiimi.
+21159=Interneti allalaadimishaldur on faili allalaadimise lõpetanud. Selle allalaadimise sätete kohaselt läheb teie arvuti unerežiimi.
+21160=Interneti allalaadimishaldur on järjekorra töötlemise lõpetanud. Ajastaja sätete kohaselt läheb teie arvuti talveunerežiimi.
+21161=Interneti allalaadimishaldur on grabber-projekti töötlemise lõpetanud. Projekti ajastaja sätete kohaselt läheb teie arvuti talveunerežiimi.
+21162=Interneti allalaadimishaldur on faili allalaadimise lõpetanud. Selle allalaadimise sätete kohaselt lülitub teie arvuti talveunerežiimi.
+21163=Unerežiim
+21164=Magamisrežiim
+21165=Talvunerežiim
+
+21167=IDM-i integratsioon Firefox 53 ja uuemate versioonidega töötab ainult siis, kui IDM-i suvandites -> Üldine on sisse lülitatud valik \"Kasuta brauseri täiustatud integratsiooni\".
+
+//v6.30
+1823=Puhverserveri/sockide käsitsi seadistamine
+1824=Tuvasta selle võrgu puhverserveri sätted automaatselt
+1825=Kasuta süsteemi sätteid
+1826=Puhverserverit/socke pole
+21169=IDM ei suuda selle võrgu puhverserveri automaatse konfigureerimise faili URL-i tuvastada!/r/n/r/nKui teie võrgu jaoks pole automaatne konfigureerimine seadistatud, ei tohiks te seda valikut kasutada, et vältida viivitusi, kui IDM üritab puhverserveri paketi faili leida.
+
+489=Integreerimine Microsoft Edge'i brauserisse
+21170=Edge'i jaoks on välja antud uus laiendus "IDM-i integratsioonimoodul". See laiendus on vajalik täielikuks integreerimiseks Microsoft Edge'i brauserisse. IDM alustab nüüd selle laienduse installimist Microsofti poest.\r\nKui sulgete selle dialoogi, kuvatakse Microsofti poe dialoogiboks IDM-i laienduse installimiseks.\r\nPalun vajutage Microsofti poe dialoogiboksis nuppu "Hangi", nagu on näidatud alloleval pildil.
+1828=Seejärel oodake installimise lõppemist ja käivitage Edge'i brauser. Mõne sekundi pärast kuvab Edge uue laienduse kohta teate. Palun kinnitage, vajutades nuppu „Lülita see sisse”. Vaadake allolevat pilti.
+
+//v6.30b7
+p21171=Palun sisestage oma e-posti aadress, kuhu saadame IDM-i seerianumbri ja muu registreerimisteabe pärast ostmist.
+p21172=Pange tähele, et seda e-posti aadressi saab kasutada IDM-i seerianumbri taastamiseks, kui see peaks kaduma, või prioriteetse IDM-i toe saamiseks. Seega on oluline sisestada õige e-posti aadress.
+p21173=Sisestage oma e-posti aadress
+p21174=Teie IDM-i üheaastane litsents seerianumbriga, mis algab tähega %s...
+p21175=aegub (või on aegunud) kuupäeval %s
+p21176=Kas soovite seda litsentsi järgmise aastani pikendada?
+p21177=Pikenda minu litsentsi kohe
+p21178=Tavapärase ostulehe avamiseks võite vajutada ka veebilehe menüüs nuppu Osta
+
+//v6.30b8
+21179=Teie IDM-litsentsi pikendati kuni %s
+
+//v6.33
+21180=Täiustatud allalaadimiste jäädvustamine
+21181=IDM saadab aruande probleemi kohta korduvate allalaadimistaotlustega %s veebisaidilt ja reeglid allalaadimiste töötlemiseks sellelt veebisaidilt ilma erivõtmeteta peaksid IDM-serveritesse mõne aja pärast lisanduma.\r\n\r\nSamuti on võimalik, et IDM-serveritel on juba lahendus sellelt veebisaidilt allalaadimiseks, seejärel uuendab IDM oma andmebaasi pärast selle aruande saatmist.
+
+21182=Reeglid allalaadimiste töötlemiseks %s veebisaidilt on uuendatud.\r\nNüüd saab sellelt veebisaidilt allalaadimisi pealt kuulata ilma erivõtmeteta.\r\n\r\nPange tähele, et enne värskendamist lisatud vanu allalaadimisi ei jätkata, peate need kustutama ja oma brauserist uuesti üle võtma.
+21183=Pole muudetud
+21184=IDM peatas allalaadimise, mida veebisaidi %s sätete kohaselt saab taotleda ainult üks kord, seega proovib IDM seda taotleda enne brauserit. Kuid peatatud taotluses pole selle faili allalaadimiseks piisavalt andmeid.\r\n\r\nOn võimalik, et lisasite brauserisse allalaadimise ebatavalisel viisil, möödudes jagamisveebisaidil veebilehe töötlemisest. Sellisel juhul peate uuesti alustama avaliku lingiga allalaadimisele ja läbima kõik vajalikud sammud, et pealtkuulatud päringul oleksid kõik vajalikud andmed.\r\n\r\nKui see pole allalaadimine ja IDM pealtkuulas selle kogemata, määrake IDM-i suvandid -> Üldine -> "Kohanda võtmeid IDM-iga allalaadimise vältimiseks või sundimiseks" spetsiaalne võti ("Del" peaks enamiku brauserite puhul töötama) ja hoidke seda all, kuni klõpsate lingil, et vältida allalaadimist IDM-iga.
+21185=IDM-i serveritest alla laaditud allalaadimisreeglitega failil on uus vorming.\r\nPalun värskendage IDM-i, kasutades IDM-i menüüvalikut \"Abi->Kontrolli värskendusi\", et IDM saaks neid reegleid kasutada.
+
+//v6.33b3
+21186=See probleem võib ilmneda seetõttu, et laiendus "IDM integratsioonimoodul" on teie brauseris keelatud või pole seda installitud.
+
+//v6.33b5
+21187=Palun installige Pale Mooni brauseri laiendus IDM-i veebisaidilt.
+21188=Pange tähele, et teie brauser kasutab VPN-ühenduste seadistamiseks laiendust. Tõenäoliselt ei saa IDM faili alla laadida, kuna brauser kasutab selle faili taotlemiseks erinevaid puhverservereid/socke ja veebisait keeldub IDM-i otsepäringutest. IDM ei suutnud tuvastada selle laienduse poolt kasutatavat puhverserverit ega SOCKServerit.\r\n\r\nProovige see laiendus oma brauseris välja lülitada ja proovige seda allalaadimist uuesti peatada. Kui te ei saa faili ilma VPN-laienduseta peatada ja alla laadida, proovige mõnda teist VPN-laiendust.
+
+21189=Või proovige seda allalaadimist teisest brauserist peatada
+1838=Viirusekontrolli seaded
+1839=Kasutajaagent käsitsi lisatud allalaadimiste jaoks:
+
+//please note that "[File]" in square brackets should not be translated because it's a command line parameter
+21190=Kui soovite viirusetõrjetarkvara allalaadimise lõppedes käivitada, peaksite tippima või sirvima selle käivitatava faili täieliku tee. Kui IDM teab antud käivitatava faili nime jaoks vajalikke parameetreid, määrab see need automaatselt. Vastasel juhul peate need käsitsi määrama jaotises \"Käsurea parameetrid\" vastavalt viirusetõrjetarkvara dokumentatsioonile. Skannitud fail peaks erinevate parameetrite hulgas olema kirjutatud kujul \r\n[File]\r\n(peaksite sisestama ka nurksulud). Kui parameetreid pole määratud, käivitab IDM viirusetõrjetarkvara, lisades allalaaditud faili täieliku tee.
+
+21191=Pange tähele, et kõigil tänapäevastel viirusetõrjetarkvaradel on \"reaalajalise kaitse\" funktsioon, mis kontrollib kõiki teie arvuti failidega tehtud toiminguid ja see hõlmab kõiki IDM-is alla laaditud faile. Seega peate viirusetõrjetarkvara skanneri IDM-i seadetesse lisama ainult siis, kui reaalajas kaitse on viirusetõrjetarkvara seadetes välja lülitatud.\r\nSamuti võib mõnel juhul reaalajas kaitse IDM-i loodud failide kokkupanekut oluliselt aeglustada. Seejärel peate viirusetõrjetarkvara dokumentatsiooni kohaselt lisama IDMan.exe protsessi erandite hulka ja seadistama selles dialoogiboksis viirusetõrjekontrolli.
+
+//v6.35b7
+21192=Videot pole heliga miksitud, kuna helivoog on erinevas vormingus. Helifail salvestatakse eraldi nimega\r\n%s
+21193=Topeltklõpsul
+21194=Te ei saa seda faili avada, kuna selle allalaadimine pole lõppenud.\r\nVõite topeltklõpsu toiminguks muuta paremklõpsu menüüs valikut \"Atribuudid\".
+
+//v6.35b9
+21195=Selline probleem on võimalik ka siis, kui üks konkreetsete veebisaitide allalaadimisreeglitega IDM-failidest on kustutatud või valesti installitud. See võib juhtuda IDM-i vale installimise tõttu.\r\nPalun laadige alla ja installige uusim IDM-i versioon ametlikult IDM-i veebisaidilt.
+21196=IDM avastas, et mõni rakendus oli keelanud IDM-mooduli laadimise, mis on vajalik IDM-i integreerimiseks brauserisse.\r\nIDM proovib nüüd taastada selle mooduli normaalse töö. Järgmises etapis peate kinnitama \"Internet Download Manager assistant\" käivitamist administraatoriõigustega.
+
+21197=IDM on mooduli brauseritesse integreerimiseks blokeeringu avanud. Muudatuste jõustumiseks võib aga olla vajalik arvuti taaskäivitada.
+//v6.35b18
+1842=Kasuta Microsofti TLS 1.3 (eksperimentaalne)
+21198=See on globaalne Windowsi säte, seega mõned Windowsi Interneti-suvandeid kasutavad rakendused võivad töötada vigadega\r\nSamuti peate järgmises etapis kinnitama, et käivitate \"Internet Download Manager assistant\" administraatoriõigustega.
+21199=SSL-teeki ei saa laadida. Palun proovige IDM-i uuesti installida.
+21200=SSL-teegi laadimisel tekkis viga. Palun proovige IDM-i uuesti installida.
+21201=SSL-teegi laadimisel tekkis tundmatu viga.
+1843=Märkus. IDM kasutab sokke ainult protokollide puhul, mida EI OLE ülalpool märgitud.
+
+//v6.35b05
+21202=IDM-i integreerimise Firefoxi brauserisse sisselülitamiseks peate installima laienduse "IDM Integraton Module" (lisandmoodul). IDM avab lisandmooduli installilehe. Seejärel vajutage nuppu "+ Lisa Firefoxi" ja kinnitage installimine.
+
+//v6.36b07
+1844=Kasuta brauseri päringust pärit puhverserverit/socke, kui brauserist kinnipeetud allalaadimiste puhul esineb allalaadimisvigu
+
+//v6.37b6
+21203=subtiitrid
+
+//v6.37b7
+21204=See on Internet Download Manageri 30-päevane prooviversioon. Kas soovite oma IDM-i koopia kohe registreerida?
+
+//v6.37b10
+34042=Tumeda režiimi tugi
+21205=Need muudatused rakenduvad alles pärast IDM-i taaskäivitamist. Kas soovite IDM-i kohe taaskäivitada?
+21206=IDM kasutab tumedat režiimi, kui see on Windowsi seadetes lubatud\r\n(Paremklõps töölaual -> Isikupärasta -> Värvid -> Tume rakenduse režiim)
+
+//v6.37b15
+21143=IDM-i värskendusfaili digitaalallkiri on kehtetu. Võimalik, et värskendusfail on rikutud.\r\nSaate IDM-i uue versiooni IDM-i kodulehelt alla laadida ja selle käsitsi oma praeguse versiooni asemele installida.
+21144=IDM ei saa värskendusfaili alla laadida.\r\nSaate IDM-i uue versiooni IDM-i kodulehelt alla laadida ja selle käsitsi oma praeguse versiooni asemele installida.
+21145=See litsents aegub %s.
+21207=IDM on registreeritud.
+
+//v6.38b8
+21208=Kas oled juba ostnud?
+//this question is used in combination with 20347 line. It looks like:
+//Already purchased? Please enter your Serial Number 
+
+//v6.38b19
+// Dear translators, please pay attention that 21209 line below has "<font color="red"></font>" html tag to 
+// highlight a part of string in red. You must not translate this tag
+// This is our new trial version dialog. It's not activated at the moment, but you can view it and verify 
+// translated strings by using a special query:
+// Press "Add URL" button on IDM toolbar and enter the following special link
+//    test://dl=N
+// where N - the number of days less than 31, for example:
+//    test://dl=10
+// and N is -1 when trial period expires:
+//    test://dl=-1
+// Press OK and wait for 2-3 seconds until IDM requests a file from its web site
+
+21209=Internet Download Manageri kasutamiseks on jäänud <font color="red">%d päeva</font>
+21210=Ärge oodake prooviperioodi lõppemist. Valige allpool soodushinnaga variant, et osta IDM-litsents kohe
+21211=Interneti allalaadimishalduri tasuta prooviperiood on lõppenud
+21212=Võite IDM-i edasiseks kasutamiseks osta või selle desinstallida. IDM-i ostmiseks klõpsake allpool olevatel soodushinnaga nuppudel
+
+//v6.39
+21213=See on eluaegne litsents
+
+// We have changed the search dialog and added SearchBar, find below the new lines for them
+// To test the translation, you can call the search dialog by pressing Ctrl-F (as before) or by using "Downloads->Find" menu item 
+
+1856=Otsi:
+1076=Seaded...
+t1076=IDM-i otsingu seaded
+t1854=Sule otsinguriba
+
+1861=Faili nimi või nime osa
+1858=Kirjeldus või kirjelduse osa
+1859=Saidi nimi/Allalaadimislink/Emaveebileht/Viitaja
+21215=Vähemalt ühe otsingu sihtmärgi märkeruut peab olema lubatud
+
+21216=Emaveebileht
+
+// new "View->Arrange files->..." main menu item:
+34043=Ülemveebilehe poolt
+
+//v6.39b3
+1862=Ära alusta allalaadimist, lisa ainult faile järjekorda
+21217=IDM ei saanud allalaadimist üle võtta, hoolimata kehtivatest erireeglitest %s veebisaidilt allalaadimiste ülevõtmise kohta. Reegleid tuleb võib-olla muuta.\r\nKas soovite saata selle probleemi kohta aruande IDM-i veebisaidile?
+
+//v6.40
+//new menu
+m34045=Font
+34045=Vali font...
+34046=Lähtesta vaikesätetele
+21218=Peadialoogi fondi suuruse muudatused rakenduvad alles pärast IDM-i taaskäivitamist. Kas soovite IDM-i kohe taaskäivitada?
+
+//Options dlg -> Proxy tab
+1863=Hangi süsteem
+
+//v6.40b3
+21219=Heli- ja videovoogude miksimine ühte faili
+
+//v6.41
+//We have changed "Dial up" tab in IDM options to "Dial up / VPN" a long time ago
+//But we have not made the changes in this template file
+//Now we have added new strings for this tab name and its description
+21221=VPN
+21222=VPN-i seaded
+
+//Also we have changed 1058 string
+//Previously it was higher, and without VPN 1058=Use Windows Dial Up Networking
+//The new one is below
+1058=Kasuta Windowsi sissehelistamis-/VPN-võrku 
+
+21223=Brauserite sagedaste värskenduste ja veebisaitide muudatuste tõttu peab IDM nende värskenduste ja muudatustega kohanema ning seetõttu värskendatakse IDM-i sageli.\r\nSeega on väga oluline alati kasutada IDM-i uusimat versiooni, et kõik IDM-i funktsioonid töötaksid.\r\n\r\nKas olete kindel, et te ei pea IDM-i uusimale versioonile värskendama?
+
+//v6.41b19
+21225=Internet Download Manager ei saa brauseritega integreerimist sisse lülitada, kuna teie seadmest puudub oluline Windowsi värskendus.\r\nKas soovite lugeda, kuidas seda värskendust meie veebisaidilt installida?
+
+//v6.42b23
+21229=Google Chrome lisab uut tüüpi laiendusi, mida nimetatakse Manifest 3 laiendusteks. Vanad Manifest 2 laiendused keelatakse Chrome'is peagi.\r\nPange tähele, et Manifest 3 laienduste funktsionaalsus on halvem kui praegustel Manifest 2 laiendustel. Google on Manifest 3 versioonis piiranud paljusid vanu V2 funktsioone.\r\nKuid Manifest 2 laienduste kasutusvõimalusi saab laiendada, lisades Chrome Enterprise'i poliitika \"ExtensionManifestV2Availability\" ja IDM on selle poliitika juba lisanud. \r\nSaate selle igal ajal IDM-i valikute -> vahekaardi Üldine alt välja lülitada. \r\n\r\nMuudatuste rakendamiseks peate Google Chrome'i taaskäivitama.
+21226=Laienda Manifest 2 Chrome'i laienduste kättesaadavust.
+21227=Muudatuste rakendamiseks peate Google Chrome'i taaskäivitama.
+21228=Laienda Manifest V2 kättesaadavust.
+
+//v6.42b49
+21231=Palun sisestage kehtiv e-posti aadress.
+21232=Palun veenduge, et sisestatud e-posti aadress on õige, kuna seda võidakse kasutada teie IDM-i seerianumbri taastamiseks või prioriteetsele toele juurdepääsuks.
+1865=Täiustatud brauseri integratsioon on lubatud
+1866=Taaskäivita
+21233=Täiustatud brauseri integratsioon on keelatud
+21234=Luba
